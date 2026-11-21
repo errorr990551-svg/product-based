@@ -1,5 +1,6 @@
 import { useState } from "react";
 import api from "../../services/api";
+import trackEvent from "../../utils/trackEvent";
 
 import React, { useEffect } from 'react';
 import { usePopup } from "../../context/PopupContext";
@@ -172,6 +173,7 @@ const handleSubmit = async (e) => {
   try {
     await api.post("/contact", formData);
     setSuccess("Message sent successfully!");
+    trackEvent("generate_lead", { form_name: "product_page_detail15" });
     setFormData({
       name: "",
       email: "",

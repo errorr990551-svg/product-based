@@ -1,6 +1,7 @@
 import { useForm } from "react-hook-form";
 import { useState } from "react";
 import api from "../services/api";
+import trackEvent from "../utils/trackEvent";
 
 export default function ComplaintForm() {
   const { register, handleSubmit, reset, formState: { errors } } = useForm();
@@ -40,6 +41,7 @@ export default function ComplaintForm() {
     const response = await api.post("/complaint", formData);
 
     if (response.data && response.data.success) {
+      trackEvent("complaint_submit", { form_name: "complaint" });
       setMessage({
         text: response.data.message || "Complaint submitted successfully!",
         type: "success",

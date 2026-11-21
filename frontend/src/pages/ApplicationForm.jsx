@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 
 import api from "../services/api";
+import trackEvent from "../utils/trackEvent";
 
 const ApplicationForm = () => {
   const [formData, setFormData] = useState({
@@ -49,6 +50,7 @@ const ApplicationForm = () => {
     const response = await api.post("/apply", data);
 
     if (response.data && response.data.success) {
+      trackEvent("job_application", { form_name: "careers" });
       setMessage({
         text: response.data.message || "Application submitted successfully!",
         type: "success",

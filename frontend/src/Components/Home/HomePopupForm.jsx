@@ -186,6 +186,7 @@ import ReactDOM from "react-dom";
 import api from "../../services/api";
 import { useState } from "react";
 import { usePopup } from "../../context/PopupContext";
+import trackEvent from "../../utils/trackEvent";
 
 const HomePopupForm = ({ isOpen, onClose, purpose }) => {
   const { revealContactDetails } = usePopup();
@@ -241,6 +242,7 @@ const HomePopupForm = ({ isOpen, onClose, purpose }) => {
       
       if (response.data && response.data.success) {
         setSuccess(response.data.message || "Message sent successfully!");
+        trackEvent("generate_lead", { form_name: "popup", popup_purpose: purpose });
         if (purpose === "reveal_contact") {
           revealContactDetails();
         }

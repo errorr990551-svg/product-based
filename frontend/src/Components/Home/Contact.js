@@ -3,6 +3,7 @@ import React, { useState } from "react";
 import { Container, Row, Col, Form, Button, Alert } from "react-bootstrap";
 import "./Contact.css";
 import api from "../../services/api";
+import trackEvent from "../../utils/trackEvent";
 import { usePopup } from "../../context/PopupContext";
 import LazyIframe from "../LazyIframe";
 
@@ -45,6 +46,7 @@ const Contact = () => {
       
       if (response.data && response.data.success) {
         setSuccess(response.data.message || "Your message has been sent successfully!");
+        trackEvent("generate_lead", { form_name: "contact_page" });
         setFormData({
           name: "",
           email: "",
