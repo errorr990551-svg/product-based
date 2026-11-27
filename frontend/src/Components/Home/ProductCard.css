@@ -20,6 +20,13 @@ section {
   background-color: white;
 } */
 
+/* .product-card is a flex row, so without this the icon box is only as wide as the
+   title text until the lazy icon loads, then widens and pushes the title down (CLS).
+   Loaded, it already fills the card at every screen width, so nothing looks different. */
+.product-card > .iconn-box {
+  flex-grow: 1;
+}
+
 .iconn-box img {
   width: 100%;
   height: 100%;

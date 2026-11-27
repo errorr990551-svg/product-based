@@ -24,7 +24,7 @@ function AboutUsSection() {
             <div className="col-md-5 text-end position-relative">
               <div className="team-image-wrapper ms-md-0 me-md-3 mx-auto">
                 <div className="blur-bg"></div>
-                <img src={teamImage} alt="The IOTAFLOW Systems engineering team and problem solvers led by Mr. Pankaj Malik" className="img-fluid position-relative" loading="lazy" />
+                <img src={teamImage} alt="The IOTAFLOW Systems engineering team and problem solvers led by Mr. Pankaj Malik" className="img-fluid position-relative" width={1600} height={1800} fetchPriority="high" />
               </div>
             </div>
 

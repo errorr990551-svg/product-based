@@ -1,7 +1,7 @@
 import React, { Suspense, lazy } from "react";
 import './index.css';
 import "./App.css";
-import { useEffect } from "react";
+import { useLayoutEffect } from "react";
 import { useLocation } from "react-router-dom";
 
 
@@ -104,17 +104,19 @@ function HomePage() {
   return (
     <>
       <BannerSlider />
-      <Suspense fallback={<div className="tw-py-20 tw-text-center">Loading section...</div>}>
-        <ProductsSection />
-        <WhyChooseUs />
-        <CoreValues />
-        <OurPartners />
-        <HeroSection />
-        <StatsModern />
-        <ClientsSection />
-        <MoreAboutUs />
-        <FAQSection />
-      </Suspense>
+      {/* No inner Suspense here on purpose: on a click from another page React then keeps
+          the old page on screen until the home sections have downloaded, instead of showing a
+          short "Loading section..." block that made the footer jump (CLS). On a first visit
+          preloadRoute() downloads these sections before React starts. */}
+      <ProductsSection />
+      <WhyChooseUs />
+      <CoreValues />
+      <OurPartners />
+      <HeroSection />
+      <StatsModern />
+      <ClientsSection />
+      <MoreAboutUs />
+      <FAQSection />
     </>
   );
 }
@@ -122,14 +124,17 @@ function HomePage() {
 function ScrollHandler() {
   const { pathname, hash } = useLocation();
 
-  useEffect(() => {
+  // useLayoutEffect + "instant": jump to the top BEFORE the new page is painted.
+  // A smooth scroll from the old position let late images above the screen push
+  // the content around during the glide (counted as layout shift / CLS).
+  useLayoutEffect(() => {
     if (hash) {
       const element = document.querySelector(hash);
       if (element) {
         element.scrollIntoView({ behavior: "smooth", block: "start" });
       }
     } else {
-      window.scrollTo(0, 0);
+      window.scrollTo({ top: 0, left: 0, behavior: "instant" });
     }
   }, [pathname, hash]);
 
