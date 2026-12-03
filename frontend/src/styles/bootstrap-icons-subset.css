@@ -1,0 +1,36 @@
+/* Bootstrap Icons v1.13.1 (MIT, https://github.com/twbs/icons/blob/main/LICENSE), cut down to the
+   icons this site uses. The full font is 134 KB; this one holds only the glyphs below.
+   To use another icon: add its name to this list and re-run the subset (fonttools pyftsubset)
+   on node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff2. */
+@font-face {
+  font-display: block;
+  font-family: "bootstrap-icons";
+  src: url("./fonts/bootstrap-icons-subset.woff2") format("woff2");
+}
+
+.bi::before,
+[class^="bi-"]::before,
+[class*=" bi-"]::before {
+  display: inline-block;
+  font-family: bootstrap-icons !important;
+  font-style: normal;
+  font-weight: normal !important;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  vertical-align: -.125em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.bi-check-circle-fill::before { content: "\f26a"; }
+.bi-twitter-x::before { content: "\f8db"; }
+.bi-telephone::before { content: "\f5c1"; }
+.bi-linkedin::before { content: "\f472"; }
+.bi-instagram::before { content: "\f437"; }
+.bi-youtube::before { content: "\f62b"; }
+.bi-quote::before { content: "\f6b0"; }
+.bi-geo-alt::before { content: "\f3e8"; }
+.bi-envelope::before { content: "\f32f"; }
+.bi-chevron-up::before { content: "\f286"; }
+.bi-chevron-right::before { content: "\f285"; }

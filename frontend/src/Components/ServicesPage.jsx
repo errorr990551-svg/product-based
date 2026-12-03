@@ -1,4 +1,4 @@
-import "bootstrap-icons/font/bootstrap-icons.css";
+import "../styles/bootstrap-icons-subset.css";
 import React, { useEffect } from 'react';
 
 // --- Actual Images for "On-site service support" section ---

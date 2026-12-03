@@ -1,6 +1,8 @@
 import React from 'react';
 import './AboutUsSection.css';
 import teamImage from '../../images/about us website img.webp';  // Your single team image
+import teamImage800 from '../../images/about us website img-800.webp';
+import teamImage1100 from '../../images/about us website img-1100.webp';
 import KPISection from './KPISection';
 
 //import AnimatedVideoSection from './AnimatedVideoSection';
@@ -24,7 +26,7 @@ function AboutUsSection() {
             <div className="col-md-5 text-end position-relative">
               <div className="team-image-wrapper ms-md-0 me-md-3 mx-auto">
                 <div className="blur-bg"></div>
-                <img src={teamImage} alt="The IOTAFLOW Systems engineering team and problem solvers led by Mr. Pankaj Malik" className="img-fluid position-relative" width={1600} height={1800} fetchPriority="high" />
+                <img src={teamImage} srcSet={`${encodeURI(teamImage800)} 800w, ${encodeURI(teamImage1100)} 1100w`} sizes="(min-width: 768px) 40vw, 94vw" alt="The IOTAFLOW Systems engineering team and problem solvers led by Mr. Pankaj Malik" className="img-fluid position-relative" width={1600} height={1800} fetchPriority="high" />
               </div>
             </div>
 

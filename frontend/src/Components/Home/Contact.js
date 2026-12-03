@@ -1,4 +1,4 @@
-import "bootstrap-icons/font/bootstrap-icons.css";
+import "../../styles/bootstrap-icons-subset.css";
 import React, { useState } from "react";
 import { Container, Row, Col, Form, Button, Alert } from "react-bootstrap";
 import "./Contact.css";

@@ -1,6 +1,6 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import "bootstrap-icons/font/bootstrap-icons.css";
+import "../styles/bootstrap-icons-subset.css";
 import Logo from "../images/Iotaf logo icon.webp";
 import "./Footer.css";
 import { Link } from "react-router-dom";

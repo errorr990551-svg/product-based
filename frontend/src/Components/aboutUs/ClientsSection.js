@@ -51,7 +51,7 @@ function ClientsSection() {
           <div className="slider-track">
             {[...logos, ...logos].map((logo, idx) => (
               <div className="client-logo" key={idx}>
-                <img src={logo} alt={`Client ${idx + 1}`} />
+                <img src={logo} alt={`Client ${idx + 1}`} loading="lazy" />
               </div>
             ))}
           </div>
