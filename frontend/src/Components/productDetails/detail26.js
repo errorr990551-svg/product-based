@@ -10,6 +10,8 @@ import { FaRegFilePdf } from "react-icons/fa6";
 import img1 from "../../images/d26a.webp";
 import img2 from "../../images/d26b.webp";
 import img3 from "../../images/d26c.webp";
+import newImg1 from "../../images/d26-new1.webp";
+import newImg2 from "../../images/d26-new2.webp";
 import pipingImg from "../../images/d26-piping.webp";
 
 // Related product images
@@ -28,8 +30,10 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import EnquiryButton from "../common/EnquiryButton";
 
 function ProductDetail() {
-  const images = [img1, img2, img3];
+  const images = [newImg1, newImg2, img1, img2, img3];
   const imageAlts = [
+    "IOTAFLOW Fire Pump Test Meter on red grooved-end body with dial gauge and impulse hoses",
+    "IOTAFLOW Fire Pump Test Meter side view with dial gauge, ball valves and high and low pressure tappings",
     "IOTAFLOW Fire Pump Test Meter with differential pressure dial gauge on red carbon steel venturi body",
     "Fire pump test meter dial gauge reading flow (m3/h) and differential pressure (mmWC)",
     "Fire pump test meter technical drawing - front and side view",
