@@ -43,7 +43,7 @@ For quotes and product selection, send an enquiry through the contact page: http
 
 - [Smart D+ Single-Jet Water Meter (Apator Powogaz)](https://iotaflow.com/product-detail/detail9): For homes, businesses and municipalities.
 - [Woltmann Turbine Hot & Cold Water Meter](https://iotaflow.com/product-detail/detail10): Bulk water measurement in industry and waterworks.
-- [Fire Pump Test Meter](https://iotaflow.com/product-detail/detail26): UL certified, NFPA 20/25 flow tests, DN100–DN250.
+- [Fire Pump Test Meter](https://iotaflow.com/product-detail/detail26): UL complied, NFPA 20/25 flow tests, DN100–DN250.
 
 ## Oil and liquid flow meters
 

@@ -105,7 +105,7 @@ export const machilipatnamSeoData = {
           title: "Port Development and Coastal Industry in Machilipatnam",
           paragraphs: [
             "Machilipatnam is the headquarters of Krishna district, and a new deep-water port is being built along its coast. Port construction and the industries expected to follow will need flow measurement for fuel, water supply, firefighting systems and effluent.",
-            "Contoil and oval gear oil meters give accurate records for diesel and fuel oil, and our UL-listed fire pump test meters help verify firefighting pump performance. Electromagnetic and ultrasonic meters handle fresh water and seawater lines."
+            "Contoil and oval gear oil meters give accurate records for diesel and fuel oil, and our UL complied fire pump test meters help verify firefighting pump performance. Electromagnetic and ultrasonic meters handle fresh water and seawater lines."
           ],
         },
         {
@@ -176,7 +176,7 @@ export const machilipatnamSeoData = {
     },
     {
       q: "Do you supply fire pump test meters for new port facilities?",
-      a: "Yes. Our fire pump test meter is UL certified and available from DN100 to DN250. It is used to test fire pump performance at rated and peak flow as required by fire safety standards.",
+      a: "Yes. Our fire pump test meter is UL complied and available from DN100 to DN250. It is used to test fire pump performance at rated and peak flow as required by fire safety standards.",
     },
   ],
 };

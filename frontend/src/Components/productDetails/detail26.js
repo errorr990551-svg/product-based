@@ -139,9 +139,9 @@ function ProductDetail() {
   return (
     <div className="text-dark">
       <SEO
-        title="Fire Pump Test Meter | UL Certified, DN100–DN250 | IOTAFLOW"
-        description="UL certified fire pump test meter for NFPA 20/25 flow tests. Carbon steel venturi body, ±2% FS dial, DN100–DN250, Grooved/ANSI/Butt Weld ends, up to 500 psi."
-        keywords="fire pump test meter, fire pump flow meter, fire pump testing flow meter, UL certified fire pump test meter, NFPA 20 fire pump test meter, venturi fire flow meter, fire protection flow meter, IOTAFLOW fire pump meter"
+        title="Fire Pump Test Meter | UL Complied, DN100–DN250 | IOTAFLOW"
+        description="UL complied fire pump test meter for NFPA 20/25 flow tests. Carbon steel venturi body, ±2% FS dial, DN100–DN250, Grooved/ANSI/Butt Weld ends, up to 500 psi."
+        keywords="fire pump test meter, fire pump flow meter, fire pump testing flow meter, UL complied fire pump test meter, NFPA 20 fire pump test meter, venturi fire flow meter, fire protection flow meter, IOTAFLOW fire pump meter"
       />
 
       <div className="container py-5">
@@ -214,7 +214,7 @@ function ProductDetail() {
                 <span>
                   <img src={arrowIcon} alt="" className="Icon" />
                 </span>
-                UL certified fire pump test meter for accurate, repeatable flow testing.
+                UL complied fire pump test meter for accurate, repeatable flow testing.
               </li>
               <li className="mb-2 list-item-with-icon">
                 <span>
@@ -320,7 +320,7 @@ function ProductDetail() {
                   valves. Its dual-scale dial shows flow rate and differential pressure directly –
                   no charts, conversions or external power needed. It is available with Grooved,
                   ANSI 150, ANSI 300 and Butt Weld connections, in line sizes from DN100 to DN250,
-                  and is UL certified for fire protection service.
+                  and is UL complied for fire protection service.
                 </p>
                 <p className="tw-text-gray-700 tw-leading-relaxed">
                   Ideal for fire protection contractors, facility managers and plant safety teams
@@ -445,7 +445,7 @@ function ProductDetail() {
                     rooms
                   </li>
                   <li>
-                    <strong>UL Certified</strong> – Approved for fire protection service
+                    <strong>UL Complied</strong>
                   </li>
                   <li>
                     <strong>Rugged Carbon Steel Body</strong> – Built for permanent installation in
@@ -600,7 +600,7 @@ function ProductDetail() {
                       <td>
                         <b>Approval</b>
                       </td>
-                      <td>UL Certified</td>
+                      <td>UL Complied</td>
                     </tr>
                     <tr>
                       <td>
