@@ -567,6 +567,233 @@ function ProductCategoriesSeo({ categoriesData }) {
 }
 
 // ====================================================================
+// 🔹 DEEP-CONTENT SECTIONS (only render when a city's data provides them)
+// ====================================================================
+
+// Which meter for which fluid: facts taken from the product pages themselves
+const FLUID_GUIDE = [
+  { fluid: "Borewell, raw & process water", type: "Electromagnetic or inline ultrasonic", models: [["MF-PRO Electromagnetic", "/product-detail/detail7"], ["Robust™ Inline Ultrasonic", "/product-detail/detail2"]], why: "MF-PRO is full-bore and CGWA compliant with data transfer to CPCB, SPCB and NIC; Robust™ has no moving parts and a 10-year battery." },
+  { fluid: "ETP / STP effluent & slurries", type: "Electromagnetic", models: [["MF-PRO Electromagnetic", "/product-detail/detail7"]], why: "Full-bore design handles wastewater and slurries with no obstruction in the pipe." },
+  { fluid: "Open channels, drains & part-filled pipes", type: "Area-velocity (Doppler)", models: [["AV5500 Open Channel", "/product-detail/detail6"]], why: "Measures velocity and level together, without building flumes or weirs." },
+  { fluid: "Running pipelines that cannot be cut", type: "Clamp-on / insertion ultrasonic", models: [["UF-1500 Clamp-On", "/product-detail/detail4"], ["UF-1500 Insertion", "/product-detail/detail3"]], why: "Clamp-on fits outside the pipe with no cutting or shutdown; insertion type suits large-diameter mains." },
+  { fluid: "Saturated & superheated steam", type: "Vortex", models: [["VFM Inline Vortex", "/product-detail/detail16"], ["IVF Insertion Vortex", "/product-detail/detail18"]], why: "Temperature and pressure compensation; the insertion version is economical on large lines." },
+  { fluid: "Compressed air & nitrogen", type: "Ultrasonic air / thermal mass", models: [["TRX Air Flow Meter", "/product-detail/detail14"], ["SCHMIDT Thermal Mass", "/product-detail/detail15"]], why: "Built for leak detection and energy audits; thermal mass reads mass flow directly." },
+  { fluid: "Natural gas, PNG & LPG", type: "Turbine / rotary PD / ultrasonic gas", models: [["EQZ Turbine Gas Meter", "/product-detail/detail19"], ["GasPro RPD Gas Meter", "/product-detail/detail21"]], why: "EQZ offers wide rangeability; GasPro RPD covers DN25–DN200 and is MID certified." },
+  { fluid: "Biogas", type: "Ultrasonic (biogas)", models: [["UF-BioSonic", "/product-detail/detail22"]], why: "Made for digesters, landfills, WWTPs and bio-methane plants." },
+  { fluid: "Diesel, furnace oil & lube oil", type: "Positive displacement", models: [["Contoil® RPD Oil Meter", "/product-detail/detail11"], ["Oval Gear Meter", "/product-detail/detail12"]], why: "Contoil® accuracy is independent of temperature or viscosity; oval gear suits viscous and flammable liquids." },
+  { fluid: "Chilled & hot water energy (HVAC)", type: "Ultrasonic BTU meter", models: [["Ultrasonic BTU Meter", "/product-detail/detail17"]], why: "Thermal energy metering for HVAC, chilled water and district heating." },
+  { fluid: "Hazardous (flameproof) areas", type: "Remote-mount electromagnetic", models: [["MF-TER Flameproof", "/product-detail/detail7b"]], why: "Ex d IIC T6 flameproof transmitter with ±0.2% accuracy." },
+  { fluid: "Fire pump flow testing", type: "Venturi test meter", models: [["Fire Pump Test Meter", "/product-detail/detail26"]], why: "UL complied, for NFPA 20/25 tests, DN100–DN250." },
+];
+
+const CASE_STUDIES = {
+  1: { title: "Steel plant cooling flow monitoring", link: "/case-studies/1" },
+  2: { title: "Metro rail water management", link: "/case-studies/2" },
+  3: { title: "4-track ultrasonic meter for municipal water", link: "/case-studies/3" },
+  4: { title: "Area velocity meters in mining", link: "/case-studies/4" },
+  5: { title: "Hotel water & BTU metering", link: "/case-studies/5" },
+  6: { title: "PLC combustion control at an aluminium plant", link: "/case-studies/6" },
+};
+
+const SectionHeading = ({ children, sub }) => (
+  <div className="tw-mb-8">
+    <h2 className="tw-text-2xl md:tw-text-3xl tw-font-bold tw-mb-3">
+      <span className="tw-border-l-4 tw-border-yellow-400 tw-pl-3">{children}</span>
+    </h2>
+    {sub && <p className="tw-text-gray-600 tw-mb-0">{sub}</p>}
+  </div>
+);
+
+function IndustrialAreasSeo({ areas, intro, cityName }) {
+  if (!areas?.length) return null;
+  return (
+    <section className="tw-py-16 tw-bg-gray-50">
+      <Container>
+        <SectionHeading sub={intro}>Industrial Areas We Supply Flow Meters to in {cityName}</SectionHeading>
+        <div className="tw-overflow-x-auto">
+          <table className="tw-w-full tw-bg-white tw-border tw-border-gray-200 tw-text-left tw-text-sm md:tw-text-base">
+            <thead className="tw-bg-black tw-text-white">
+              <tr>
+                <th className="tw-p-3">Industrial area</th>
+                <th className="tw-p-3">Main industries</th>
+                <th className="tw-p-3">Typical flow measurement need</th>
+                <th className="tw-p-3">Suggested meter</th>
+              </tr>
+            </thead>
+            <tbody>
+              {areas.map((a) => (
+                <tr key={a.area} className="tw-border-t tw-border-gray-200 tw-align-top">
+                  <td className="tw-p-3 tw-font-semibold">{a.area}</td>
+                  <td className="tw-p-3">{a.industries}</td>
+                  <td className="tw-p-3">{a.need}</td>
+                  <td className="tw-p-3">
+                    {a.meters.map(([name, link], i) => (
+                      <React.Fragment key={link}>
+                        {i > 0 && ", "}
+                        <Link to={link} className="tw-text-black tw-font-medium">{name}</Link>
+                      </React.Fragment>
+                    ))}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </Container>
+    </section>
+  );
+}
+
+function FluidGuideSeo({ cityName }) {
+  return (
+    <section className="tw-py-16 tw-bg-white">
+      <Container>
+        <SectionHeading sub={`Not sure which flowmeter your ${cityName} plant needs? Start from the fluid you want to measure. Every model below is in the IOTAFLOW range, and each link opens its full specifications.`}>
+          Flow Meter Selection Guide for {cityName} Plants
+        </SectionHeading>
+        <div className="tw-overflow-x-auto">
+          <table className="tw-w-full tw-border tw-border-gray-200 tw-text-left tw-text-sm md:tw-text-base">
+            <thead className="tw-bg-[#ffcc00] tw-text-black">
+              <tr>
+                <th className="tw-p-3">What you measure</th>
+                <th className="tw-p-3">Meter type</th>
+                <th className="tw-p-3">IOTAFLOW model</th>
+                <th className="tw-p-3">Why it fits</th>
+              </tr>
+            </thead>
+            <tbody>
+              {FLUID_GUIDE.map((r) => (
+                <tr key={r.fluid} className="tw-border-t tw-border-gray-200 tw-align-top">
+                  <td className="tw-p-3 tw-font-semibold">{r.fluid}</td>
+                  <td className="tw-p-3">{r.type}</td>
+                  <td className="tw-p-3">
+                    {r.models.map(([name, link], i) => (
+                      <React.Fragment key={link}>
+                        {i > 0 && <br />}
+                        <Link to={link} className="tw-text-black tw-font-medium">{name}</Link>
+                      </React.Fragment>
+                    ))}
+                  </td>
+                  <td className="tw-p-3 tw-text-gray-700">{r.why}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="tw-mt-4 tw-mb-0 tw-text-gray-700">
+          To size the meter, check the flow velocity in your pipe with our free{" "}
+          <Link to="/flow-calculator" className="tw-font-semibold tw-text-black">flow velocity &amp; pipe size calculator</Link>.
+        </p>
+      </Container>
+    </section>
+  );
+}
+
+function ComplianceSeo({ compliance, cityName }) {
+  if (!compliance) return null;
+  return (
+    <section className="tw-py-16 tw-bg-gray-50">
+      <Container>
+        <SectionHeading sub={compliance.intro}>Flow Metering Compliance Checklist for {cityName}</SectionHeading>
+        <Row>
+          {compliance.items.map((it) => (
+            <Col key={it.title} md={6} className="tw-mb-5">
+              <div className="tw-bg-white tw-p-6 tw-rounded-lg tw-border-l-4 tw-border-yellow-400 tw-h-full tw-shadow-sm">
+                <h3 className="tw-text-lg tw-font-bold tw-mb-2">{it.title}</h3>
+                <p className="tw-text-gray-700 tw-mb-0">{it.text}</p>
+              </div>
+            </Col>
+          ))}
+        </Row>
+        <p className="tw-text-gray-700 tw-mb-0">
+          IOTAFLOW meters work with <Link to="/iotsense" className="tw-font-semibold tw-text-black">IOT Sense</Link> telemetry for CGWA and CPCB reporting, and our <Link to="/services" className="tw-font-semibold tw-text-black">services team</Link> provides NABL (ISO/IEC 17025) on-site calibration. Always confirm the exact conditions written in your own NOC or consent order.
+        </p>
+      </Container>
+    </section>
+  );
+}
+
+function HowToBuySeo({ cityName }) {
+  const steps = [
+    ["Share your application", `Fill in the enquiry form with the fluid, pipe size, flow range and site location in ${cityName}. Our engineers reply with the right meter and a quotation.`],
+    ["Sizing & selection", "We check velocity, pressure, temperature and straight-run length, and confirm the meter type, size, lining, electrodes and output (4-20 mA, pulse, Modbus)."],
+    ["Manufacture & fast delivery", "Meters are made at our New Delhi manufacturing unit, which runs on lean manufacturing for fast 7-day delivery of industrial flow meters."],
+    ["Installation & support", `Installation guidance, commissioning, NABL on-site calibration and AMC support for plants in and around ${cityName}.`],
+  ];
+  return (
+    <section className="tw-py-16 tw-bg-white">
+      <Container>
+        <SectionHeading>How to Order a Flowmeter in {cityName}</SectionHeading>
+        <Row>
+          {steps.map(([t, d], i) => (
+            <Col key={t} md={6} lg={3} className="tw-mb-5">
+              <div className="tw-h-full tw-p-6 tw-rounded-lg tw-border tw-border-gray-200">
+                <div className="tw-w-10 tw-h-10 tw-rounded-full tw-bg-[#ffcc00] tw-flex tw-items-center tw-justify-center tw-font-bold tw-mb-3">{i + 1}</div>
+                <h3 className="tw-text-lg tw-font-bold tw-mb-2">{t}</h3>
+                <p className="tw-text-gray-700 tw-mb-0">{d}</p>
+              </div>
+            </Col>
+          ))}
+        </Row>
+        <div className="tw-text-center tw-mt-4">
+          <EnquiryButton className="tw-bg-[#ffcc00] tw-text-black tw-px-8 tw-py-3 tw-rounded-full tw-font-bold tw-shadow-lg hover:tw-bg-black hover:tw-text-white tw-transition-all tw-duration-300">
+            Get a Quote for {cityName}
+          </EnquiryButton>
+        </div>
+      </Container>
+    </section>
+  );
+}
+
+function CaseStudiesSeo({ ids, cityName }) {
+  if (!ids?.length) return null;
+  return (
+    <section className="tw-py-12 tw-bg-gray-50">
+      <Container>
+        <SectionHeading sub={`Real IOTAFLOW projects in industries like those around ${cityName}.`}>Related Case Studies</SectionHeading>
+        <div className="tw-grid tw-grid-cols-1 md:tw-grid-cols-3 tw-gap-4">
+          {ids.map((id) => (
+            <Link key={id} to={CASE_STUDIES[id].link} className="tw-no-underline tw-bg-white tw-border tw-border-gray-200 tw-p-5 tw-rounded-lg tw-text-black hover:tw-border-[#ffd700]">
+              <span className="tw-font-semibold">{CASE_STUDIES[id].title}</span> &rarr;
+            </Link>
+          ))}
+        </div>
+      </Container>
+    </section>
+  );
+}
+
+// Service + FAQPage structured data (rendered into the prerendered HTML)
+function CityJsonLd({ cityName, slug, state, faqs, description }) {
+  const url = `https://iotaflow.com/${slug}`;
+  const graph = [
+    {
+      "@type": "Service",
+      "@id": `${url}#service`,
+      name: `Flow meter manufacturing and supply in ${cityName}`,
+      serviceType: "Industrial flow meter manufacturing, supply, installation and calibration",
+      description,
+      url,
+      provider: { "@id": "https://iotaflow.com/#organization", "@type": "Organization", name: "IOTAFLOW Systems Pvt. Ltd", url: "https://iotaflow.com" },
+      areaServed: {
+        "@type": "City",
+        name: cityName,
+        ...(state ? { containedInPlace: { "@type": "State", name: state } } : {}),
+      },
+    },
+  ];
+  if (faqs?.length) {
+    graph.push({
+      "@type": "FAQPage",
+      "@id": `${url}#faq`,
+      mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+    });
+  }
+  const json = JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c");
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: json }} />;
+}
+
+// ====================================================================
 // 🔹 MAIN COMPONENT
 // ====================================================================
 
@@ -620,6 +847,7 @@ const SeoPage = () => {
 
   // Aliases (e.g. "anantpur") point at the primary slug for the same city
   const canonicalSlug = cityAliases[slug] || slug;
+  const region = findRegion(canonicalSlug);
 
   const {
   featuresData,
@@ -646,12 +874,26 @@ const slidesWithImages = (seoData.slides || []).map((slide, index) => ({
         keywords={seoData.metaKeywords || `flow meter manufacturer ${formattedCityName}, industrial flow meter supplier ${formattedCityName}, ultrasonic flow meter ${formattedCityName}, electromagnetic flow meter ${formattedCityName}, industrial automation ${formattedCityName}`}
         canonicalPath={`/${canonicalSlug}`}
       />
+      <CityJsonLd cityName={formattedCityName} slug={canonicalSlug} state={region && region.state !== "Major Metro Cities" ? region.state : seoData.state} faqs={faqs} description={seoData.metaDescription || `Industrial flow meter manufacturer and supplier for ${formattedCityName}.`} />
       <BannerSliderSeo slides={slidesWithImages} />
       <RightChoiceSeo featuresData={featuresData} />
       <MainContentSeo seoContent={seoContent} cityName={formattedCityName} />
+      {seoData.industrialAreas && (
+        <>
+          <IndustrialAreasSeo areas={seoData.industrialAreas} intro={seoData.industrialAreasIntro} cityName={formattedCityName} />
+          <FluidGuideSeo cityName={formattedCityName} />
+        </>
+      )}
       <ProductsSeo />
       <OurClients />
       <InstrumentationSuppliersSeo instrumentation={instrumentation} cityName={formattedCityName } />
+      {seoData.industrialAreas && (
+        <>
+          <ComplianceSeo compliance={seoData.compliance} cityName={formattedCityName} />
+          <HowToBuySeo cityName={formattedCityName} />
+          <CaseStudiesSeo ids={seoData.caseStudies} cityName={formattedCityName} />
+        </>
+      )}
       <YtSeo />
       <Faqs faqs={faqs} />
       <NearbyCities slug={canonicalSlug} cityName={formattedCityName} />

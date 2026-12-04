@@ -135,8 +135,9 @@ const renderBodies = async (routes) => {
         await page.waitForTimeout(300);
         const rendered = await page.evaluate(() => {
           const root = document.getElementById('root');
-          // Drop scripts/iframes injected by components; they re-run when React mounts
-          root.querySelectorAll('script, iframe').forEach((el) => el.remove());
+          // Drop scripts/iframes injected by components; they re-run when React mounts.
+          // Keep JSON-LD so search engines see the page's structured data without JS.
+          root.querySelectorAll('script:not([type="application/ld+json"]), iframe').forEach((el) => el.remove());
           return {
             rootHtml: root.innerHTML,
             styles: [...document.querySelectorAll('link[rel="stylesheet"]')].map((l) => l.getAttribute('href')),

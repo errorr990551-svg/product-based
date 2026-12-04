@@ -248,6 +248,87 @@ export const marketData = [
       { name: "Indore", link: "/indore" },
     ],
   },
+  {
+    state: "Chandigarh",
+    cities: [
+      { name: "Chandigarh", link: "/chandigarh" },
+    ],
+  },
+  {
+    state: "Haryana",
+    cities: [
+      { name: "Gurugram", link: "/gurugram" },
+      { name: "Faridabad", link: "/faridabad" },
+    ],
+  },
+  {
+    state: "Maharashtra",
+    cities: [
+      { name: "Mumbai", link: "/mumbai" },
+      { name: "Pune", link: "/pune" },
+      { name: "Thane", link: "/thane" },
+      { name: "Nagpur", link: "/nagpur" },
+      { name: "Nashik", link: "/nashik" },
+      { name: "Aurangabad", link: "/aurangabad" },
+    ],
+  },
+  {
+    state: "Odisha",
+    cities: [
+      { name: "Bhubaneswar", link: "/bhubaneswar" },
+    ],
+  },
+  {
+    state: "Punjab",
+    cities: [
+      { name: "Ludhiana", link: "/ludhiana" },
+      { name: "Amritsar", link: "/amritsar" },
+    ],
+  },
+  {
+    state: "Rajasthan",
+    cities: [
+      { name: "Jaipur", link: "/jaipur" },
+      { name: "Jodhpur", link: "/jodhpur" },
+    ],
+  },
+  {
+    state: "Tamil Nadu",
+    cities: [
+      { name: "Chennai", link: "/chennai" },
+      { name: "Coimbatore", link: "/coimbatore" },
+      { name: "Madurai", link: "/madurai" },
+    ],
+  },
+  {
+    state: "Telangana",
+    cities: [
+      { name: "Hyderabad", link: "/hyderabad" },
+      { name: "Warangal", link: "/warangal" },
+    ],
+  },
+  {
+    state: "Uttar Pradesh",
+    cities: [
+      { name: "Lucknow", link: "/lucknow" },
+      { name: "Kanpur", link: "/kanpur" },
+      { name: "Noida", link: "/noida" },
+      { name: "Ghaziabad", link: "/ghaziabad" },
+    ],
+  },
+  {
+    state: "Uttarakhand",
+    cities: [
+      { name: "Dehradun", link: "/dehradun" },
+      { name: "Haridwar", link: "/haridwar" },
+    ],
+  },
+  {
+    state: "West Bengal",
+    cities: [
+      { name: "Kolkata", link: "/kolkata" },
+    ],
+  },
 ];
 
 // Returns the state and the other cities in it for a city slug, or null

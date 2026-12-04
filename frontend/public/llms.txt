@@ -11,6 +11,7 @@ For quotes and product selection, send an enquiry through the contact page: http
 - [Vendor approvals](https://iotaflow.com/about-us/approval): Approved and enlisted flow meter vendor for PSUs and industries, including NTPC.
 - [Lean manufacturing](https://iotaflow.com/lean-manufacturing): How 2 Second Lean, Kanban and Gemba walks support 7-day delivery.
 - [Cities served](https://iotaflow.com/market-area): Regions and cities across India.
+- New city pages: [Pune](https://iotaflow.com/pune), [Nagpur](https://iotaflow.com/nagpur), [Nashik](https://iotaflow.com/nashik), [Aurangabad](https://iotaflow.com/aurangabad), [Thane](https://iotaflow.com/thane), [Coimbatore](https://iotaflow.com/coimbatore), [Madurai](https://iotaflow.com/madurai), [Kolkata](https://iotaflow.com/kolkata), [Lucknow](https://iotaflow.com/lucknow), [Kanpur](https://iotaflow.com/kanpur), [Noida](https://iotaflow.com/noida), [Ghaziabad](https://iotaflow.com/ghaziabad), [Gurugram](https://iotaflow.com/gurugram), [Faridabad](https://iotaflow.com/faridabad), [Jaipur](https://iotaflow.com/jaipur), [Jodhpur](https://iotaflow.com/jodhpur), [Ludhiana](https://iotaflow.com/ludhiana), [Amritsar](https://iotaflow.com/amritsar), [Chandigarh](https://iotaflow.com/chandigarh), [Bhubaneswar](https://iotaflow.com/bhubaneswar), [Dehradun](https://iotaflow.com/dehradun), [Haridwar](https://iotaflow.com/haridwar), [Warangal](https://iotaflow.com/warangal). Flowmeter manufacturer and supplier pages with industrial areas, compliance and FAQs.
 
 ## Electromagnetic flow meters
 
