@@ -52,7 +52,13 @@ function ProductDetail() {
         size: "2.24 MB",
       },
     ],
-    manual: [],
+    manual: [
+      {
+        title: "Fire Pump Test Meter User Manual (Installation & Operation Guide)",
+        path: "/documents/Fire Pump Test Meter User Manual.pdf",
+        size: "728 KB",
+      },
+    ],
   });
 
   // Helper function to format bytes into KB/MB/GB
@@ -687,6 +693,18 @@ function ProductDetail() {
                       <span className="download-size">
                         {file.path === "#" ? "(PDF) Available on Request" : `(PDF) ${file.size}`}
                       </span>
+                    </div>
+                  </a>
+                ))}
+              </div>
+              <div className="col-md-6">
+                <h2 className="download-heading h4">Manual</h2>
+                {downloadFiles.manual.map((file, index) => (
+                  <a key={`manual-${index}`} href={file.path} download className="download-item">
+                    <FaRegFilePdf className="pdf-icon-fa" />
+                    <div className="download-info">
+                      <span className="download-title">{file.title}</span>
+                      <span className="download-size">(PDF) {file.size}</span>
                     </div>
                   </a>
                 ))}
