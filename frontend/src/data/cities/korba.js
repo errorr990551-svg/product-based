@@ -1,153 +1,42 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const korbaSeoData = {
+export const korbaSeoData = cityPage({
   city: "Korba",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Korba | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Korba, Industrial Instrumentation Suppliers Chhattisgarh, Electromagnetic Flow Meter Korba, Ultrasonic Flowmeter Korba, NABL Calibration Korba, IOTAFLOW Chhattisgarh",
-  metaDescription: "Flow meter manufacturer in Korba: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for Korba’s massive thermal power plants.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation in Korba Thermal Power Plants and Coal Mines",
-      subHeading: "",
-      text: "Providing professional flow meter installation for the energy capital of Chhattisgarh, supporting NTPC and CSEB power plants.",
-      alt: "Industrial Flow Meter Installation in Korba Thermal Power Plants and Coal Mines",
-      title: "IOTAFLOW Industrial Instrumentation Korba"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Korba Aluminum Refining (BALCO) and Water Treatment",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for aluminum refining processes and large-scale industrial water treatment.",
-      alt: "Precision Electromagnetic Flow Meter for Korba Aluminum Refining (BALCO) and Water Treatment",
-      title: "IOTAFLOW Electromagnetic Meter Korba"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Korba Energy and Mining Zones",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring industrial accuracy across Korba’s extensive industrial belts.",
-      alt: "NABL Traceable Calibration Services for Korba Energy and Mining Zones",
-      title: "IOTAFLOW Calibration Lab Korba"
-    },
+  state: "Chhattisgarh",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Korba | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Korba for power stations, the BALCO smelter and Gevra coal mines: cooling water, ash slurry, gas and fuel meters.",
+  metaKeywords: "flowmeter manufacturer in korba, flowmeter supplier in korba, flow meter korba, balco flow meter, ntpc korba flow meter, gevra mine water meter, power plant cooling water meter, aluminium smelter flow meter",
+  tagline: "Flow meters for Korba's power stations, aluminium smelter and open-cast coal mines.",
+  hero: [
+    ["Cooling and Ash Water Meters for Korba Power Stations","Insertion, clamp-on and electromagnetic meters for large circuits."],
+    ["Gas, Air and Fuel Metering for Smelter and Mine Operations","Thermal mass, TRX and Contoil® meters for plants and fleets."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description:
-        "With over 25+ years of expertise as a Flowmeter Manufacturer in Korba, IOTAFLOW delivers deep technical knowledge in process instrumentation for large-scale energy production.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description:
-        "We offer bespoke flow measurement solutions in Korba, tailoring meter configurations to meet specific pipeline sizes and extreme thermal requirements in power plants.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description:
-        "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international clients in the Korba region.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description:
-        "We are committed to serving industries across Korba, including BALCO, NTPC, and the surrounding mining complexes with zero-defect product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description:
-        "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Korba.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description:
-        "Every flowmeter supplied in Korba is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Korba is often called the power capital of India. NTPC's Korba super thermal station and several state power plants run here, fed by coal from SECL's Gevra and Kusmunda mines, which are among the largest open-cast mines in Asia. Korba is also home to the BALCO aluminium smelter and its captive power plant, along with a large base of contractors and engineering suppliers.",
+    "IOTAFLOW makes flow meters in New Delhi and supplies Korba with meters for cooling water, ash slurry, mine water, process gases, compressed air and fuel.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Korba",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Korba, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our industrial partners in Chhattisgarh's power hub receive durable, high-efficacy products tailored to the specific thermal and mechanical requirements of the local heavy industries.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Korba",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Korba, we provide the technical reliability that energy-critical infrastructure demands. Our extensive inventory serves the critical needs of large-scale thermal power stations, aluminum smelting processes, and regional coal mining operations. From the central industrial zones to the remote mining sites, we act as a trusted partner, ensuring every facility is meticulously equipped.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Korba",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Korba, providing local power plant laboratories and mining departments with a robust verification service designed for high-standard accuracy. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the Korba region.",
-          ],
-        }
-      ],
-    },
+  users: "We supply operations and maintenance teams at power stations, contractors at the aluminium smelter, mine and washery operators, engineering suppliers, and township water and hospital teams in Korba.",
+  focus: [
+    "Flow Measurement for Power and Aluminium",
+    "Thermal plants circulate huge volumes of cooling and ash-handling water. UF-1500 insertion meters measure large mains, clamp-on meters check pump performance during operation, and electromagnetic meters handle ash slurry. Our steel plant cooling case study shows a similar approach.",
+    "Aluminium smelting uses compressed air, process gases and fuel in furnaces and casting. Thermal mass and TRX meters on each line, and burner-level fuel metering, support combustion control. Our aluminium plant case study covers PLC-based combustion control.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Robust solutions optimized for Korba's aluminum refining and industrial water treatment systems.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "High-precision measurement for thermal power auxiliaries and municipal networks in Chhattisgarh.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Specialized meters for high-temperature steam and gas monitoring in Korba's energy sector.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Accurate air and gas measurement for combustion control and industrial safety in power plants.",
-    },
+  areasIntro: "Korba's flow measurement needs come almost entirely from power, metals and mining.",
+  areas: [
+    ["NTPC & state power stations","Thermal power","Cooling water, ash slurry, make-up water",["insertion","clamp","mf"]],
+    ["BALCO smelter & power plant","Aluminium, captive power","Compressed air, process gases, fuel oil",["trx","schmidt","contoil"]],
+    ["Gevra & Kusmunda mines","Open-cast coal mining","Mine dewatering, diesel",["mf","av","contoil"]],
+    ["Engineering & fabrication","Contractors, repair shops","Compressed air, utility water",["trx","robust"]],
+    ["Townships & hospitals","Residential, healthcare","Domestic water, STP outlet",["robust","mf"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Korba",
-    paragraphs: [
-      "Accurate measurement is critical for regional energy stability, safety, and operational efficiency. Our flowmeters in Korba are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in demanding environments like power plant boiler feed lines.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Korba. From automated setups in the power plant auxiliaries to monitoring systems in municipal water works, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern industrial processes.",
-      "Our solutions help industries across Korba minimize downtime, improve resource control, and maintain strict quality compliance standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["CECB consent conditions","Power, metal and mining units need Chhattisgarh Environment Conservation Board consent, with records of water drawn and effluent discharged."],
+    ["Water use limits for power plants","Thermal plants are expected to report specific water consumption. Meters on intake, make-up and blowdown give the figure."],
+  ],
+  cases: [6,1,4],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Korba?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for power plants, mines, and aluminum units located within Korba and surrounding areas.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Korba?",
-      a: "We offer expedited shipping to Korba, ensuring delivery within a few business days depending on the specific customization and regional logistics.",
-    },
-    {
-      q: "Can your flowmeters withstand the high heat of power plant environments in Korba?",
-      a: "Absolutely. Our meters are engineered with high-grade materials specifically designed to maintain accuracy and durability in the high-temperature industrial environments of Korba.",
-    },
+    ["Which meter measures ash slurry?","An MF-PRO electromagnetic meter with a suitable lining handles abrasive slurry with no obstruction."],
+    ["Can cooling water be measured without a shutdown?","Yes. The UF-1500 clamp-on meter reads flow from outside the pipe."],
+    ["Do you supply meters for smelter combustion control?","Yes. Gas and air meters with 4-20 mA or Modbus outputs feed the PLC that sets the fuel-air ratio."],
   ],
-};
+});

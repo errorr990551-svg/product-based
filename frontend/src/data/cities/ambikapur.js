@@ -1,182 +1,42 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const ambikapurSeoData = {
+export const ambikapurSeoData = cityPage({
   city: "Ambikapur",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Ambikapur | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Ambikapur, Industrial Instrumentation Suppliers Chhattisgarh, Electromagnetic Flow Meter Ambikapur, Ultrasonic Flowmeter Ambikapur, NABL Calibration Ambikapur, IOTAFLOW Chhattisgarh",
-  metaDescription: "Flow meter manufacturer in Ambikapur: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for Ambikapur’s coal mining sectors.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation in Ambikapur Coal Mining and Agro-Industrial Projects",
-      subHeading: "",
-      text: "Providing professional flow meter installation for the developing industrial landscape of Ambikapur Chhattisgarh.",
-      alt: "Industrial Flow Meter Installation in Ambikapur Coal Mining and Agro-Industrial Projects",
-      title: "IOTAFLOW Industrial Instrumentation Ambikapur"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Ambikapur Municipal Water Supply and Food Processing",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Ambikapur’s municipal networks and local food industries.",
-      alt: "Precision Electromagnetic Flow Meter for Ambikapur Municipal Water Supply and Food Processing",
-      title: "IOTAFLOW Electromagnetic Meter Ambikapur"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Ambikapur Technical and Mining Units",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring industrial accuracy across the Ambikapur and northern Chhattisgarh region.",
-      alt: "NABL Traceable Calibration Services for Ambikapur Technical and Mining Units",
-      title: "IOTAFLOW Calibration Lab Ambikapur"
-    },
+  state: "Chhattisgarh",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Ambikapur | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Ambikapur and Surguja for coal mines, rice mills, hospitals, Mainpat resorts and town water supply schemes.",
+  metaKeywords: "flowmeter manufacturer in ambikapur, flowmeter supplier in ambikapur, flow meter ambikapur, surguja flow meter, coal mine flow meter ambikapur, mainpat resort water meter, borewell flow meter ambikapur, hospital water meter ambikapur",
+  tagline: "Flow meters for Ambikapur and Surguja's coal mines, agro units, hospitals, resorts and water supply.",
+  hero: [
+    ["Mine Water and Diesel Meters for Surguja Coal Mines","Electromagnetic, open-channel and Contoil® meters for mines and fleets."],
+    ["Water Metering for Ambikapur Hospitals and Mainpat Resorts","Robust™ water meters and CGWA-compliant borewell meters."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description:
-        "With over 25+ years of expertise as a Flowmeter Manufacturer in Ambikapur, IOTAFLOW delivers deep technical knowledge in process instrumentation for industrial growth.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description:
-        "We offer bespoke flow measurement solutions in Ambikapur, tailoring meter configurations to meet specific pipeline sizes and local environment requirements.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description:
-        "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international clients in the Ambikapur region.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description:
-        "We are committed to serving industries across Ambikapur city and the surrounding northern Chhattisgarh districts with zero-defect product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description:
-        "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Ambikapur.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description:
-        "Every flowmeter supplied in Ambikapur is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Ambikapur is the headquarters of Surguja in northern Chhattisgarh, a hilly, forested region with large coal reserves in the Hasdeo-Arand and nearby coalfields. The town is a market for rice, maize and forest produce, has a medical college and hospitals, and serves visitors to the Mainpat hill station.",
+    "IOTAFLOW supplies Ambikapur from our New Delhi factory with meters for mine water, fuel, groundwater and building water.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Ambikapur",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Ambikapur, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our industrial partners in the northern hub receive durable, high-efficacy products tailored to the specific mechanical requirements of the local mining and agriculture sectors.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Ambikapur",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Ambikapur, we provide the technical reliability that modern industry demands. Our extensive inventory serves the critical needs of large-scale coal mining operations, regional food processing units, and municipal water management projects. From the central city hubs to the industrial developing zones, we act as a trusted partner.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Ambikapur",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Ambikapur, providing local laboratories and utility departments with a robust verification service designed for high-standard accuracy. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the Ambikapur region.",
-          ],
-        },
-        {
-          title: "Coal Mine Dewatering and Process Water in Surguja",
-          paragraphs: [
-            "Surguja district around Ambikapur is coal country, with underground and opencast mines in the Bishrampur and Hasdeo Arand fields. Mines pump large volumes of water out of the workings every day, and that water has to be measured for both pump efficiency and environmental reporting.",
-            "Mine water often carries coal fines and grit, so we recommend lined electromagnetic flow meters, which have no moving parts to wear. Clamp-on ultrasonic meters are a good option on existing pipes, and Contoil meters track the diesel used by dumpers and excavators."
-          ],
-        },
-        {
-          title: "Urban Water and Waste Management in Ambikapur",
-          paragraphs: [
-            "Ambikapur is known across India for its door-to-door waste segregation model, and the same attention to measurement helps its water supply. Bulk electromagnetic meters on treatment plant outlets and zonal mains show where water is lost between the plant and the tap.",
-            "For sewage and storm drains, the AV5500 open channel meter measures flow in partly filled pipes and channels. Where organic waste is turned into biogas, our UF-BioSonic ultrasonic biogas meter measures gas output even when it is wet and at low pressure."
-          ],
-        },
-        {
-          title: "Hospitals, Institutions and Small Industry",
-          paragraphs: [
-            "Ambikapur is the main medical and education centre of northern Chhattisgarh. Hospitals and hostels can cut water and energy bills by metering water, hot water and boiler steam, and BTU meters help larger buildings measure the energy used by air conditioning.",
-            "Rice mills and food processing units around the town benefit from simple steam and water metering. We deliver to Ambikapur with calibration certificates and guide your team through installation."
-          ],
-        }
-      ],
-    },
+  users: "In Ambikapur we work with coal mine operators and contractors, rice and agro mills, hospitals and the medical college, resorts and guest houses around Mainpat, and town water teams.",
+  focus: [
+    "Flow Measurement for Mining and Public Services",
+    "Coal mines pump water from pits to settling ponds and use it for dust suppression. Electromagnetic meters on pumping lines and AV5500 meters on open drains give the water record that clearances require, and Contoil® meters account for fleet diesel. Our mining case study shows this setup.",
+    "Hospitals and resorts in a hilly district often rely on borewells and tankers. Meters on each source and building line show what is used and where leaks occur.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Accurate solutions optimized for Ambikapur's municipal water networks and local food industrial units.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "High-precision measurement for municipal infrastructure and development projects across northern Chhattisgarh.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Reliable instruments for high-pressure steam and gas measurement in Ambikapur's industrial sector.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Specialized air and gas monitoring systems for advanced processing and industrial safety in Ambikapur.",
-    },
+  areasIntro: "Ambikapur's flow measurement users fall into these groups.",
+  areas: [
+    ["Surguja coal mines","Open-cast coal mining","Mine dewatering, dust suppression, diesel",["mf","av","contoil"]],
+    ["Rice & agro mills","Milling, forest produce","Boiler steam, borewell water",["vortex","mf"]],
+    ["Hospitals & medical college","Healthcare","Domestic water, STP outlet",["robust","mf"]],
+    ["Mainpat resorts & guest houses","Tourism","Borewells, guest water",["mf","robust"]],
+    ["Town water supply","Municipal schemes","Pumping mains",["mf","clamp"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Ambikapur",
-    paragraphs: [
-      "Accurate measurement is critical for regional growth, safety, and operational efficiency. Our flowmeters in Ambikapur are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in demanding environments common in northern Chhattisgarh.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Ambikapur. From automated plant setups in the developing mining zones to monitoring systems in municipal water works, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern industrial processes.",
-      "Our solutions help industries across Ambikapur minimize downtime, improve resource control, and maintain strict quality compliance standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["CECB consent conditions","Mines and processing units need Chhattisgarh Environment Conservation Board consent, with water and effluent records."],
+    ["Mine water discharge","Environmental clearances for mines generally require records of water pumped and discharged."],
+  ],
+  cases: [4,3,5],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Ambikapur?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for industries and utilities located within Ambikapur and surrounding areas.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Ambikapur?",
-      a: "We offer expedited shipping to Ambikapur, ensuring delivery within a few business days depending on the specific customization and regional logistics.",
-    },
-    {
-      q: "Can your flowmeters withstand Ambikapur’s environmental conditions?",
-      a: "Absolutely. Our meters are engineered with high-grade materials specifically designed to maintain accuracy and durability in the humid subtropical climate of the region.",
-    },
-    {
-      q: "Which flow meter is best for coal mine dewatering pumps?",
-      a: "A lined electromagnetic flow meter is the most reliable choice because mine water often carries fines and grit. It has no moving parts and does not block. If cutting the pipe is not possible, a clamp-on ultrasonic meter can be used.",
-    },
-    {
-      q: "Can you measure biogas from a waste processing plant?",
-      a: "Yes. The UF-BioSonic ultrasonic biogas flow meter is designed for wet, low-pressure biogas. It has no moving parts and can also indicate methane content, which helps plant operators judge the quality of the gas.",
-    },
+    ["Which meter suits a mine dewatering pump?","An MF-PRO electromagnetic meter handles water with suspended solids and has no moving parts."],
+    ["Can resorts meter their borewells?","Yes. The CGWA-compliant MF-PRO meter records every litre pumped."],
+    ["Do you supply meters in Surguja district?","Yes. We dispatch to Ambikapur and nearby mining areas, and our engineers visit for commissioning."],
   ],
-};
+});

@@ -1,153 +1,42 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const rajnandgaonSeoData = {
+export const rajnandgaonSeoData = cityPage({
   city: "Rajnandgaon",
-  metaTitle: "Flow Meter Manufacturer in Rajnandgaon | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Rajnandgaon, Industrial Instrumentation Suppliers Chhattisgarh, Electromagnetic Flow Meter Rajnandgaon, Ultrasonic Flowmeter Rajnandgaon, NABL Calibration Rajnandgaon, IOTAFLOW Chhattisgarh",
-  metaDescription: "Flow meter manufacturer in Rajnandgaon: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for Rajnandgaon’s agro-industries.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation in Rajnandgaon Agro-Industrial and Textile Units",
-      subHeading: "",
-      text: "Providing professional flow meter installation for the diverse industrial sectors of Rajnandgaon Chhattisgarh.",
-      alt: "Industrial Flow Meter Installation in Rajnandgaon Agro-Industrial and Textile Units",
-      title: "IOTAFLOW Industrial Instrumentation Rajnandgaon"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Rajnandgaon Municipal Water and Food Processing",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for agro-based industries and municipal water management projects.",
-      alt: "Precision Electromagnetic Flow Meter for Rajnandgaon Municipal Water and Food Processing",
-      title: "IOTAFLOW Electromagnetic Meter Rajnandgaon"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Rajnandgaon Technical and Industrial Units",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring industrial accuracy across the Rajnandgaon and surrounding districts.",
-      alt: "NABL Traceable Calibration Services for Rajnandgaon Technical and Industrial Units",
-      title: "IOTAFLOW Calibration Lab Rajnandgaon"
-    },
+  state: "Chhattisgarh",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Rajnandgaon | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Rajnandgaon for rice and dal mills, food units, Dongargarh's pilgrim services and water supply schemes.",
+  metaKeywords: "flowmeter manufacturer in rajnandgaon, flowmeter supplier in rajnandgaon, flow meter rajnandgaon, rajnandgaon rice mill flow meter, dongargarh water meter, steam flow meter rajnandgaon, borewell flow meter rajnandgaon, food processing flow meter chhattisgarh",
+  tagline: "Flow meters for Rajnandgaon's rice and dal mills, food units, institutions and water supply.",
+  hero: [
+    ["Steam and Water Meters for Rajnandgaon Rice and Dal Mills","Vortex and electromagnetic meters for boilers and borewells."],
+    ["Water Metering for Dongargarh's Pilgrim Facilities","Robust™ and MF-PRO meters for guest houses, kitchens and borewells."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description:
-        "With over 25+ years of expertise as a Flowmeter Manufacturer in Rajnandgaon, IOTAFLOW delivers deep technical knowledge in process instrumentation for industrial growth.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description:
-        "We offer bespoke flow measurement solutions in Rajnandgaon, tailoring meter configurations to meet specific pipeline sizes and local project requirements.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description:
-        "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international clients in the Rajnandgaon region.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description:
-        "We are committed to serving industries across Rajnandgaon city and the surrounding agro-industrial belts with zero-defect product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description:
-        "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Rajnandgaon.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description:
-        "Every flowmeter supplied in Rajnandgaon is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Rajnandgaon lies west of Durg on the Mumbai–Howrah rail line and was historically known for its cotton textile mill. Today its economy rests on agriculture and agro processing, with many rice and dal mills, along with small engineering units and suppliers to the nearby Bhilai–Durg industrial belt. The hill temple at Dongargarh draws large numbers of pilgrims, especially during Navratri.",
+    "IOTAFLOW supplies Rajnandgaon from our New Delhi factory with meters for steam, groundwater, process water and building water.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Rajnandgaon",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Rajnandgaon, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our industrial partners in Chhattisgarh receive durable, high-efficacy products tailored to the specific thermal and mechanical requirements of the local agro-industries.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Rajnandgaon",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Rajnandgaon, we provide the technical reliability that modern infrastructure demands. Our extensive inventory serves the critical needs of regional food processing units, textile factories, and municipal water management projects. From the central industrial clusters to the developing zones, we act as a trusted partner.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Rajnandgaon",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Rajnandgaon, providing local manufacturing units and quality control labs with a robust verification service designed for high-standard accuracy. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the region.",
-          ],
-        }
-      ],
-    },
+  users: "We supply Rajnandgaon's rice and dal mills, food processors, engineering suppliers, temple trusts and guest houses in Dongargarh, hospitals and colleges, and town water teams.",
+  focus: [
+    "Flow Measurement for Rice and Dal Milling",
+    "Rice mills parboil with steam and dal mills soak and dry pulses, so both use boilers and groundwater daily. A vortex meter on the boiler header and an MF-PRO meter on each borewell show steam and water per tonne, the two figures that most affect running cost.",
+    "During festivals, pilgrim facilities in Dongargarh serve many times their usual number of visitors. Meters on borewells, kitchens and guest blocks show peak demand and help plan storage and pumping.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Robust solutions optimized for Rajnandgaon's food processing and municipal water systems.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "High-precision measurement for municipal infrastructure and textile manufacturing in Chhattisgarh.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Specialized meters for high-temperature steam and gas monitoring in regional agro-industrial sectors.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Accurate air and gas measurement for advanced processing and industrial safety in Rajnandgaon.",
-    },
+  areasIntro: "These are Rajnandgaon's main flow measurement users.",
+  areas: [
+    ["Rice & dal mills","Parboiling, soaking, milling","Boiler steam, borewell water",["vortex","mf"]],
+    ["Food & agro units","Processing, packing","Process water, ETP outlet",["mf","robust"]],
+    ["Engineering suppliers","Fabrication, machining","Compressed air, utility water",["trx","robust"]],
+    ["Dongargarh pilgrim facilities","Temple trusts, guest houses","Borewells, kitchen and guest water",["mf","robust"]],
+    ["Town water & hospitals","Municipal supply, healthcare","Pumping mains, building water",["mf","insertion"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Rajnandgaon",
-    paragraphs: [
-      "Accurate measurement is critical for regional industrial grow, safety, and operational efficiency. Our flowmeters in Rajnandgaon are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in demanding agro-industrial environments.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Rajnandgaon. From automated setups in the industrial estate to monitoring systems in municipal water works, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern industrial processes.",
-      "Our solutions help industries across Rajnandgaon minimize downtime, improve resource control, and maintain strict quality compliance standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["CECB consent conditions","Rice and food units usually need Chhattisgarh Environment Conservation Board consent, which can ask for water and wastewater records."],
+    ["Peak-season water planning","Facilities serving festival crowds need to plan water storage and supply. Metered history makes that planning reliable."],
+  ],
+  cases: [5,3,1],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Rajnandgaon?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for industries and utilities located within Rajnandgaon and surrounding industrial zones.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Rajnandgaon?",
-      a: "We offer expedited shipping to Rajnandgaon, ensuring delivery within a few business days depending on the specific customization and regional logistics.",
-    },
-    {
-      q: "Can your flowmeters withstand Rajnandgaon’s environmental conditions?",
-      a: "Absolutely. Our meters are engineered with high-grade materials specifically designed to maintain accuracy and durability in the humid subtropical climate of the Rajnandgaon region.",
-    },
+    ["Which meter suits a dal mill boiler?","A VFM vortex meter with temperature and pressure compensation measures steam accurately."],
+    ["Can guest houses meter water by block?","Yes. Robust™ ultrasonic meters on each building line show use by area."],
+    ["Do Rajnandgaon mills need a CGWA borewell meter?","Mills drawing groundwater under a CGWA NOC must meter each borewell. The MF-PRO meets that rule."],
   ],
-};
+});

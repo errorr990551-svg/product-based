@@ -1,182 +1,42 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const kawardhaSeoData = {
+export const kawardhaSeoData = cityPage({
   city: "Kawardha",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Kawardha | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Kawardha, Industrial Instrumentation Suppliers Chhattisgarh, Electromagnetic Flow Meter Kawardha, Ultrasonic Flowmeter Kawardha, NABL Calibration Kawardha, IOTAFLOW Chhattisgarh",
-  metaDescription: "Flow meter manufacturer in Kawardha: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for Kawardha’s sugar industries and agro-processing.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation in Kawardha Sugar and Agro-Industrial Projects",
-      subHeading: "",
-      text: "Providing professional flow meter installation for the developing industrial landscape of Kawardha Chhattisgarh.",
-      alt: "Industrial Flow Meter Installation in Kawardha Sugar and Agro-Industrial Projects",
-      title: "IOTAFLOW Industrial Instrumentation Kawardha"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Kawardha Municipal Water and Sugar Milling Units",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Kawardha’s sugar milling units and municipal water management projects.",
-      alt: "Precision Electromagnetic Flow Meter for Kawardha Municipal Water and Sugar Milling Units",
-      title: "IOTAFLOW Electromagnetic Meter Kawardha"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Kawardha Technical and Agro-Industrial Units",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring industrial accuracy across Kawardha’s expanding industrial corridors.",
-      alt: "NABL Traceable Calibration Services for Kawardha Technical and Agro-Industrial Units",
-      title: "IOTAFLOW Calibration Lab Kawardha"
-    },
+  state: "Chhattisgarh",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Kawardha | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Kawardha and Kabirdham for the sugar mill, rice mills, Bhoramdeo visitor facilities and water supply schemes.",
+  metaKeywords: "flowmeter manufacturer in kawardha, flowmeter supplier in kawardha, flow meter kawardha, sugar mill flow meter, bhoramdeo sugar factory flow meter, kabirdham flow meter, steam flow meter sugar mill, molasses flow meter",
+  tagline: "Flow meters for Kawardha's sugar mill, rice mills, visitor facilities and water supply.",
+  hero: [
+    ["Steam, Juice and Molasses Meters for Kabirdham Sugar Milling","Vortex, electromagnetic and oval gear meters for the crushing season."],
+    ["Borewell and Process Water Meters for Kawardha Agro Units","CGWA-compliant MF-PRO meters and Robust™ water meters."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description:
-        "With over 25+ years of expertise as a Flowmeter Manufacturer in Kawardha, IOTAFLOW delivers deep technical knowledge in process instrumentation for industrial growth.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description:
-        "We offer bespoke flow measurement solutions in Kawardha, tailoring meter configurations to meet specific pipeline sizes and local environment requirements.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description:
-        "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international clients in the Kawardha region.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description:
-        "We are committed to serving industries across Kawardha city and the surrounding agro-industrial belts with zero-defect product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description:
-        "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Kawardha.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description:
-        "Every flowmeter supplied in Kawardha is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Kawardha is the headquarters of Kabirdham district, at the foot of the Maikal hills in western Chhattisgarh. Sugarcane is a major crop here, and the cooperative Bhoramdeo sugar factory is the district's largest industrial unit. The area also has rice mills and agro processing, and the 11th-century Bhoramdeo temple draws visitors year round.",
+    "IOTAFLOW supplies Kawardha from our New Delhi factory with meters for steam, cane juice, molasses, groundwater and fuel.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Kawardha",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Kawardha, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our industrial partners in the region receive durable, high-efficacy products tailored to the specific thermal and mechanical requirements of the local sugar and processing sectors.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Kawardha",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Kawardha, we provide the technical reliability that modern industry demands. Our extensive inventory serves the critical needs of large-scale sugar mills, regional food processing units, and municipal water management projects. From the central city hubs to the industrial developing clusters, we act as a trusted partner.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Kawardha",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Kawardha, providing local manufacturing units and quality control labs with a robust verification service designed for high-standard accuracy. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the region.",
-          ],
-        },
-        {
-          title: "Flow Meters for Kabirdham's Sugar Mills",
-          paragraphs: [
-            "Sugarcane is the backbone of industry in Kawardha and the wider Kabirdham district, and the cooperative sugar mills here run hard through every crushing season. A mill needs reliable numbers for juice flow, imbibition water, boiler feed water and process steam. Without them, sugar recovery and fuel use are guesswork, and a problem is noticed only after it has cost a shift's output.",
-            "For steam lines we recommend VFM vortex flow meters, which have no moving parts and handle saturated steam well. Juice and water lines suit our electromagnetic flow meters, which keep their accuracy even with suspended solids. For bagasse-fired boilers, measuring feed water against steam produced is the simplest way to watch boiler efficiency day by day."
-          ],
-        },
-        {
-          title: "Irrigation and Canal Flow Measurement in Kabirdham",
-          paragraphs: [
-            "Water from reservoirs such as Sutiyapat and Sarodha feeds farms across the district, and the water resources department needs to know how much each canal actually delivers. Our AV5500 area-velocity open channel flow meter measures flow in canals and partly filled pipes without a weir, so it suits existing channels with no civil work.",
-            "For lift irrigation and rural drinking water schemes under Jal Jeevan Mission, full-bore electromagnetic meters on pumping mains give a clear record of water supplied to each village. Battery-powered versions are available for remote sites where grid power is unreliable."
-          ],
-        },
-        {
-          title: "Rice Mills, Dal Mills and Small Industry around Kawardha",
-          paragraphs: [
-            "Kawardha's rice mills, parboiling units and dal mills use steam and water every day, often from small boilers with no metering at all. A compact vortex meter on the steam header shows how much steam each batch really takes, and that usually reveals savings in firewood or husk.",
-            "Diesel and furnace oil for gensets and boilers can be tracked with our Contoil and oval gear oil flow meters, which help catch theft and leakage. We deliver to Kawardha from our New Delhi factory and provide installation guidance by phone or on site."
-          ],
-        }
-      ],
-    },
+  users: "Our Kawardha users include the sugar mill's process and utility teams, rice mills and agro processors, visitor facilities and guest houses, hospitals, and town water supply operators.",
+  focus: [
+    "Flow Measurement for Sugar Milling",
+    "During the crushing season a sugar mill runs around the clock. Vortex meters on the boiler and process steam lines show steam use per tonne of cane, electromagnetic meters measure juice and imbibition water, and oval gear meters handle molasses, which is too thick for most meters.",
+    "Sugar mills also produce a lot of wastewater during the season. An electromagnetic meter on the ETP outlet gives the discharge record that pollution consents require.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Robust solutions optimized for Kawardha's sugar milling and municipal water systems.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "High-precision measurement for municipal infrastructure and development projects across Chhattisgarh.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Reliable instruments for high-pressure steam and gas measurement in the Kawardha region.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Accurate air and gas measurement for advanced processing and industrial safety in regional industrial belts.",
-    },
+  areasIntro: "Kawardha's flow measurement needs come mainly from sugar and agro processing.",
+  areas: [
+    ["Sugar mill","Cane crushing, sugar, molasses","Steam, juice, imbibition water, molasses",["vortex","mf","oval"]],
+    ["Rice mills","Parboiling, milling","Boiler steam, borewell water",["vortex","mf"]],
+    ["Agro processing units","Jaggery, packing, storage","Process water, DG set diesel",["robust","contoil"]],
+    ["Bhoramdeo visitor facilities","Tourism, guest houses","Borewells, building water",["mf","robust"]],
+    ["Town water & hospitals","Municipal supply, healthcare","Pumping mains",["mf","clamp"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Kawardha",
-    paragraphs: [
-      "Accurate measurement is critical for regional growth, safety, and operational efficiency. Our flowmeters in Kawardha are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in demanding environments common in industrial hubs.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Kawardha. From automated plant setups in the developing industrial zones to monitoring systems in municipal water works, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern industrial processes.",
-      "Our solutions help industries across Kawardha minimize downtime, improve resource control, and maintain strict quality compliance standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["CECB consent conditions","Sugar and rice mills need Chhattisgarh Environment Conservation Board consent, with effluent flow records during the crushing season."],
+    ["Water use in sugar","Sugar mills are expected to cut fresh water use per tonne of cane. Meters on intake and recycle lines show progress."],
+  ],
+  cases: [1,6,3],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Kawardha?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for industries and utilities located within Kawardha and surrounding industrial areas.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Kawardha?",
-      a: "We offer expedited shipping to Kawardha, ensuring delivery within a few business days depending on the specific customization and regional logistics.",
-    },
-    {
-      q: "Can your flowmeters withstand Kawardha’s environmental conditions?",
-      a: "Absolutely. Our meters are engineered with high-grade materials specifically designed to maintain accuracy and durability in the humid subtropical climate of the region.",
-    },
-    {
-      q: "Which flow meter is suitable for steam in a Kawardha sugar mill?",
-      a: "A vortex flow meter is the usual choice for saturated steam in sugar mills. It has no moving parts, tolerates high temperature and gives a stable reading across a wide flow range. With a pressure and temperature input it can also show steam in kg/h, which is what boiler operators need to track efficiency.",
-    },
-    {
-      q: "Can you measure flow in an open irrigation canal in Kabirdham?",
-      a: "Yes. Our AV5500 area-velocity flow meter measures flow in open canals and partly filled pipes. It reads both water level and velocity, so it works without building a weir or flume, and it can log data for the water resources department.",
-    },
+    ["Which meter measures molasses?","An oval gear positive displacement meter is suited to thick, viscous liquids such as molasses."],
+    ["Can you measure cane juice flow?","Yes. An MF-PRO electromagnetic meter measures juice and process water with no obstruction."],
+    ["Do you supply steam meters for sugar mills?","Yes. VFM inline and IVF insertion vortex meters cover small and large steam lines."],
   ],
-};
+});

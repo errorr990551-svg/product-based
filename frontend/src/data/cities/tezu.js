@@ -1,176 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const tezuSeoData = {
+export const tezuSeoData = cityPage({
   city: "Tezu",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Tezu | IOTAFLOW",
-  metaKeywords: "flow meter manufacturer in Tezu, flow meter supplier Tezu, electromagnetic flow meter Tezu, ultrasonic flow meter Tezu, flow meter Arunachal Pradesh, NABL flow meter calibration Tezu",
-  metaDescription: "Flow meter manufacturer in Tezu, Arunachal Pradesh: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for the Tezu and Lohit region.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation in Tezu Agriculture and Manufacturing Sector",
-      subHeading: "",
-      text: "Providing professional flow meter installation for agriculture-processing and manufacturing units in Tezu.",
-      alt: "Industrial Flow Meter Installation in Tezu Agriculture and Manufacturing Sector",
-      title: "IOTAFLOW Industrial Instrumentation Tezu"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Tezu Water Supply and Treatment",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Tezu’s municipal water supply and treatment facilities.",
-      alt: "Precision Electromagnetic Flow Meter for Tezu Water Supply and Treatment",
-      title: "IOTAFLOW Electromagnetic Meter Tezu"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Tezu Industrial and Infrastructure Units",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring industrial accuracy across the Tezu and Lohit region.",
-      alt: "NABL Traceable Calibration Services for Tezu Industrial and Infrastructure Units",
-      title: "IOTAFLOW Calibration Lab Tezu"
-    },
+  state: "Arunachal Pradesh",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Tezu | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Tezu and Lohit for water supply, Parshuram Kund pilgrim facilities, farms, hospitals and schools.",
+  metaKeywords: "flowmeter manufacturer in tezu, flowmeter supplier in tezu, flow meter tezu, tezu flow meter, lohit flow meter, parshuram kund water meter, water supply meter tezu, borewell flow meter tezu",
+  tagline: "Flow meters for Tezu and Lohit's water supply, pilgrim facilities, farms and institutions.",
+  hero: [
+    ["Water Meters for Parshuram Kund Pilgrim Facilities","Clamp-on and Robust™ meters for seasonal water supply."],
+    ["Bulk and Borewell Meters for Tezu's Water Supply","MF-PRO and insertion meters for sources, reservoirs and mains."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description: "With over 25+ years of expertise as a Flowmeter Manufacturer in Tezu, IOTAFLOW delivers deep technical knowledge in process instrumentation and industrial measurement systems.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description: "We offer bespoke flow measurement solutions in Tezu, tailoring meter configurations to meet specific pipeline sizes, pressure ratings, and local process requirements.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description: "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international clients in the Tezu region.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description: "We are committed to serving industries across Tezu town, Namsai, and the surrounding eastern districts with zero-defect product delivery and responsive technical assistance.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description: "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Tezu.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description: "Every flowmeter supplied in Tezu is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Tezu is the headquarters of Lohit district in eastern Arunachal Pradesh, in the broad valley of the Lohit river. Parshuram Kund, upstream, draws large crowds of pilgrims, especially at the Makar Sankranti mela in January. The district grows paddy, oranges and other crops, and Tezu has an airport, a district hospital, schools and government offices.",
+    "IOTAFLOW makes flow meters in New Delhi and supplies Tezu's water agencies, pilgrim facilities, farms and institutions.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Tezu",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Tezu, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our industrial partners in the Lohit district receive durable, high-efficacy products tailored to the specific pressure and temperature requirements of the local manufacturing and utility sectors.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Tezu",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Tezu, we provide the technical reliability that modern plants and utilities demand. Our extensive inventory serves the critical needs of Tezu’s agriculture, hospitality, and regional water distribution industries. From the central town markets to the expanding commercial zones, we act as a trusted partner, ensuring every facility is meticulously equipped with instruments that offer uncompromising safety and operational excellence.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Tezu",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Tezu, providing local laboratories and utility departments with a robust verification service designed for single-unit accuracy or network-wide audits. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the Tezu region.",
-          ],
-        },
-        {
-          title: "Water Supply for Tezu and the Lohit Plains",
-          paragraphs: [
-            "Tezu, the headquarters of Lohit district, lies on the plains near the Lohit river. Its water supply schemes draw from rivers and groundwater, and growing demand from the town means accurate metering is increasingly important.",
-            "Electromagnetic meters on treatment plant outlets and zonal lines show water produced and lost. For borewells, our MF-PRO meter provides a tamper-proof totaliser and optional telemetry."
-          ],
-        },
-        {
-          title: "Agriculture, Rice Mills and Orange Processing",
-          paragraphs: [
-            "Lohit district grows rice and oranges, and small rice mills and fruit processing units are operating around Tezu. These units use steam, water and diesel, often without measuring them.",
-            "Vortex meters measure steam, sanitary electromagnetic meters measure juice and pulp, and Contoil meters track diesel. Simple metering helps units understand and reduce their costs."
-          ],
-        },
-        {
-          title: "Parshuram Kund Pilgrimage and Institutions",
-          paragraphs: [
-            "Lakhs of pilgrims visit Parshuram Kund near Tezu for the Makar Sankranti mela. Temporary water supply for such crowds needs flow measurement to plan tanker and pipeline supply.",
-            "Clamp-on ultrasonic meters can be fitted quickly on temporary lines, and hospitals and institutions in Tezu can meter water and diesel year round. We deliver to Tezu with calibration certificates."
-          ],
-        }
-      ],
-    },
+  users: "In Tezu we supply water supply contractors, organisers of pilgrim and mela facilities, farmers and orchard owners, hospitals and schools, and government offices.",
+  focus: [
+    "Flow Measurement for Seasonal Crowds and Town Water",
+    "During the mela, temporary water lines must serve many times the normal population for a few days. Clamp-on meters on existing pipes, and small meters on temporary lines, show how much water is supplied and help plan the next year.",
+    "Town water comes from river intakes and borewells. Meters on each source and reservoir show production and losses across the network. Our municipal water case study explains the method.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate measurement for conductive liquids and wastewater projects across Tezu’s agricultural and manufacturing hubs.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Non-intrusive flow measurement solutions for hospitality and industrial utilities in Arunachal Pradesh.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Precision steam and gas measurement systems for manufacturing plants in Tezu and Lohit.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Reliable air and gas monitoring solutions designed for industrial and agricultural facilities.",
-    },
+  areasIntro: "Tezu's flow measurement needs fall into these groups.",
+  areas: [
+    ["Parshuram Kund facilities","Pilgrim services","Temporary water lines, borewells",["clamp","robust"]],
+    ["Town water supply","Public supply","River intake, borewells, reservoirs",["mf","insertion"]],
+    ["Farms & orchards","Paddy, oranges","Irrigation lines, pump discharge",["robust","clamp"]],
+    ["Hospital & offices","Healthcare, administration","Building water, DG set diesel",["robust","contoil"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Tezu",
-    paragraphs: [
-      "Accurate measurement is critical for regional growth, safety, and operational efficiency. Our flowmeters in Tezu are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in demanding environments.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Tezu. From automated plant setups in Namsai to monitoring systems in Tezu town, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern industrial processes.",
-      "Our solutions help industries across Arunachal Pradesh minimize downtime, improve resource control, and maintain strict quality compliance standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["APSPCB consent conditions","Hospitals and larger establishments need Arunachal Pradesh State Pollution Control Board consent, usually with wastewater records."],
+    ["Event water planning","Large gatherings need safe, sufficient water. Metered data from earlier years makes planning more reliable."],
+  ],
+  cases: [3,5,2],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Tezu?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for industries and utilities located within Tezu and surrounding areas.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Tezu?",
-      a: "We offer expedited shipping to Tezu, ensuring delivery within a few business days depending on the specific customization and regional logistics.",
-    },
-    {
-      q: "Can your flowmeters withstand Tezu’s environmental conditions?",
-      a: "Absolutely. Our meters are engineered with high-grade materials specifically designed to maintain accuracy and durability in the humid and varied climate of the Tezu region.",
-    },
-    {
-      q: "Which meter is best for temporary water lines at a mela?",
-      a: "A clamp-on ultrasonic flow meter. It fits on the outside of the pipe, needs no cutting and can be moved from one line to another, which suits temporary supply.",
-    },
-    {
-      q: "Do you supply CGWA-compliant borewell meters in Lohit district?",
-      a: "Yes. The MF-PRO electromagnetic meter is designed for CGWA groundwater rules, with a tamper-proof totaliser, data logging and optional telemetry.",
-    },
+    ["Can you measure temporary water lines at a mela?","Yes. The UF-1500 clamp-on meter fits on existing pipes and can be moved."],
+    ["Which meter suits a borewell in Tezu?","The MF-PRO electromagnetic meter, which is CGWA compliant and has optional telemetry."],
+    ["Do you deliver to Lohit district?","Yes. Meters are dispatched from New Delhi and engineers travel for commissioning."],
   ],
-};
+});

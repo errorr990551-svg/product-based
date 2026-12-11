@@ -1,147 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const tawangSeoData = {
+export const tawangSeoData = cityPage({
   city: "Tawang",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Tawang | IOTAFLOW",
-  metaKeywords: "flow meter manufacturer in Tawang, flow meter supplier Tawang, electromagnetic flow meter Tawang, ultrasonic flow meter Tawang, flow meter Arunachal Pradesh, NABL flow meter calibration Tawang",
-  metaDescription: "Flow meter manufacturer in Tawang, Arunachal Pradesh: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for the high-altitude Tawang region.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation in Tawang Infrastructure and Utilities",
-      subHeading: "",
-      text: "Providing professional flow meter installation for utility and infrastructure projects in Tawang.",
-      alt: "Industrial Flow Meter Installation in Tawang Infrastructure and Utilities",
-      title: "IOTAFLOW Industrial Instrumentation Tawang"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Tawang Water Supply and Hospitality",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Tawang’s hospitality sector and municipal water treatment.",
-      alt: "Precision Electromagnetic Flow Meter for Tawang Water Supply and Hospitality",
-      title: "IOTAFLOW Electromagnetic Meter Tawang"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Tawang Technical Facilities",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring industrial accuracy across the high-altitude Tawang region.",
-      alt: "NABL Traceable Calibration Services for Tawang Technical Facilities",
-      title: "IOTAFLOW Calibration Lab Tawang"
-    },
+  state: "Arunachal Pradesh",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Tawang | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Tawang for hotels, the monastery area, small hydro, cold-climate water supply and diesel generators.",
+  metaKeywords: "flowmeter manufacturer in tawang, flowmeter supplier in tawang, flow meter tawang, tawang water supply meter, hotel water meter tawang, small hydro flow meter, cold climate flow meter, diesel flow meter tawang",
+  tagline: "Flow meters for Tawang's hotels, monastery area, small hydro and cold-climate water supply.",
+  hero: [
+    ["Water and Fuel Meters for Tawang Hotels","Robust™ water meters and Contoil® meters for heating and generator fuel."],
+    ["Flow Measurement for Small Hydro and Water Schemes","Insertion and clamp-on ultrasonic meters for penstocks and mains."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description: "With over 25+ years of expertise as a Flowmeter Manufacturer in Tawang, IOTAFLOW delivers deep technical knowledge in process instrumentation and industrial measurement systems.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description: "We offer bespoke flow measurement solutions in Tawang, tailoring meter configurations to meet specific pipeline sizes, pressure ratings, and extreme high-altitude performance requirements.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description: "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international clients in the Tawang region.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description: "We are committed to serving industries across Tawang town, Dirang, and the Jang industrial areas with zero-defect product delivery and responsive technical assistance.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description: "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Tawang.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description: "Every flowmeter supplied in Tawang is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Tawang, at about 3,000 metres in western Arunachal Pradesh, is famous for its 17th-century monastery, one of the largest Buddhist monasteries in India. Tourism is the main business, with many hotels and guest houses. Winters are harsh, so heating fuel and diesel for generators are big costs, and the district has small hydro stations on mountain streams.",
+    "IOTAFLOW makes flow meters in New Delhi and supplies Tawang's hotels, water agencies and small hydro operators.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Tawang",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Tawang, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our industrial partners in the West Kameng and Tawang region receive durable, high-efficacy products tailored to the specific pressure and temperature requirements of high-altitude utilities.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Tawang",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Tawang, we provide the technical reliability that modern mountain infrastructure demands. Our extensive inventory serves the critical needs of Tawang’s hospitality, hydro-power, and military-utility sectors. From the major town hubs to the specialized high-altitude zones, we act as a trusted partner, ensuring every facility is meticulously equipped with instruments that offer uncompromising safety and excellence.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Tawang",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Tawang, providing local technical labs and utility departments with a robust verification service designed for single-unit accuracy or plant-wide audits. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the Tawang district.",
-          ],
-        }
-      ],
-    },
+  users: "In Tawang we work with hotel and guest house owners, the institutions around the monastery, small hydro operators, water supply contractors, and hospitals and schools.",
+  focus: [
+    "Flow Measurement for Hotels and Mountain Water",
+    "Hotels at this altitude run boilers or heaters and diesel generators for long hours. Contoil® meters on fuel lines show the true cost of heating and power, and Robust™ meters show water use per block.",
+    "Small hydro stations need to know the water flowing through each penstock to calculate efficiency. UF-1500 insertion and clamp-on meters measure large pipes without cutting them.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate measurement for conductive liquids and hospitality projects across Tawang’s mountainous terrain.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Non-intrusive flow measurement solutions for hydro-power and high-altitude utilities in Arunachal Pradesh.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Precision steam and gas measurement systems for infrastructure projects in Tawang and West Kameng.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Reliable air and gas monitoring solutions designed for technical and military facilities.",
-    },
+  areasIntro: "Tawang's flow measurement needs come from tourism, energy and water supply.",
+  areas: [
+    ["Hotels & guest houses","Tourism","Guest water, heating fuel, DG set diesel",["robust","contoil"]],
+    ["Monastery & institutions","Religious, education","Kitchen and building water",["robust","mf"]],
+    ["Small hydro stations","Power generation","Penstock flow",["insertion","clamp"]],
+    ["Town water supply","Public supply","Source and reservoir outlets",["mf","clamp"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Tawang",
-    paragraphs: [
-      "Accurate measurement is critical for regional growth, safety, and operational efficiency. Our flowmeters in Tawang are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in demanding environments.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Tawang. From automated water systems in Dirang to monitoring setups in Tawang town, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern processes.",
-      "Our solutions help industries across Arunachal Pradesh minimize downtime, improve production control, and maintain strict quality compliance standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["APSPCB consent conditions","Hotels above a size threshold need Arunachal Pradesh State Pollution Control Board consent, usually with wastewater records."],
+    ["Hydro efficiency checks","Small hydro operators check turbine efficiency against measured flow. A penstock meter provides it."],
+  ],
+  cases: [5,3,4],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Tawang?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for industries and utilities located within Tawang and surrounding high-altitude areas.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Tawang?",
-      a: "We offer expedited shipping to Tawang, ensuring delivery within a few business days while accounting for the unique mountain logistics of the region.",
-    },
-    {
-      q: "Can your flowmeters withstand Tawang’s extreme cold?",
-      a: "Absolutely. Our meters are engineered with high-grade materials specifically designed to maintain accuracy and durability in the sub-zero and varied climatic conditions of the Tawang region.",
-    },
+    ["Can a hotel meter its heating fuel?","Yes. A Contoil® oil meter on the boiler or heater fuel line shows litres used."],
+    ["Can you measure penstock flow?","Yes. UF-1500 insertion or clamp-on ultrasonic meters measure large pipes."],
+    ["Do meters work in Tawang's cold?","Tell us the site temperatures and we will select a meter and installation to suit them."],
   ],
-};
+});

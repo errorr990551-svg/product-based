@@ -1,153 +1,42 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const dhamtariSeoData = {
+export const dhamtariSeoData = cityPage({
   city: "Dhamtari",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Dhamtari | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Dhamtari, Industrial Instrumentation Suppliers Chhattisgarh, Electromagnetic Flow Meter Dhamtari, Ultrasonic Flowmeter Dhamtari, NABL Calibration Dhamtari, IOTAFLOW Chhattisgarh",
-  metaDescription: "Flow meter manufacturer in Dhamtari: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for Dhamtari’s rice milling sectors.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation in Dhamtari Rice Milling and Agro-Industrial Projects",
-      subHeading: "",
-      text: "Providing professional flow meter installation for the core agro-industrial hub of Chhattisgarh centered in Dhamtari.",
-      alt: "Industrial Flow Meter Installation in Dhamtari Rice Milling and Agro-Industrial Projects",
-      title: "IOTAFLOW Industrial Instrumentation Dhamtari"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Dhamtari Municipal Water and Irrigation Networks",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Dhamtari’s municipal networks and large-scale agricultural irrigation projects.",
-      alt: "Precision Electromagnetic Flow Meter for Dhamtari Municipal Water and Irrigation Networks",
-      title: "IOTAFLOW Electromagnetic Meter Dhamtari"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Dhamtari Technical and Agro-Industrial Units",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring industrial accuracy across Dhamtari’s expanding industrial landscape.",
-      alt: "NABL Traceable Calibration Services for Dhamtari Technical and Agro-Industrial Units",
-      title: "IOTAFLOW Calibration Lab Dhamtari"
-    },
+  state: "Chhattisgarh",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Dhamtari | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Dhamtari for its rice mill cluster, Mahanadi canals, hospitals and water supply: steam, borewell and canal meters.",
+  metaKeywords: "flowmeter manufacturer in dhamtari, flowmeter supplier in dhamtari, flow meter dhamtari, dhamtari rice mill flow meter, gangrel dam flow measurement, canal flow meter dhamtari, steam flow meter rice mill, borewell flow meter dhamtari",
+  tagline: "Flow meters for Dhamtari's rice mill cluster, canal irrigation and town water supply.",
+  hero: [
+    ["Steam and Water Meters for Dhamtari's Rice Mill Cluster","Vortex and MF-PRO meters for parboiling boilers and borewells."],
+    ["Open-Channel Measurement for Mahanadi Canals","AV5500 area-velocity meters for irrigation channels and outlets."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description:
-        "With over 25+ years of expertise as a Flowmeter Manufacturer in Dhamtari, IOTAFLOW delivers deep technical knowledge in process instrumentation for food processing.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description:
-        "We offer bespoke flow measurement solutions in Dhamtari, tailoring meter configurations to handle specific pipeline sizes and local agro-industrial project requirements.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description:
-        "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international clients in the Dhamtari region.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description:
-        "We are committed to serving industries across Dhamtari city and the surrounding agro-industrial belts with zero-defect product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description:
-        "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Dhamtari.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description:
-        "Every flowmeter supplied in Dhamtari is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Dhamtari sits on the Mahanadi south of Raipur and is one of Chhattisgarh's best-known rice milling centres, with mills spread through the town and nearby villages. The Gangrel dam (Ravishankar Sagar) upstream supplies irrigation canals and water to the Raipur and Bhilai region. Beyond milling, the district has forest-produce trade, cold stores, hospitals and schools.",
+    "IOTAFLOW makes flow meters in New Delhi and supplies Dhamtari with meters for boiler steam, groundwater, canal water and fuel.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Dhamtari",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Dhamtari, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our industrial partners in the agro-hub receive durable, high-efficacy products tailored to the specific thermal and mechanical requirements of the local rice milling and processing sectors.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Dhamtari",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Dhamtari, we provide the technical reliability that modern agro-industry demands. Our extensive inventory serves the critical needs of large-scale rice mills, regional water management projects, and irrigation utility networks. From the central city hubs to the industrial developing clusters, we act as a trusted partner.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Dhamtari",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Dhamtari, providing local laboratories and utility departments with a robust verification service designed for high-standard accuracy. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard agro-industrial facility in the Dhamtari region.",
-          ],
-        }
-      ],
-    },
+  users: "Our Dhamtari customers are rice mill owners, cold stores, canal and irrigation contractors, hospitals and schools, and town water supply operators.",
+  focus: [
+    "Flow Measurement for Rice Mills and Irrigation",
+    "With so many mills in one place, energy and water costs decide who stays competitive. A vortex meter on the steam header shows steam per tonne of paddy, and an MF-PRO meter on the borewell shows water use and meets CGWA NOC conditions.",
+    "Canals from the Gangrel reservoir carry water to farms and towns across the region. AV5500 area-velocity meters measure flow in open channels continuously, which helps share water fairly between users. Our mining case study shows the same meter in open channels.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Accurate solutions optimized for Dhamtari's municipal water networks and local food industrial units.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "High-precision measurement for municipal infrastructure and development projects across Chhattisgarh.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Reliable instruments for high-pressure steam and gas measurement in Dhamtari's industrial sector.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Specialized air and gas monitoring systems for advanced processing and industrial safety in agro-industries.",
-    },
+  areasIntro: "Dhamtari's flow measurement users centre on milling and water.",
+  areas: [
+    ["Rice mill cluster","Parboiling, milling, drying","Boiler steam, borewell water",["vortex","mf"]],
+    ["Gangrel canal network","Irrigation, bulk supply","Open channels, outlets",["av","insertion"]],
+    ["Cold stores & warehouses","Agro storage","DG set diesel, utility water",["contoil","robust"]],
+    ["Hospitals & schools","Healthcare, education","Domestic water",["robust","mf"]],
+    ["Town water supply","Municipal schemes","Pumping mains, reservoirs",["mf","clamp"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Dhamtari",
-    paragraphs: [
-      "Accurate measurement is critical for regional growth, safety, and operational efficiency. Our flowmeters in Dhamtari are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in demanding environments common in agro-industrial hubs.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Dhamtari. From automated plant setups in the developing agro-zones to monitoring systems in municipal water works, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern industrial processes.",
-      "Our solutions help industries across Dhamtari minimize downtime, improve resource control, and maintain strict quality compliance standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["CECB consent conditions","Rice mills need Chhattisgarh Environment Conservation Board consent, which can ask for wastewater and water-use records."],
+    ["Canal water sharing","Irrigation departments allocate water between canal reaches. Continuous measurement shows how much each reach receives."],
+  ],
+  cases: [4,3,1],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Dhamtari?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for industries and utilities located within Dhamtari and surrounding areas.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Dhamtari?",
-      a: "We offer expedited shipping to Dhamtari, ensuring delivery within a few business days depending on the specific customization and regional logistics.",
-    },
-    {
-      q: "Can your flowmeters withstand Dhamtari’s environmental conditions?",
-      a: "Absolutely. Our meters are engineered with high-grade materials specifically designed to maintain accuracy and durability in the humid subtropical climate of the region.",
-    },
+    ["How can a Dhamtari rice mill cut steam cost?","Start by measuring it. A vortex meter on the boiler header shows steam per batch, so losses and poor batches stand out."],
+    ["Can you measure canal flow?","Yes. The AV5500 area-velocity meter measures open channels without a weir or flume."],
+    ["Do you supply borewell meters for mills?","Yes. The CGWA-compliant MF-PRO electromagnetic meter, with optional IOT Sense telemetry."],
   ],
-};
+});
