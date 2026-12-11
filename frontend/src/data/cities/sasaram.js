@@ -1,153 +1,42 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const sasaramSeoData = {
+export const sasaramSeoData = cityPage({
   city: "Sasaram",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Sasaram | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Sasaram, Industrial Instrumentation Rohtas, Electromagnetic Flow Meter Bihar, Ultrasonic Flowmeter Sasaram, NABL Calibration Sasaram, IOTAFLOW Bihar",
-  metaDescription: "Flow meter manufacturer in Sasaram: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for Sasaram’s stone processing and cement industries.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation in Sasaram Stone and Cement Industries",
-      subHeading: "",
-      text: "Providing professional flow meter installation for the stone processing and cement industrial units in Sasaram and Rohtas.",
-      alt: "Industrial Flow Meter Installation in Sasaram Stone and Cement Industries",
-      title: "IOTAFLOW Industrial Instrumentation Sasaram"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Sasaram Municipal Water and Utilities",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Sasaram’s municipal water supply and utility sectors.",
-      alt: "Precision Electromagnetic Flow Meter for Sasaram Municipal Water and Utilities",
-      title: "IOTAFLOW Electromagnetic Meter Sasaram"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Sasaram Technical and Industrial Units",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring industrial accuracy across the Sasaram and Rohtas region.",
-      alt: "NABL Traceable Calibration Services for Sasaram Technical and Industrial Units",
-      title: "IOTAFLOW Calibration Lab Sasaram"
-    },
+  state: "Bihar",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Sasaram | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Sasaram and Rohtas for rice mills, cement and stone units, canals and water supply: steam, water and air meters.",
+  metaKeywords: "flowmeter manufacturer in sasaram, flowmeter supplier in sasaram, flow meter sasaram, rohtas flow meter, rice mill flow meter sasaram, cement plant flow meter bihar, stone crusher water meter, canal flow meter sasaram",
+  tagline: "Flow meters for Sasaram and Rohtas's rice mills, cement and stone units, Sone canals and water supply.",
+  hero: [
+    ["Steam and Water Meters for Rohtas Rice Mills","Vortex and electromagnetic meters for parboiling, boilers and borewells."],
+    ["Water, Air and Fuel Metering for Cement and Stone Units","MF-PRO, TRX and Contoil® meters for dust suppression, compressors and DG sets."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description:
-        "With over 25+ years of expertise as a Flowmeter Manufacturer in Sasaram, IOTAFLOW delivers deep technical knowledge in process instrumentation and industrial measurement systems.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description:
-        "We offer bespoke flow measurement solutions in Sasaram, tailoring meter configurations to meet specific pipeline sizes, pressure ratings, and local project requirements.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description:
-        "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international clients in the Sasaram region.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description:
-        "We are committed to serving industries across Sasaram city and the heavy industrial hubs of Rohtas with zero-defect product delivery and responsive technical assistance.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description:
-        "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Sasaram.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description:
-        "Every flowmeter supplied in Sasaram is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Sasaram is the headquarters of Rohtas district and is known for the tomb of Sher Shah Suri. Canals fed by the Indrapuri barrage on the Sone irrigate much of the district, which is often called the rice bowl of Bihar. Rice milling is the largest industry, and the Kaimur hills to the south support stone quarrying, crushers and cement making around Banjari, along with brick kilns and small engineering units.",
+    "IOTAFLOW makes flow meters in New Delhi and supplies Sasaram and Rohtas with meters for steam, groundwater, canal water, compressed air and fuel.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Sasaram",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Sasaram, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our industrial partners in Sasaram and the larger Rohtas region receive durable, high-efficacy products tailored to the specific flow dynamics of the stone processing and cement industries.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Sasaram",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Sasaram, we provide the technical reliability that Sasaram's industrial sector demands. Our extensive inventory serves the critical needs of local stone crushers, cement plants, and regional water distribution. From the heart of Rohtas to the expanding city limits, we act as a trusted partner, ensuring every facility is meticulously equipped with instruments that offer uncompromising safety and operational excellence.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Sasaram",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Sasaram, providing local industrial units and utility departments with a robust verification service designed for single-unit accuracy or network-wide audits. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the Sasaram region.",
-          ],
-        }
-      ],
-    },
+  users: "We supply rice mill owners, cement and stone-crushing units, irrigation agencies and canal contractors, hospitals and colleges, and town water supply teams in Sasaram and across Rohtas.",
+  focus: [
+    "Flow Measurement for Rice Milling, Cement and Stone",
+    "Rice mills here run boilers for parboiling for most of the year. A vortex meter on the steam header and an MF-PRO meter on the borewell give steam and water per tonne of paddy, which helps compare batches and plan fuel.",
+    "Cement plants and stone crushers spray water to control dust and run compressors and generators. Electromagnetic meters on the spray water lines, TRX meters on compressed air and Contoil® meters on diesel show where water and energy go. Our mining case study shows open-channel measurement in a similar setting.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate solutions for conductive liquids, widely used in Sasaram’s industrial and municipal utility sectors.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Non-intrusive clamp-on flowmeters ideal for industrial water supply and processing utilities across Bihar.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Reliable instruments for steam and gas measurement across Sasaram’s manufacturing and processing plants.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Accurate air and gas monitoring systems commonly used in specialized processing and industrial facilities in Sasaram.",
-    },
+  areasIntro: "These are Sasaram and Rohtas's main flow measurement users.",
+  areas: [
+    ["Rice mill belt","Parboiling, milling","Boiler steam, borewell water",["vortex","mf"]],
+    ["Banjari cement & stone belt","Cement, quarrying, crushing","Dust suppression water, compressed air, diesel",["mf","trx","contoil"]],
+    ["Sone canal network","Irrigation","Open channels, outlet flow",["av"]],
+    ["Hospitals & colleges","Healthcare, education","Domestic water, STP outlet",["robust","mf"]],
+    ["Town water supply","Municipal schemes","Pumping mains",["mf","insertion"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Sasaram",
-    paragraphs: [
-      "Accurate measurement is critical for Sasaram's regional growth, safety, and operational efficiency. Our flowmeters in Sasaram are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in demanding environments.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Sasaram. From automated stone processing systems to municipal monitoring networks, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern industrial processes.",
-      "Our solutions help industries across Bihar minimize downtime, improve resource control, and maintain strict quality compliance standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["BSPCB consent conditions","Cement, stone and rice units need Bihar State Pollution Control Board consent, which usually asks for water use and effluent records."],
+    ["Dust control water","Quarries and crushers are expected to run water sprays for dust control. Metering the spray lines shows the system is in use."],
+  ],
+  cases: [4,1,3],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Sasaram?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for industries and utilities located within Sasaram and surrounding areas.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Sasaram?",
-      a: "We offer expedited shipping to Sasaram, ensuring delivery within a few business days depending on the specific customization and Bihar regional logistics.",
-    },
-    {
-      q: "Can your flowmeters withstand the dusty environment of stone processing units?",
-      a: "Absolutely. Our flowmeters are built with robust, IP-rated enclosures designed specifically to perform reliably in demanding and dusty industrial environments like Sasaram’s stone processing sector.",
-    },
+    ["Which meter suits a cement plant's water lines?","An MF-PRO electromagnetic meter handles water with fine particles, with no moving parts to wear."],
+    ["Can you measure canal water in Rohtas?","Yes. The AV5500 area-velocity meter measures open channels without building a weir."],
+    ["Do rice mills in Sasaram need a steam meter?","A vortex meter on the boiler header shows steam per batch and helps control fuel cost."],
   ],
-};
+});

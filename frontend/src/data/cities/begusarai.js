@@ -1,153 +1,42 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const begusaraiSeoData = {
+export const begusaraiSeoData = cityPage({
   city: "Begusarai",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Begusarai | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Begusarai, Petrochemical Instrumentation Barauni, Electromagnetic Flow Meter Bihar, Ultrasonic Flowmeter Begusarai, NABL Calibration Begusarai, IOTAFLOW Bihar",
-  metaDescription: "Flow meter manufacturer in Begusarai: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for Begusarai’s petrochemicals and refineries.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation in Begusarai Petrochemical and Refinery Hubs",
-      subHeading: "",
-      text: "Providing professional flow meter installation for the large-scale petrochemical and refinery facilities in Begusarai and Barauni.",
-      alt: "Industrial Flow Meter Installation in Begusarai Petrochemical and Refinery Hubs",
-      title: "IOTAFLOW Industrial Instrumentation Begusarai"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Begusarai Industrial Water and Utilities",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Begusarai’s heavy industrial water supply and utility sectors.",
-      alt: "Precision Electromagnetic Flow Meter for Begusarai Industrial Water and Utilities",
-      title: "IOTAFLOW Electromagnetic Meter Begusarai"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Begusarai Refinery and Technical Units",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring industrial accuracy across the Begusarai and Barauni industrial corridor.",
-      alt: "NABL Traceable Calibration Services for Begusarai Refinery and Technical Units",
-      title: "IOTAFLOW Calibration Lab Begusarai"
-    },
+  state: "Bihar",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Begusarai | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Begusarai for the Barauni refinery, fertiliser, power & dairy belt: flameproof, steam, gas & water meters.",
+  metaKeywords: "flowmeter manufacturer in begusarai, flowmeter supplier in begusarai, flow meter barauni, refinery flow meter bihar, flameproof flow meter begusarai, steam flow meter barauni, fertiliser plant flow meter, dairy flow meter begusarai",
+  tagline: "Flow meters for the Barauni industrial belt: refinery, fertiliser, power, dairy and the contractors who serve them.",
+  hero: [
+    ["Flameproof and Steam Meters for Barauni's Refinery and Fertiliser Units", "MF-TER, vortex and gas meters for hazardous areas, utilities and steam headers."],
+    ["Cooling Water and Effluent Metering for Power and Process Plants", "Full-bore electromagnetic and insertion meters for large lines and ETP outlets."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description:
-        "With over 25+ years of expertise as a Flowmeter Manufacturer in Begusarai, IOTAFLOW delivers deep technical knowledge in process instrumentation and industrial measurement systems.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description:
-        "We offer bespoke flow measurement solutions in Begusarai, tailoring meter configurations to meet specific pipeline sizes, pressure ratings, and local project requirements.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description:
-        "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international clients in the Begusarai region.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description:
-        "We are committed to serving industries across Begusarai and the heavy industrial hubs of Barauni with zero-defect product delivery and responsive technical assistance.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description:
-        "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Begusarai.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description:
-        "Every flowmeter supplied in Begusarai is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Begusarai is Bihar's best-known industrial district. Barauni hosts an Indian Oil refinery, an NTPC thermal power station and the revived Hindustan Urvarak & Rasayan fertiliser plant, and the Barauni dairy processes milk for the Sudha brand. Around these large units sit fabrication shops, maintenance contractors, warehouses and the townships that house their staff.",
+    "IOTAFLOW makes flow meters in New Delhi and supplies them to Begusarai for exactly these duties: steam and condensate, cooling water, process gases, diesel, and effluent. For refinery and fertiliser areas we offer the MF-TER flameproof electromagnetic meter, and for utilities the full range of vortex, thermal mass and ultrasonic meters.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Begusarai",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Begusarai, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our industrial partners in Begusarai and the Barauni refinery region receive durable, high-efficacy products tailored to the specific flow dynamics of the petrochemical and refinery industries.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Begusarai",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Begusarai, we provide the technical reliability that Begusarai's heavy industrial sector demands. Our extensive inventory serves the critical needs of local refineries, fertilizer plants, and power units. From the industrial clusters of Barauni to the urban fringes, we act as a trusted partner, ensuring every facility is meticulously equipped with instruments that offer uncompromising safety and operational excellence.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Begusarai",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Begusarai, providing local refineries and heavy industries with a robust verification service designed for single-unit accuracy or network-wide audits. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the Begusarai region.",
-          ],
-        }
-      ],
-    },
+  users: "In Begusarai we work with maintenance and instrumentation teams at the refinery, fertiliser and power plants, EPC and AMC contractors at Barauni, dairy and food processors, and the water and township departments that run pumping stations and STPs.",
+  focus: [
+    "Flow Measurement for Refinery, Fertiliser and Power Plants",
+    "Hydrocarbon and ammonia-urea plants need certified equipment in hazardous zones. The MF-TER flameproof meter measures conductive liquids such as cooling water and process water inside these zones, while vortex meters measure steam and thermal mass meters measure air, nitrogen and fuel gas on utility headers.",
+    "A thermal power station moves very large volumes of cooling and make-up water. UF-1500 insertion meters suit big-bore pipes where a full-bore meter would be costly, and clamp-on meters let teams check a line during a shutdown without cutting it.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate solutions for conductive liquids, widely used in Begusarai’s industrial water and refinery utility sectors.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Non-intrusive clamp-on flowmeters ideal for oil and gas pipelines and heavy industrial utilities in Bihar.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Reliable instruments for steam and gas measurement across Begusarai’s large-scale manufacturing and refinery plants.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Accurate air and gas monitoring systems commonly used in specialized petrochemical and refinery processes in Begusarai.",
-    },
+  areasIntro: "Begusarai's flow measurement needs are concentrated in the Barauni industrial belt. This table matches each part of it with suitable meters.",
+  areas: [
+    ["Barauni refinery area", "Petroleum refining, contractors", "Hazardous-area water, steam, fuel gas", ["mfter", "vortex", "eqz"]],
+    ["Fertiliser plant (HURL Barauni)", "Ammonia and urea", "Cooling water, steam, process gases", ["mf", "ivf", "schmidt"]],
+    ["Barauni thermal power", "Power generation", "Make-up and cooling water, large mains", ["insertion", "clamp", "mf"]],
+    ["Barauni dairy & food units", "Milk processing, food", "CIP water, steam, effluent", ["mf", "vortex"]],
+    ["Townships & STPs", "Housing, water supply", "Pumping mains, STP outlet", ["mf", "robust"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Begusarai",
-    paragraphs: [
-      "Accurate measurement is critical for Begusarai's heavy industrial growth, safety, and operational efficiency. Our flowmeters in Begusarai are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in demanding refinery environments.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Begusarai. From automated refinery systems in Barauni to large-scale utility monitoring, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern industrial processes.",
-      "Our solutions help industries across Bihar minimize downtime, improve resource control, and maintain strict quality compliance standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["BSPCB consent conditions", "Bihar State Pollution Control Board consents usually ask for records of water drawn and effluent discharged. Electromagnetic meters on ETP outlets provide a running total."],
+    ["Ganga basin discharge", "Begusarai lies on the Ganga, where effluent from large plants is closely watched. Logged outlet flows make inspections simpler."],
+  ],
+  cases: [1, 3, 6],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Begusarai?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for refineries and heavy industries located within Begusarai and Barauni.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Begusarai?",
-      a: "We offer expedited shipping to Begusarai, ensuring delivery within a few business days depending on the specific customization and regional logistics.",
-    },
-    {
-      q: "Can your flowmeters withstand the high-temperature conditions of refineries?",
-      a: "Absolutely. Our vortex and turbine flowmeters are engineered with high-grade, heat-resistant materials specifically designed to maintain accuracy in the demanding temperature conditions of Begusarai’s refinery sector.",
-    },
+    ["Do you supply flameproof flow meters for Barauni?", "Yes. The MF-TER flameproof electromagnetic meter is designed for hazardous areas such as refinery and fertiliser units."],
+    ["Which meter measures steam at a fertiliser plant?", "A VFM vortex meter with temperature and pressure compensation, or the IVF insertion vortex meter on large headers."],
+    ["Can you measure cooling water on very large pipes?", "Yes. UF-1500 insertion meters are economical on big lines, and clamp-on meters can check flow without a shutdown."],
   ],
-};
+});

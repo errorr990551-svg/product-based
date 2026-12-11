@@ -1,182 +1,42 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const gayaSeoData = {
+export const gayaSeoData = cityPage({
   city: "Gaya",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Gaya | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Gaya, Industrial Instrumentation Suppliers Bodh Gaya, Electromagnetic Flow Meter Bihar, Ultrasonic Flowmeter Gaya, NABL Calibration Gaya, IOTAFLOW Bihar",
-  metaDescription: "Flow meter manufacturer in Gaya: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for Gaya’s industrial utility and religious infrastructure.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation in Gaya Infrastructure and Tourism Projects",
-      subHeading: "",
-      text: "Providing professional flow meter installation for municipal and tourism infrastructure development projects in Gaya.",
-      alt: "Industrial Flow Meter Installation in Gaya Infrastructure and Tourism Projects",
-      title: "IOTAFLOW Industrial Instrumentation Gaya"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Gaya Municipal Water Supply and Utilities",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Gaya’s municipal water supply and utility sectors.",
-      alt: "Precision Electromagnetic Flow Meter for Gaya Municipal Water Supply and Utilities",
-      title: "IOTAFLOW Electromagnetic Meter Gaya"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Gaya Technical and Industrial Units",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring industrial accuracy across the Gaya and Bodh Gaya region.",
-      alt: "NABL Traceable Calibration Services for Gaya Technical and Industrial Units",
-      title: "IOTAFLOW Calibration Lab Gaya"
-    },
+  state: "Bihar",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Gaya | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Gaya and Bodh Gaya for water lift schemes, hotels, Manpur weaving & rice mills: bulk, BTU & borewell meters.",
+  metaKeywords: "flowmeter manufacturer in gaya, flowmeter supplier in gaya, flow meter gaya, flow meter bodh gaya, bulk water flow meter bihar, hotel water meter bodh gaya, BTU meter gaya, borewell flow meter gaya",
+  tagline: "Flow meters for Gaya's water supply schemes, Bodh Gaya hotels and monasteries, weaving units and rice mills.",
+  hero: [
+    ["Bulk Water Meters for Gaya's Pipelines and Reservoirs", "Insertion and electromagnetic meters for long mains, treatment plants and town inlets."],
+    ["Water and Cooling Energy Metering for Bodh Gaya Hotels", "Robust™ water meters, BTU meters and CGWA-compliant borewell meters."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description:
-        "With over 25+ years of expertise as a Flowmeter Manufacturer in Gaya, IOTAFLOW delivers deep technical knowledge in process instrumentation and industrial measurement systems.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description:
-        "We offer bespoke flow measurement solutions in Gaya, tailoring meter configurations to meet specific pipeline sizes, pressure ratings, and local project requirements.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description:
-        "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international clients in the Gaya region.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description:
-        "We are committed to serving industries across Gaya city, Bodh Gaya, and the surrounding Bihar districts with zero-defect product delivery and responsive technical assistance.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description:
-        "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Gaya.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description:
-        "Every flowmeter supplied in Gaya is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Gaya is an ancient pilgrimage city, and nearby Bodh Gaya draws visitors from across the Buddhist world to its temples and monasteries. The region is dry for much of the year, so water supply is a constant concern: the Ganga water lift scheme now pipes river water to Gaya, Bodh Gaya and Rajgir. Industry is modest but real, with powerloom weaving in Manpur, rice and flour mills, cold stores and stone crushers.",
+    "IOTAFLOW makes flow meters in New Delhi and supplies Gaya's water schemes, hotels and small industry with meters that show how much water is delivered, used and lost.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Gaya",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Gaya, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our industrial partners in Gaya and the larger Bihar region receive durable, high-efficacy products tailored to the specific flow dynamics of the local utility and religious tourism infrastructure.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Gaya",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Gaya, we provide the technical reliability that Gaya's growing infrastructure demands. Our extensive inventory serves the critical needs of Gaya’s municipal water supply, hospitality utilities, and regional agricultural processing. From Bodh Gaya to the central city, we act as a trusted partner, ensuring every facility is meticulously equipped with instruments that offer uncompromising safety and operational excellence.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Gaya",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Gaya, providing local laboratories and utility departments with a robust verification service designed for single-unit accuracy or network-wide audits. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the Gaya region.",
-          ],
-        },
-        {
-          title: "Water Supply for Gaya and Bodh Gaya",
-          paragraphs: [
-            "Gaya and Bodh Gaya face serious water stress, and large projects now bring Ganga water to the region. Bulk water must be measured at every stage, from intake to treatment plant to city reservoirs.",
-            "Large electromagnetic meters and insertion ultrasonic meters measure trunk mains, while zonal meters help the water department find leakage. Accurate data is essential when every litre of water travels a long way."
-          ],
-        },
-        {
-          title: "Pilgrimage, Hotels and Monasteries",
-          paragraphs: [
-            "Bodh Gaya welcomes pilgrims from around the world, and its hotels, guest houses and monasteries use a lot of water and energy in the peak season. Metering helps them control costs and plan for shortages.",
-            "Ultrasonic water meters measure building supply, BTU meters measure air conditioning energy, and Woltmann hot water meters measure hot water use in kitchens and laundries."
-          ],
-        },
-        {
-          title: "Manpur Powerlooms and Local Industry",
-          paragraphs: [
-            "Manpur in Gaya is a well-known powerloom and textile cluster, and the district also has agro and agarbatti units. Textile processing uses water and steam, and compressed air is used in many machines.",
-            "Vortex meters measure steam, electromagnetic meters measure process water, and our MF-PRO meter meets CGWA rules for borewells. We deliver to Gaya with calibration certificates."
-          ],
-        }
-      ],
-    },
+  users: "Our users in Gaya include contractors and agencies operating pipelines and treatment plants, hotels, monasteries and guest houses in Bodh Gaya, weaving units in Manpur, rice mills, hospitals and educational campuses.",
+  focus: [
+    "Flow Measurement for Water Supply and Hospitality",
+    "A long-distance water scheme only works if every handover point is measured. Bulk meters at intake, treatment plant, reservoirs and town inlets show where water is lost on the way. UF-1500 insertion meters suit large pipes, and electromagnetic meters suit treated-water lines. Our municipal water case study explains the method.",
+    "Hotels and monasteries in Bodh Gaya face a peak season when visitors arrive in large numbers. Metering borewells, kitchens and guest blocks separately shows where water goes, and BTU meters on chillers show cooling energy. See our hotel water and BTU case study.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate solutions for conductive liquids, widely used in Gaya’s municipal water and utility sectors.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Non-intrusive clamp-on flowmeters ideal for water supply pipelines and industrial utilities across Bihar.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Reliable instruments for steam and gas measurement across Gaya’s manufacturing and processing plants.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Accurate air and gas monitoring systems commonly used in specialized processing and utility facilities in Gaya.",
-    },
+  areasIntro: "Gaya's flow measurement needs come mainly from water supply and hospitality, with some small industry.",
+  areas: [
+    ["Water lift pipelines & reservoirs", "Bulk water supply", "Large mains, reservoir outlets, town inlets", ["insertion", "mf", "clamp"]],
+    ["Bodh Gaya hotels & monasteries", "Hospitality, pilgrim services", "Borewells, guest water, chilled water", ["robust", "mf", "btu"]],
+    ["Manpur weaving cluster", "Powerloom weaving, sizing", "Process water, diesel for DG sets", ["robust", "contoil"]],
+    ["Rice mills & cold stores", "Agro processing", "Boiler steam, borewell water", ["vortex", "mf"]],
+    ["Hospitals & campuses", "Healthcare, education", "Domestic water, STP outlet", ["robust", "mf"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Gaya",
-    paragraphs: [
-      "Accurate measurement is critical for Gaya's regional growth, safety, and operational efficiency. Our flowmeters in Gaya are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in demanding environments.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Gaya. From automated utility plants to pilgrimage site water monitoring systems in Bodh Gaya, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern industrial processes.",
-      "Our solutions help industries across Bihar minimize downtime, improve resource control, and maintain strict quality compliance standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["Bulk water accounting", "Schemes that move water over long distances must record water delivered at each point to find losses and bill fairly."],
+    ["Groundwater in a dry district", "With low rainfall, borewell use in Gaya draws attention. Metered abstraction is the first step to proving savings."],
+  ],
+  cases: [3, 5, 2],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Gaya?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for industries and utilities located within Gaya and surrounding areas including Bodh Gaya.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Gaya?",
-      a: "We offer expedited shipping to Gaya, ensuring delivery within a few business days depending on the specific customization and Bihar regional logistics.",
-    },
-    {
-      q: "Can your flowmeters withstand Gaya’s environmental conditions?",
-      a: "Absolutely. Our meters are engineered with high-grade materials specifically designed to maintain accuracy and durability in the varied industrial and climatic conditions of the Gaya region.",
-    },
-    {
-      q: "How can a hotel in Bodh Gaya track water use?",
-      a: "Fit ultrasonic or electromagnetic meters on the main supply and on large users such as kitchens, laundries and cooling towers. Comparing daily readings shows leaks and waste quickly.",
-    },
-    {
-      q: "Do you supply meters for Ganga water supply schemes?",
-      a: "Yes. We supply large-diameter electromagnetic meters and insertion ultrasonic meters for trunk mains, plus zonal meters for distribution, all with calibration certificates.",
-    },
+    ["Which meter suits a large water main?", "The UF-1500 insertion ultrasonic meter is economical on large pipes. For temporary checks, the UF-1500 clamp-on meter fits outside the pipe."],
+    ["Can hotels in Bodh Gaya meter their water by block?", "Yes. Robust™ ultrasonic meters on each building line, plus MF-PRO meters on borewells, show use by area."],
+    ["Do you supply BTU meters in Gaya?", "Yes. Ultrasonic BTU meters measure chilled-water energy for hotels, hospitals and offices."],
   ],
-};
+});

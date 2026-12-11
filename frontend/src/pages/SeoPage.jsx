@@ -644,11 +644,27 @@ function IndustrialAreasSeo({ areas, intro, cityName }) {
   );
 }
 
-function FluidGuideSeo({ cityName }) {
+const cityHash = (c) => [...c].reduce((n, ch) => n + ch.charCodeAt(0), 0);
+
+// Show only the guide rows for meters this city's areas actually use (min 4 rows).
+function guideRows(areas) {
+  const links = new Set((areas || []).flatMap((a) => a.meters.map(([, link]) => link)));
+  const rows = FLUID_GUIDE.filter((r) => r.models.some(([, link]) => links.has(link)));
+  return rows.length >= 4 ? rows : FLUID_GUIDE;
+}
+
+const GUIDE_INTRO = [
+  (c) => `Not sure which flowmeter your ${c} plant needs? Start from the fluid you want to measure. Every model below is in the IOTAFLOW range, and each link opens its full specifications.`,
+  (c) => `The fluids below are the ones ${c} users most often ask us to measure. Pick your fluid to see the meter type and model that suits it.`,
+  (c) => `Match the fluid in your ${c} pipeline to a meter type. Each model name links to its datasheet and specifications.`,
+];
+
+function FluidGuideSeo({ cityName, areas }) {
+  const rows = guideRows(areas);
   return (
     <section className="tw-py-16 tw-bg-white">
       <Container>
-        <SectionHeading sub={`Not sure which flowmeter your ${cityName} plant needs? Start from the fluid you want to measure. Every model below is in the IOTAFLOW range, and each link opens its full specifications.`}>
+        <SectionHeading sub={GUIDE_INTRO[cityHash(cityName) % GUIDE_INTRO.length](cityName)}>
           Flow Meter Selection Guide for {cityName} Plants
         </SectionHeading>
         <div className="tw-overflow-x-auto">
@@ -662,7 +678,7 @@ function FluidGuideSeo({ cityName }) {
               </tr>
             </thead>
             <tbody>
-              {FLUID_GUIDE.map((r) => (
+              {rows.map((r) => (
                 <tr key={r.fluid} className="tw-border-t tw-border-gray-200 tw-align-top">
                   <td className="tw-p-3 tw-font-semibold">{r.fluid}</td>
                   <td className="tw-p-3">{r.type}</td>
@@ -713,13 +729,29 @@ function ComplianceSeo({ compliance, cityName }) {
   );
 }
 
-function HowToBuySeo({ cityName }) {
-  const steps = [
-    ["Share your application", `Fill in the enquiry form with the fluid, pipe size, flow range and site location in ${cityName}. Our engineers reply with the right meter and a quotation.`],
+const BUY_STEPS = [
+  (c) => [
+    ["Share your application", `Fill in the enquiry form with the fluid, pipe size, flow range and site location in ${c}. Our engineers reply with the right meter and a quotation.`],
     ["Sizing & selection", "We check velocity, pressure, temperature and straight-run length, and confirm the meter type, size, lining, electrodes and output (4-20 mA, pulse, Modbus)."],
     ["Manufacture & fast delivery", "Meters are made at our New Delhi manufacturing unit, which runs on lean manufacturing for fast 7-day delivery of industrial flow meters."],
-    ["Installation & support", `Installation guidance, commissioning, NABL on-site calibration and AMC support for plants in and around ${cityName}.`],
-  ];
+    ["Installation & support", `Installation guidance, commissioning, NABL on-site calibration and AMC support for plants in and around ${c}.`],
+  ],
+  (c) => [
+    ["Send the details", `Use the enquiry form to tell us what flows in the pipe, its size and the expected range at your ${c} site.`],
+    ["We size the meter", "Our engineers check the operating conditions and recommend a model, size and output, then send a quotation."],
+    ["Built in New Delhi", "Once approved, the meter is built and tested at our New Delhi unit, planned for dispatch in about 7 days."],
+    ["Commissioning", `We guide the installation in ${c}, commission the meter and can add NABL calibration and an AMC.`],
+  ],
+  (c) => [
+    ["Enquiry", `Fill in the form with your fluid, line size, flow range and location in ${c}.`],
+    ["Recommendation", "An engineer confirms the conditions with you and proposes the meter, lining and signal output that fit."],
+    ["Production & dispatch", "Lean manufacturing at our New Delhi factory is designed for fast 7-day delivery."],
+    ["After-sales", `Start-up help, on-site NABL calibration and yearly maintenance for meters in ${c}.`],
+  ],
+];
+
+function HowToBuySeo({ cityName }) {
+  const steps = BUY_STEPS[cityHash(cityName) % BUY_STEPS.length](cityName);
   return (
     <section className="tw-py-16 tw-bg-white">
       <Container>
@@ -881,7 +913,7 @@ const slidesWithImages = (seoData.slides || []).map((slide, index) => ({
       {seoData.industrialAreas && (
         <>
           <IndustrialAreasSeo areas={seoData.industrialAreas} intro={seoData.industrialAreasIntro} cityName={formattedCityName} />
-          <FluidGuideSeo cityName={formattedCityName} />
+          <FluidGuideSeo cityName={formattedCityName} areas={seoData.industrialAreas} />
         </>
       )}
       <ProductsSeo />

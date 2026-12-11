@@ -1,153 +1,42 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const hajipurSeoData = {
+export const hajipurSeoData = cityPage({
   city: "Hajipur",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Hajipur | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Hajipur, Food Processing Instrumentation Vaishali, Electromagnetic Flow Meter Bihar, Ultrasonic Flowmeter Hajipur, NABL Calibration Hajipur, IOTAFLOW Bihar",
-  metaDescription: "Flow meter manufacturer in Hajipur: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for Hajipur’s food processing units.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation in Hajipur Industrial Area and Food Parks",
-      subHeading: "",
-      text: "Providing professional flow meter installation for the diverse industrial units and food processing parks in Hajipur.",
-      alt: "Industrial Flow Meter Installation in Hajipur Industrial Area and Food Parks",
-      title: "IOTAFLOW Industrial Instrumentation Hajipur"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Hajipur Municipal Water and Food Utilities",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Hajipur’s food industry and municipal utility sectors.",
-      alt: "Precision Electromagnetic Flow Meter for Hajipur Municipal Water and Food Utilities",
-      title: "IOTAFLOW Electromagnetic Meter Hajipur"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Hajipur Technical and Industrial Units",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring industrial accuracy across the Hajipur and Vaishali region.",
-      alt: "NABL Traceable Calibration Services for Hajipur Technical and Industrial Units",
-      title: "IOTAFLOW Calibration Lab Hajipur"
-    },
+  state: "Bihar",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Hajipur | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Hajipur industrial area for food, pharma, packaging and rail offices: water, steam, air and BTU meters.",
+  metaKeywords: "flowmeter manufacturer in hajipur, flowmeter supplier in hajipur, flow meter hajipur, hajipur industrial area flow meter, vaishali flow meter, food processing flow meter hajipur, pharma flow meter bihar, borewell flow meter hajipur",
+  tagline: "Flow meters for Hajipur's industrial area, food and pharma units, railway offices and town water supply.",
+  hero: [
+    ["Process Water and Steam Meters for Hajipur Industrial Area","Electromagnetic and vortex meters for food, beverage and pharma lines."],
+    ["Water and Cooling Energy Metering for Offices and Institutes","Robust™ water meters and BTU meters for large buildings."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description:
-        "With over 25+ years of expertise as a Flowmeter Manufacturer in Hajipur, IOTAFLOW delivers deep technical knowledge in process instrumentation and industrial measurement systems.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description:
-        "We offer bespoke flow measurement solutions in Hajipur, tailoring meter configurations to meet specific pipeline sizes, pressure ratings, and local project requirements.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description:
-        "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international clients in the Hajipur region.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description:
-        "We are committed to serving industries across Hajipur and the industrial estates of Vaishali with zero-defect product delivery and responsive technical assistance.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description:
-        "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Hajipur.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description:
-        "Every flowmeter supplied in Hajipur is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Hajipur, the headquarters of Vaishali district, sits on the north bank of the Ganga facing Patna. Its BIADA industrial area is one of the oldest in Bihar, with food and beverage, packaging, pharma, plastics and light engineering units. Hajipur is also the headquarters of the East Central Railway and home to NIPER Hajipur, and the surrounding district is known for bananas and other fruit.",
+    "IOTAFLOW supplies Hajipur from our New Delhi factory with meters for process water and effluent, steam, compressed air and building energy.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Hajipur",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Hajipur, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our industrial partners in Hajipur and the larger Vaishali region receive durable, high-efficacy products tailored to the specific flow dynamics of the food processing and manufacturing industries.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Hajipur",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Hajipur, we provide the technical reliability that Hajipur's growing industrial sector demands. Our extensive inventory serves the critical needs of local food parks, pharmaceutical units, and regional water distribution. From the heart of the industrial area to the urban fringes, we act as a trusted partner, ensuring every facility is meticulously equipped with instruments that offer uncompromising safety and operational excellence.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Hajipur",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Hajipur, providing local food processing units and technical labs with a robust verification service designed for single-unit accuracy or network-wide audits. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the Hajipur region.",
-          ],
-        }
-      ],
-    },
+  users: "Our Hajipur users are manufacturers in the industrial area, fruit and food processors, maintenance teams at railway and government offices, research and educational institutes, and town water contractors.",
+  focus: [
+    "Flow Measurement for Food, Pharma and Light Industry",
+    "Food, beverage and pharma units draw groundwater, heat it with steam and discharge treated effluent. MF-PRO meters on borewells and the ETP outlet, and a vortex meter on the boiler header, give the water balance most consents ask for and show the cost per batch.",
+    "Packaging and plastics units run compressors all day. TRX ultrasonic air meters on each header show demand per shift and make leak repair measurable.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate solutions for conductive liquids, widely used in Hajipur’s food processing and municipal utility sectors.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Non-intrusive clamp-on flowmeters ideal for water supply pipelines and industrial utilities across Bihar.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Reliable instruments for steam and gas measurement across Hajipur’s manufacturing and food processing plants.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Accurate air and gas monitoring systems commonly used in specialized research and processing facilities in Hajipur.",
-    },
+  areasIntro: "Hajipur's flow measurement needs fall into these groups.",
+  areas: [
+    ["Hajipur industrial area","Food, beverages, pharma, packaging","Process water, steam, ETP outlet",["mf","vortex"]],
+    ["Plastics & engineering units","Moulding, fabrication","Compressed air, cooling water",["trx","robust"]],
+    ["Railway & government offices","Administration, campuses","Building water, chilled water",["robust","btu"]],
+    ["Fruit & banana processing","Ripening, packing, juice","Wash water, DG set diesel",["mf","contoil"]],
+    ["Ganga-side water supply","Municipal supply, drainage","Pumping mains, drains",["mf","av"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Hajipur",
-    paragraphs: [
-      "Accurate measurement is critical for Hajipur's industrial growth, safety, and operational efficiency. Our flowmeters in Hajipur are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in demanding environments.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Hajipur. From automated food processing systems to municipal monitoring networks, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern industrial processes.",
-      "Our solutions help industries across Bihar minimize downtime, improve resource control, and maintain strict quality compliance standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["BSPCB consent conditions","Units in the Hajipur industrial area need Bihar State Pollution Control Board consent, which usually requires effluent flow records. An outlet meter provides them."],
+    ["Pharma water records","Pharma units keep records of water used in production for quality audits. Meters on purified water and utility lines support this."],
+  ],
+  cases: [3,5,1],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Hajipur?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for industries and utilities located within Hajipur and surrounding areas.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Hajipur?",
-      a: "We offer expedited shipping to Hajipur, ensuring delivery within a few business days depending on the specific customization and regional logistics.",
-    },
-    {
-      q: "Can your flowmeters withstand the high-standard hygiene requirements of food processing?",
-      a: "Absolutely. Our electromagnetic flowmeters are designed with food-grade materials and smooth internal finishes, making them ideal for Hajipur’s rigorous food processing standards.",
-    },
+    ["Which meter suits a food unit's ETP outlet?","An MF-PRO electromagnetic meter, which is full bore and handles effluent without blocking."],
+    ["Can you measure compressed air in a plastics plant?","Yes. TRX ultrasonic air meters measure each header and help find leaks."],
+    ["Do you supply BTU meters in Hajipur?","Yes. Ultrasonic BTU meters measure chilled-water energy for offices, institutes and hospitals."],
   ],
-};
+});

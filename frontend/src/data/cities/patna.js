@@ -1,153 +1,42 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const patnaSeoData = {
+export const patnaSeoData = cityPage({
   city: "Patna",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Patna | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Patna, Industrial Instrumentation Suppliers Danapur, Electromagnetic Flow Meter Bihar, Ultrasonic Flowmeter Patna, NABL Calibration Patna, IOTAFLOW Bihar",
-  metaDescription: "Flow meter manufacturer in Patna: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for Patna’s burgeoning food processing and dairy (Sudha).",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation in Patna Infrastructure and Smart City Projects",
-      subHeading: "",
-      text: "Providing professional flow meter installation for municipal and infrastructure development projects in Patna.",
-      alt: "Industrial Flow Meter Installation in Patna Infrastructure and Smart City Projects",
-      title: "IOTAFLOW Industrial Instrumentation Patna"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Patna Municipal Water Supply and Dairies",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Patna’s municipal water supply and expanding dairy sector.",
-      alt: "Precision Electromagnetic Flow Meter for Patna Municipal Water Supply and Dairies",
-      title: "IOTAFLOW Electromagnetic Meter Patna"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Patna Technical and Industrial Units",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring industrial accuracy across the Patna and Danapur region.",
-      alt: "NABL Traceable Calibration Services for Patna Technical and Industrial Units",
-      title: "IOTAFLOW Calibration Lab Patna"
-    },
+  state: "Bihar",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Patna | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Patna for Patliputra, Fatuha & Bihta units, STPs, hospitals & water mains: electromagnetic, BTU & bulk meters.",
+  metaKeywords: "flowmeter manufacturer in patna, flowmeter supplier in patna, flow meter patna, electromagnetic flow meter patna, STP flow meter patna, bihta industrial area flow meter, BTU meter patna hospital, water flow meter bihar",
+  tagline: "Flow meters for Patna's industrial areas, sewage and water projects, hospitals and commercial buildings.",
+  hero: [
+    ["STP and Water Supply Meters for Patna's Ganga Projects", "Electromagnetic and open-channel meters for sewage plants, pumping stations and trunk mains."],
+    ["Water and Energy Metering for Patna Hospitals, Malls and Campuses", "Robust™ water meters and BTU meters for HVAC, plus CGWA-compliant borewell meters."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description:
-        "With over 25+ years of expertise as a Flowmeter Manufacturer in Patna, IOTAFLOW delivers deep technical knowledge in process instrumentation and industrial measurement systems.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description:
-        "We offer bespoke flow measurement solutions in Patna, tailoring meter configurations to meet specific pipeline sizes, pressure ratings, and local project requirements.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description:
-        "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international clients in the Patna region.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description:
-        "We are committed to serving industries across Patna city, Danapur, and the surrounding Bihar districts with zero-defect product delivery and responsive technical assistance.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description:
-        "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Patna.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description:
-        "Every flowmeter supplied in Patna is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Patna is Bihar's capital and its largest market for engineering, construction and services. Industry is spread across the Patliputra Industrial Area, Fatuha and the Bihta industrial belt to the west, with food processing, beverages, packaging, steel fabrication and pharma units. The city is also building and upgrading sewage treatment plants and water mains along the Ganga, and has a large and growing number of hospitals, malls and offices.",
+    "IOTAFLOW makes flow meters in New Delhi and supplies Patna for each of these users: process water and effluent in factories, bulk flow in water and sewerage projects, and water and cooling energy in large buildings.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Patna",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Patna, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our industrial partners in Patna and the larger Bihar region receive durable, high-efficacy products tailored to the specific flow dynamics of modern urban and industrial infrastructure.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Patna",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Patna, we provide the technical reliability that Patna's growing business ecosystem demands. Our extensive inventory serves the critical needs of Patna’s food processing, dairy (Sudha), and smart city water management projects. From Danapur to the expanding urban corridors, we act as a trusted partner, ensuring every facility is meticulously equipped with instruments that offer uncompromising safety and operational excellence.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Patna",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Patna, providing local laboratories and utility departments with a robust verification service designed for single-unit accuracy or network-wide audits. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the Patna region.",
-          ],
-        }
-      ],
-    },
+  users: "In Patna we work with factories in Patliputra, Fatuha and Bihta, contractors and agencies building STPs and water mains, hospital and mall engineering teams, and consultants who specify meters for government projects across Bihar.",
+  focus: [
+    "Flow Measurement for Sewage, Water Supply and Large Buildings",
+    "Sewage treatment plants need meters at the inlet, after treatment and on the outfall. Full-bore electromagnetic meters suit pumped lines, and the AV5500 area-velocity meter measures open channels and drains where a pipe meter cannot be fitted. Our municipal water case study shows how utilities use this data.",
+    "Hospitals, malls and offices in Patna run chillers and draw groundwater. Ultrasonic BTU meters show cooling energy per floor or tenant, and building-level water meters show where water is lost. See our hotel water and BTU case study for the approach.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate solutions for conductive liquids, widely used in Patna’s dairy and wastewater treatment sectors.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Non-intrusive clamp-on flowmeters ideal for water supply pipelines and industrial utilities across Bihar.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Reliable instruments for steam and gas measurement across Patna’s manufacturing and processing plants.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Accurate air and gas monitoring systems commonly used in specialized processing and research facilities in Patna.",
-    },
+  areasIntro: "Patna's flow measurement needs come from its industrial belts, its water projects and its large buildings.",
+  areas: [
+    ["Patliputra Industrial Area", "Food, packaging, light engineering", "Process water, compressed air, ETP outlet", ["mf", "trx"]],
+    ["Bihta industrial belt", "Beverages, food processing, warehousing", "Borewell water, steam, effluent", ["mf", "vortex"]],
+    ["Fatuha", "Steel fabrication, small manufacturing", "Utility water, diesel for DG sets", ["robust", "contoil"]],
+    ["STPs and Ganga-front projects", "Sewage treatment, drainage", "STP inlet and outlet, open drains", ["mf", "av"]],
+    ["Hospitals, malls & offices", "Healthcare, retail, commercial", "Chilled-water energy, domestic water, fire tests", ["btu", "robust", "fire"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Patna",
-    paragraphs: [
-      "Accurate measurement is critical for Patna's regional growth, safety, and operational efficiency. Our flowmeters in Patna are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in demanding the state's urban environments.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Patna. From automated dairy plants to smart city water monitoring systems in Danapur, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern industrial processes.",
-      "Our solutions help industries across Bihar minimize downtime, improve resource control, and maintain strict quality compliance standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["BSPCB consent conditions", "Bihar State Pollution Control Board consents usually require records of effluent discharged. Electromagnetic meters on ETP and STP outlets provide them."],
+    ["Ganga cleaning projects", "Sewage plants built under Ganga cleaning programmes are expected to report flows treated. Logged meters at inlet and outlet give that record."],
+  ],
+  cases: [3, 5, 2],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Patna?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for industries and utilities located within Patna and surrounding areas including Danapur.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Patna?",
-      a: "We offer expedited shipping to Patna, ensuring delivery within a few business days depending on the specific customization and Bihar regional logistics.",
-    },
-    {
-      q: "Can your flowmeters withstand Patna’s environmental conditions?",
-      a: "Absolutely. Our meters are engineered with high-grade materials specifically designed to maintain accuracy and durability in the varied industrial and climatic conditions of the Patna region.",
-    },
+    ["Which meter suits an STP in Patna?", "An MF-PRO electromagnetic meter on pumped lines, and the AV5500 area-velocity meter for open channels and drains."],
+    ["Can a Patna hospital meter its chilled-water energy?", "Yes. An ultrasonic BTU meter measures cooling energy per building or floor for audits and cost sharing."],
+    ["Do you supply meters for Bihta industrial units?", "Yes. We dispatch to Bihta, Fatuha and the Patliputra Industrial Area, and our engineers visit for commissioning."],
   ],
-};
+});
