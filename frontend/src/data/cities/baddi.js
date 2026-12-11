@@ -1,152 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const baddiSeoData = {
+export const baddiSeoData = cityPage({
   city: "Baddi",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Baddi | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Baddi, Industrial Instrumentation Suppliers Baddi, Electromagnetic Flow Meter Himachal, Ultrasonic Flowmeter Baddi, NABL Calibration Baddi, IOTAFLOW Pharma Hub Asia",
-  metaDescription: "Flow meter manufacturer in Baddi: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for Baddi’s massive pharmaceutical hub and FMCG plants.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Providing professional flow meter installation for Asia’s largest pharmaceutical hub and the high-volume production lines of Baddi.",
-      subHeading: "",
-      text: "Industrial Flow Meter Installation in Baddi Pharmaceutical Plants and Global Drug Manufacturing Units.",
-      alt: "Industrial Flow Meter Installation in Baddi Pharmaceutical Plants and Global Drug Manufacturing Units",
-      title: "IOTAFLOW Industrial Instrumentation Baddi"
-    },
-    {
-      img: slide2,
-      heading: "High precision electromagnetic flow meters optimized for Baddi’s industrial water treatment and strict environmental compliance monitoring.",
-      subHeading: "",
-      text: "Precision Electromagnetic Flow Meter for Baddi Industrial Water Treatment and Effluent Monitoring.",
-      alt: "Precision Electromagnetic Flow Meter for Baddi Industrial Water Treatment and Effluent Monitoring",
-      title: "IOTAFLOW Electromagnetic Meter Baddi"
-    },
-    {
-      img: slide3,
-      heading: "Expert NABL traceable calibration services ensuring global quality standards across the Baddi-Barotiwala-Nalagarh (BBN) industrial belt.",
-      subHeading: "",
-      text: "NABL Traceable Calibration Services for Baddi Pharma Labs and Quality Control Facilities.",
-      alt: "NABL Traceable Calibration Services for Baddi Pharma Labs and Quality Control Facilities",
-      title: "IOTAFLOW Calibration Lab Baddi"
-    },
+  state: "Himachal Pradesh",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Baddi | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Baddi for BBN pharma plants, FMCG units, purified water, steam, compressed air and ETP outlets.",
+  metaKeywords: "flowmeter manufacturer in baddi, flowmeter supplier in baddi, flow meter baddi, baddi pharma flow meter, BBN industrial flow meter, purified water flow meter baddi, ETP flow meter baddi, steam flow meter nalagarh",
+  tagline: "Flow meters for Baddi-Barotiwala-Nalagarh's pharma plants, FMCG units and ETPs.",
+  hero: [
+    ["Process and Utility Meters for Baddi Pharma Plants","MF-PRO, VFM vortex and Schmidt thermal meters for water, steam and gases."],
+    ["ETP and Borewell Meters for the BBN Industrial Belt","Mag-TER and CGWA-compliant meters with telemetry."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description:
-        "With over 25+ years of expertise as a Flowmeter Manufacturer in Baddi, IOTAFLOW delivers deep technical knowledge in process instrumentation for the global pharmaceutical sector.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description:
-        "We offer bespoke flow measurement solutions in Baddi, tailoring meter configurations to meet the ultra-sterile requirements of drug formulation and the high-pressure needs of chemical processing.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description:
-        "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international pharma and FMCG clients.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description:
-        "We are committed to serving the 'Pharma Capital of Asia,' including Fortune 500 drug makers and massive textile estates, with zero-defect product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description:
-        "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Baddi.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description:
-        "Every flowmeter supplied in Baddi is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Baddi, with Barotiwala and Nalagarh (the BBN belt) in Solan district, is one of Asia's largest pharma manufacturing hubs. Hundreds of formulation plants sit alongside FMCG, packaging and textile units. Plants rely on borewells and treat effluent in their own ETPs or at the common effluent treatment plant, and many supply regulated export markets.",
+    "IOTAFLOW makes flow meters in New Delhi and supplies BBN's pharma, FMCG and utility users.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Baddi",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Baddi, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our industrial partners in India's most vital pharmaceutical center receive durable, high-efficacy products tailored to the specific accuracy requirements of large-scale drug and chemical production.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Baddi",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Baddi, we provide the technical reliability that high-standard industry demands. Our extensive inventory serves the critical needs of Baddi’s pharmaceutical plants, cosmetics manufacturing units, and FMCG factories. From the central town hubs to the sprawling industrial estates in the BBN area, we act as a trusted partner, ensuring every facility is meticulously equipped with instruments that offer uncompromising safety.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Baddi",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Baddi, providing local industrial laboratories and quality departments with a robust verification service designed for high-standard accuracy. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any WHO-GMP certified facility in the Baddi region.",
-          ],
-        }
-      ],
-    },
+  users: "In Baddi we work with pharma plant engineering and validation teams, FMCG and packaging units, ETP and CETP operators, and utility contractors.",
+  focus: [
+    "Flow Measurement for Pharma Plants",
+    "Formulation plants use purified water, steam and compressed air and nitrogen throughout production. Electromagnetic meters measure water, vortex meters measure steam, and Schmidt thermal meters measure air and nitrogen, giving data for energy audits and batch records.",
+    "Effluent and groundwater are closely watched in BBN. Mag-TER meters with telemetry on ETP outlets support online monitoring, and CGWA-compliant MF-PRO meters on borewells support groundwater permission.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Sanitary grade and high-precision flow measurement optimized for Baddi’s global pharmaceutical production lines.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Non-intrusive flow measurement solutions for high-purity water, injectables, and waste treatment audits.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Reliable steam and air measurement for mass-production boilers and pharmaceutical packaging utilities.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Ultra-precise gas monitoring for sterile labs, fermentation processes, and clean-room HVAC systems.",
-    },
+  areasIntro: "These are BBN's main flow measurement users.",
+  areas: [
+    ["Baddi pharma plants","Formulations, tablets, injectables","Purified water, steam, compressed air, nitrogen",["mf","vortex","schmidt"]],
+    ["Barotiwala & Nalagarh units","FMCG, packaging, textiles","Process water, boiler steam",["mf","vortex"]],
+    ["ETPs & CETP","Effluent treatment","Inlet and outlet flow",["mfter","av"]],
+    ["Borewells","Groundwater supply","Borewell extraction",["mf"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Baddi",
-    paragraphs: [
-      "Accurate measurement is critical for industrial productivity, safety, and operational efficiency. Our flowmeters in Baddi are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in demanding environments like sterile liquid handling or high-speed packaging lines.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Baddi. From automated plant setups in the Jharmajri industrial area to monitoring systems in municipal water works, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern industrial processes. Our solutions help industries across Baddi minimize downtime, improve resource control, and maintain strict quality compliance standards.",
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["HPSPCB consent conditions","Units need consent from the Himachal Pradesh State Pollution Control Board, and larger units must report effluent flow online."],
+    ["CGWA groundwater permission","Industrial units drawing groundwater may need CGWA permission, with a tamper-proof meter and data logging on each borewell."],
+  ],
+  cases: [6,3,1],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Baddi?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for the pharma plants and industrial utilities located within Baddi and the surrounding BBN industrial zone.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Baddi?",
-      a: "We offer expedited shipping to Baddi, ensuring delivery within a few business days depending on the specific customization and regional logistics.",
-    },
-    {
-      q: "Can your flowmeters handle the sterile requirements for injectable drug manufacturing?",
-      a: "Absolutely. We provide specialized flowmeters with tri-clamp sanitary fittings and SS316L construction specifically designed to maintain accuracy and hygiene in Baddi’s rigorous pharmaceutical processing conditions.",
-    },
+    ["Do you supply meters for pharma plants in Baddi?","Yes. We supply electromagnetic meters for water, vortex meters for steam and Schmidt thermal meters for air and nitrogen."],
+    ["Which meter suits an ETP outlet with online monitoring?","A Mag-TER electromagnetic meter with telemetry."],
+    ["Do you deliver to Baddi?","Yes. Meters are dispatched from our New Delhi factory and our engineers travel for commissioning."],
   ],
-};
+});

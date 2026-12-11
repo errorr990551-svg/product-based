@@ -1,152 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const chambaSeoData = {
+export const chambaSeoData = cityPage({
   city: "Chamba",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Chamba | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Chamba, Industrial Instrumentation Suppliers Chamba, Electromagnetic Flow Meter Himachal, Ultrasonic Flowmeter Chamba, NABL Calibration Chamba, IOTAFLOW Hydro Power & Textiles",
-  metaDescription: "Flow meter manufacturer in Chamba, HP: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for Chamba’s hydroelectric projects.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Providing professional flow meter installation for the critical hydroelectric and heritage textile production corridors of Chamba.",
-      subHeading: "",
-      text: "Industrial Flow Meter Installation in Chamba Hydroelectric Power Stations and Traditional Handloom Units.",
-      alt: "Industrial Flow Meter Installation in Chamba Hydroelectric Power Stations and Traditional Handloom Units",
-      title: "IOTAFLOW Industrial Instrumentation Chamba"
-    },
-    {
-      img: slide2,
-      heading: "High precision electromagnetic flow meters optimized for Chamba’s urban water distribution and mountain-grade resource monitoring.",
-      subHeading: "",
-      text: "Precision Electromagnetic Flow Meter for Chamba Municipal Water Supply and Sustainable Irrigation Projects.",
-      alt: "Precision Electromagnetic Flow Meter for Chamba Municipal Water Supply and Sustainable Irrigation Projects",
-      title: "IOTAFLOW Electromagnetic Meter Chamba"
-    },
-    {
-      img: slide3,
-      heading: "Expert NABL traceable calibration services ensuring industrial accuracy across the Chamba and Ravi River valley industrial zones.",
-      subHeading: "",
-      text: "NABL Traceable Calibration Services for Chamba’s Energy Sector and Local Manufacturing Units.",
-      alt: "NABL Traceable Calibration Services for Chamba’s Energy Sector and Local Manufacturing Units",
-      title: "IOTAFLOW Calibration Lab Chamba"
-    },
+  state: "Himachal Pradesh",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Chamba | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Chamba for Ravi valley hydro projects, Dalhousie and Khajjiar hotels, hill water supply and generators.",
+  metaKeywords: "flowmeter manufacturer in chamba, flowmeter supplier in chamba, flow meter chamba, chamba flow meter, chamera hydro flow meter, ravi river hydro meter, water supply meter chamba, diesel flow meter chamba",
+  tagline: "Flow meters for Chamba's Ravi hydro projects, hill-station hotels and water supply.",
+  hero: [
+    ["Penstock and Utility Meters for Chamba's Hydro Projects","Insertion and clamp-on ultrasonic meters."],
+    ["Water and Fuel Meters for Dalhousie and Khajjiar Hotels","Robust™ and Contoil® meters."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description:
-        "With over 25+ years of expertise as a Flowmeter Manufacturer in Chamba, IOTAFLOW delivers deep technical knowledge in process instrumentation for energy and heritage sectors.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description:
-        "We offer bespoke flow measurement solutions in Chamba, tailoring meter configurations to handle the high-pressure water of hydro-turbines and the delicate flows required for pharmaceutical manufacturing.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description:
-        "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international energy and industrial clients.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description:
-        "We are committed to serving the 'Land of Lord Shiva,' including major hydroelectric corporations and local weaving cooperatives, with zero-defect product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description:
-        "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Chamba.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description:
-        "Every flowmeter supplied in Chamba is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability in rugged terrains.",
-    },
+  intro: [
+    "Chamba, an old princely town on the Ravi river, is known for its temples, Chamba rumal embroidery and miniature paintings. The Ravi valley hosts NHPC's Chamera hydro stations and other hydro projects, and the district's hill stations, Dalhousie and Khajjiar, have many hotels. Much of the district is remote, and water comes from streams through gravity schemes.",
+    "IOTAFLOW supplies Chamba from our New Delhi factory with meters for hydro, hotels and water supply.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Chamba",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Chamba, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our partners in Himachal’s historical and energy-rich district receive durable, high-efficacy products tailored to the specific mechanical demands of hydroelectricity and local craftsmanship.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Chamba",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Chamba, we provide the technical reliability that modern energy and manufacturing demand. Our extensive inventory serves the critical needs of Chamba’s NHPC power stations, pharmaceutical units, and cloth weaving centers. From the central town terraces to the deep river canyons, we act as a trusted partner, ensuring every facility is meticulously equipped with instruments that offer uncompromising safety.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Chamba",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Chamba, providing local industrial laboratories and utility departments with a robust verification service designed for high-standard accuracy. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the Chamba region.",
-          ],
-        }
-      ],
-    },
+  users: "Our Chamba users are hydro project operators and contractors, hotel owners in Dalhousie and Khajjiar, water supply agencies, and hospitals and schools.",
+  focus: [
+    "Flow Measurement for Hydro Projects",
+    "Hydro stations on the Ravi need penstock, cooling water and drainage flow measured. UF-1500 insertion and clamp-on meters measure large pipes, and AV5500 meters measure drainage channels.",
+    "Hotels in Dalhousie and Khajjiar fill in summer and run generators during outages. Robust™ and Contoil® meters show water and fuel use per season.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Robust flow measurement optimized for hydroelectric intake and municipal water distribution in Chamba.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Portable measurement solutions for hydroelectric penstocks and high-altitude utility audits.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "High-precision measurement for steam and air lines in Chamba’s local manufacturing and food units.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Specialized monitoring for gas and specialized air requirements in pharmaceutical and energy sectors.",
-    },
+  areasIntro: "Chamba's flow measurement needs fall into these groups.",
+  areas: [
+    ["Chamera & other hydro stations","Power generation","Penstock flow, cooling water, drainage",["insertion","clamp","av"]],
+    ["Dalhousie & Khajjiar hotels","Tourism","Guest water, DG set diesel",["robust","contoil"]],
+    ["Gravity water schemes","Municipal, rural","Sources, tanks",["mf","clamp"]],
+    ["Hospital & schools","Healthcare, education","Building water",["robust"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Chamba",
-    paragraphs: [
-      "Accurate measurement is critical for resource management, energy safety, and operational efficiency. Our flowmeters in Chamba are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in harsh mountain environments or high-pressure penstocks.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Chamba. From automated monitoring setups in hydro-power projects to systems in municipal water works, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern processes. Our solutions help organizations across Chamba minimize downtime, improve resource control, and maintain strict quality compliance standards.",
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["HPSPCB consent conditions","Hotels and hydro colonies above size thresholds need consent from the Himachal Pradesh State Pollution Control Board, with wastewater records."],
+    ["Hydro efficiency checks","Operators check turbine efficiency against measured flow. A penstock meter provides it."],
+  ],
+  cases: [4,5,3],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Chamba?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for the hydroelectric power plants and municipal utilities located within Chamba and the surrounding valley.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Chamba?",
-      a: "We offer expedited shipping to Chamba, ensuring delivery within a few business days depending on the specific customization and regional mountain logistics.",
-    },
-    {
-      q: "Can your flowmeters handle the high-pressure conditions in hydroelectric penstocks?",
-      a: "Absolutely. We provide specialized vortex and ultrasonic flowmeters with high-pressure ratings specifically designed to maintain accuracy and reliability in Chamba’s demanding hydroelectric operations.",
-    },
+    ["Can you measure penstock flow without a shutdown?","Yes. The UF-1500 clamp-on meter fits outside the pipe."],
+    ["Can a hotel meter generator diesel?","Yes. A Contoil® oil meter on the DG fuel line shows litres used."],
+    ["Do you deliver to Chamba?","Yes. Meters are dispatched from our New Delhi factory and our engineers travel for commissioning."],
   ],
-};
+});
