@@ -1,182 +1,42 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const guwahatiSeoData = {
+export const guwahatiSeoData = cityPage({
   city: "Guwahati",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Guwahati | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Guwahati, Industrial Instrumentation Suppliers Kamrup Metro, Electromagnetic Flow Meter Dispur, Ultrasonic Flowmeter Guwahati, NABL Calibration Guwahati, IOTAFLOW Assam",
-  metaDescription: "Flow meter manufacturer in Guwahati: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for Guwahati’s oil & gas and food processing.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation in Guwahati Oil & Gas and Infrastructure Projects",
-      subHeading: "",
-      text: "Providing professional flow meter installation for petrochemical and urban development projects in Guwahati.",
-      alt: "Industrial Flow Meter Installation in Guwahati Oil & Gas and Infrastructure Projects",
-      title: "IOTAFLOW Industrial Instrumentation Guwahati"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Guwahati Municipal Water Supply and Refineries",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Guwahati’s municipal water supply and industrial facilities.",
-      alt: "Precision Electromagnetic Flow Meter for Guwahati Municipal Water Supply and Refineries",
-      title: "IOTAFLOW Electromagnetic Meter Guwahati"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Guwahati Technical and Industrial Units",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring industrial accuracy across the Guwahati and Kamrup region.",
-      alt: "NABL Traceable Calibration Services for Guwahati Technical and Industrial Units",
-      title: "IOTAFLOW Calibration Lab Guwahati"
-    },
+  state: "Assam",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Guwahati | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Guwahati for the refinery, Amingaon and Bamunimaidam units, city water supply, hospitals, malls and STPs.",
+  metaKeywords: "flowmeter manufacturer in guwahati, flowmeter supplier in guwahati, flow meter guwahati, guwahati refinery flow meter, amingaon industrial flow meter, STP flow meter guwahati, BTU meter guwahati, tea warehouse flow meter",
+  tagline: "Flow meters for Guwahati's refinery belt, industrial estates, city water supply and big buildings.",
+  hero: [
+    ["Process and Utility Meters for Guwahati's Industrial Belt","Electromagnetic, vortex and oil meters for refinery-linked and estate units."],
+    ["Water, STP and Energy Meters for a Growing City","Bulk water meters, STP outlet meters and BTU meters for hospitals and malls."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description:
-        "With over 25+ years of expertise as a Flowmeter Manufacturer in Guwahati, IOTAFLOW delivers deep technical knowledge in process instrumentation and industrial measurement systems.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description:
-        "We offer bespoke flow measurement solutions in Guwahati, tailoring meter configurations to meet specific pipeline sizes, pressure ratings, and local project requirements.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description:
-        "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international clients in the Guwahati region.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description:
-        "We are committed to serving industries across Guwahati city, Dispur, and the surrounding regions with zero-defect product delivery and responsive technical assistance.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description:
-        "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Guwahati.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description:
-        "Every flowmeter supplied in Guwahati is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Guwahati is the largest city in North-East India and its main trade and transport hub, on the south bank of the Brahmaputra. The IndianOil refinery at Noonmati was India's first public sector refinery. Industrial units sit in Amingaon, Bamunimaidam and along the highways, and the city is home to the Guwahati Tea Auction Centre, IIT Guwahati, large hospitals and a fast-growing stock of malls, offices and apartments.",
+    "IOTAFLOW makes flow meters in New Delhi and supplies Guwahati's process plants, water utilities and building owners.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Guwahati",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Guwahati, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our industrial partners in the Kamrup Metro district receive durable, high-efficacy products tailored to the specific pressure and temperature requirements of the local manufacturing and utility sectors.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Guwahati",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Guwahati, we provide the technical reliability that modern infrastructure demands. Our extensive inventory serves the critical needs of Guwahati’s oil refineries, food and beverage, and regional water distribution industries. From the central city hubs to the expanding industrial zones, we act as a trusted partner, ensuring every facility is meticulously equipped with instruments that offer uncompromising safety and operational excellence.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Guwahati",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Guwahati, providing local laboratories and utility departments with a robust verification service designed for single-unit accuracy or network-wide audits. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the Guwahati region.",
-          ],
-        },
-        {
-          title: "Refinery and Petroleum Industry in Guwahati",
-          paragraphs: [
-            "Guwahati is home to one of India's oldest oil refineries at Noonmati, along with fuel depots and petroleum logistics that serve the whole North East. These facilities need precise flow measurement for crude, fuels, steam, cooling water and effluent.",
-            "Our flameproof MF-TER electromagnetic meter suits hazardous areas, Contoil and oval gear meters measure fuels accurately for custody records, and vortex meters measure steam. Turbine and ultrasonic gas meters measure fuel gas."
-          ],
-        },
-        {
-          title: "City Water Supply from the Brahmaputra",
-          paragraphs: [
-            "Guwahati is expanding its piped water supply from the Brahmaputra, with large treatment plants, trunk mains and new household connections. Bulk metering at each stage is essential to reduce non-revenue water.",
-            "Large electromagnetic meters and insertion ultrasonic meters measure trunk mains, while Ultrimis and Smart D+ meters suit household and building connections. Zonal meters help the utility find and fix leaks faster."
-          ],
-        },
-        {
-          title: "Hospitals, Hotels, Pharma and Tea Trade",
-          paragraphs: [
-            "As the gateway to the North East, Guwahati has major hospitals, hotels, malls and a busy tea auction and warehousing trade. These buildings use chilled water, hot water and steam that can be measured and managed.",
-            "BTU meters measure air conditioning energy, vortex meters measure steam for laundries and kitchens, and thermal mass sensors measure medical gases and compressed air. We serve Guwahati with fast delivery and support."
-          ],
-        }
-      ],
-    },
+  users: "In Guwahati we work with refinery-linked contractors and process plants, food, beverage and packaging units in the industrial estates, city water supply agencies, hospital and mall engineering teams, and STP and EPC contractors.",
+  focus: [
+    "Flow Measurement for the Refinery Belt and Industrial Estates",
+    "Refinery-linked and process units need meters for cooling water, steam, fuel oil and effluent. Vortex meters measure steam and compressed air, electromagnetic meters measure water and effluent, and oval gear meters handle viscous oils.",
+    "As the city grows, new water treatment plants, sewage plants and large buildings need bulk and energy meters. Electromagnetic meters suit treatment plant outlets, and ultrasonic BTU meters show cooling energy in hospitals and malls.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate solutions for conductive liquids, widely used in Ahmedabad’s chemical and wastewater treatment sectors.", // Inherited description, can be customized if needed.
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Non-intrusive clamp-on flowmeters ideal for Oil & Gas pipelines and industrial utilities across Gujarat.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Reliable instruments for steam and gas measurement across Ahmedabad’s manufacturing plants.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Accurate air and gas monitoring systems commonly used in pharmaceutical and chemical processing facilities.",
-    },
+  areasIntro: "These are Guwahati's main flow measurement users.",
+  areas: [
+    ["Noonmati refinery area","Refining, petroleum services","Cooling water, steam, fuel oil",["mf","vortex","oval"]],
+    ["Amingaon & Bamunimaidam estates","Food, beverages, packaging","Process water, steam, effluent",["mf","vortex","mfter"]],
+    ["City water & sewage plants","Municipal utilities","Treated water mains, STP outlet",["mf","insertion"]],
+    ["Hospitals, malls & offices","Healthcare, commercial","Chilled water, building water",["btu","robust"]],
+    ["Tea warehouses & logistics","Tea trade, transport","Building water, DG set diesel",["robust","contoil"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Guwahati",
-    paragraphs: [
-      "Accurate measurement is critical for regional growth, safety, and operational efficiency. Our flowmeters in Guwahati are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in demanding environments.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Guwahati. From automated plant setups in North Guwahati to monitoring systems in Dispur, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern industrial processes.",
-      "Our solutions help industries across Assam minimize downtime, improve resource control, and maintain strict quality compliance standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["Pollution Control Board, Assam consent","Industries and large buildings need consent to operate from the Pollution Control Board, Assam, which usually asks for water and effluent flow records."],
+    ["Building STPs","Large residential and commercial projects must treat sewage and record outlet flow. An electromagnetic meter on the outlet gives that record."],
+  ],
+  cases: [1,3,5],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Guwahati?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for industries and utilities located within Guwahati and surrounding areas.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Guwahati?",
-      a: "We offer expedited shipping to Guwahati, ensuring delivery within a few business days depending on the specific customization and regional logistics.",
-    },
-    {
-      q: "Can your flowmeters withstand Guwahati’s environmental conditions?",
-      a: "Absolutely. Our meters are engineered with high-grade materials specifically designed to maintain accuracy and durability in the humid, subtropical climate of the Guwahati region.",
-    },
-    {
-      q: "Which flow meters are used in a refinery?",
-      a: "Refineries use flameproof electromagnetic meters for conductive liquids, positive displacement meters such as Contoil and oval gear for fuels, vortex meters for steam and turbine or ultrasonic meters for gas. We can help select meters for each line.",
-    },
-    {
-      q: "How can Guwahati hotels measure air conditioning energy?",
-      a: "Install an ultrasonic BTU meter on the chilled water circuit. It shows cooling energy used, so you can compare chillers, bill tenants fairly and spot waste.",
-    },
+    ["Do you supply meters for refinery-linked units in Guwahati?","Yes. We supply vortex meters for steam, electromagnetic meters for water and effluent, and oval gear meters for oils."],
+    ["Which meter suits an STP outlet?","An MF-PRO electromagnetic meter, which is full bore and handles treated wastewater."],
+    ["Do you supply BTU meters for hospitals and malls?","Yes. Ultrasonic BTU meters measure chilled-water energy per block or tenant."],
   ],
-};
+});

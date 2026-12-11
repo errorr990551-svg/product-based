@@ -1,153 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const jorhatSeoData = {
+export const jorhatSeoData = cityPage({
   city: "Jorhat",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Jorhat | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Jorhat, Industrial Instrumentation Suppliers Central Assam, Electromagnetic Flow Meter Mariani, Ultrasonic Flowmeter Jorhat, NABL Calibration Jorhat, IOTAFLOW Assam",
-  metaDescription: "Flow meter manufacturer in Jorhat: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for Jorhat’s tea research centers.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation in Jorhat Tea Research and Agro-Industrial Projects",
-      subHeading: "",
-      text: "Providing professional flow meter installation for tea processing and agricultural development projects in Jorhat.",
-      alt: "Industrial Flow Meter Installation in Jorhat Tea Research and Agro-Industrial Projects",
-      title: "IOTAFLOW Industrial Instrumentation Jorhat"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Jorhat Municipal Water Supply and Tea Estates",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Jorhat’s residential water networks and hospitality sector.",
-      alt: "Precision Electromagnetic Flow Meter for Jorhat Municipal Water Supply and Tea Estates",
-      title: "IOTAFLOW Electromagnetic Meter Jorhat"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Jorhat Technical and Academic Institutions",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring industrial accuracy across the Jorhat and Golaghat region.",
-      alt: "NABL Traceable Calibration Services for Jorhat Technical and Academic Institutions",
-      title: "IOTAFLOW Calibration Lab Jorhat"
-    },
+  state: "Assam",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Jorhat | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Jorhat for tea factories and research, Assam Agricultural University, campuses, hospitals and water supply.",
+  metaKeywords: "flowmeter manufacturer in jorhat, flowmeter supplier in jorhat, flow meter jorhat, jorhat tea flow meter, tea research flow meter, university campus water meter, steam flow meter jorhat, water supply meter jorhat",
+  tagline: "Flow meters for Jorhat's tea factories, research institutes, campuses and water supply.",
+  hero: [
+    ["Steam and Fuel Meters for Jorhat Tea Factories","Vortex and Contoil® meters for drying and generators."],
+    ["Campus and Research Water Metering","Robust™, MF-PRO and clamp-on meters for institutes and farms."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description:
-        "With over 25+ years of expertise as a Flowmeter Manufacturer in Jorhat, IOTAFLOW delivers deep technical knowledge in process instrumentation and industrial measurement systems.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description:
-        "We offer bespoke flow measurement solutions in Jorhat, tailoring meter configurations to meet specific pipeline sizes, pressure ratings, and local project requirements.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description:
-        "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international clients in the Jorhat region.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description:
-        "We are committed to serving industries across Jorhat city, Mariani, and the surrounding regions with zero-defect product delivery and responsive technical assistance.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description:
-        "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Jorhat.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description:
-        "Every flowmeter supplied in Jorhat is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Jorhat in Upper Assam is a centre of the tea industry and of farm research. Tocklai Tea Research Institute, one of the oldest tea research stations in the world, is here, along with Assam Agricultural University and several other institutes. The district has many tea gardens and factories, and Majuli, the large river island, is reached from Jorhat's Nimati ghat.",
+    "IOTAFLOW supplies Jorhat from our New Delhi factory with meters for tea factories, campuses, research farms and water supply.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Jorhat",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Jorhat, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our industrial partners in the \"Knowledge City\" of Assam receive durable, high-efficacy products tailored to the specific requirements of the local research, utility, and agricultural sectors.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Jorhat",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Jorhat, we provide the technical reliability that modern infrastructure demands. Our extensive inventory serves the critical needs of Jorhat’s world-renowned tea research institutes, agricultural universities, and regional water distribution industries. From the central town hubs to the specialized tea gardens, we act as a trusted partner, ensuring every facility is meticulously equipped with instruments that offer uncompromising safety and operational excellence.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Jorhat",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Jorhat, providing local laboratories, research centers, and utility departments with a robust verification service designed for single-unit accuracy or network-wide audits. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the Jorhat region.",
-          ],
-        }
-      ],
-    },
+  users: "Our Jorhat users include tea factory managers, research and campus engineering teams, hospitals, and water supply agencies.",
+  focus: [
+    "Flow Measurement for Tea and Research",
+    "Tea factories use steam or hot air for withering and drying. A vortex meter on the steam line and Contoil® meters on fuel lines show the energy used per kilogram of made tea.",
+    "Research farms and campuses need accurate water records for irrigation trials and hostels. Robust™ ultrasonic meters suit small lines, and clamp-on meters measure existing pipes without cutting them.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Ideal for residential water networks and tea estates across Jorhat’s municipal and industrial projects.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Non-intrusive flow measurement solutions for irrigation and academic research labs in Central Assam.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Reliable instruments for steam and gas measurement in Jorhat’s processing plants.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Accurate air and gas monitoring systems designed for tea research labs and agricultural processing.",
-    },
+  areasIntro: "Jorhat's flow measurement needs fall into these groups.",
+  areas: [
+    ["Tea factories","Tea processing","Steam, furnace and DG set fuel",["vortex","contoil"]],
+    ["Research institutes & farms","Tea and farm research","Irrigation trials, lab water",["robust","clamp"]],
+    ["University campuses & hospitals","Education, healthcare","Hostel water, STP outlet",["robust","mf"]],
+    ["Town water supply","Municipal schemes","Borewells, treated water mains",["mf","insertion"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Jorhat",
-    paragraphs: [
-      "Accurate measurement is critical for regional growth, safety, and operational efficiency. Our flowmeters in Jorhat are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in demanding environments.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Jorhat. From automated irrigation setups to monitoring systems in urban Jorhat, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern industrial processes.",
-      "Our solutions help industries across Central Assam minimize downtime, improve resource control, and maintain strict quality compliance standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["Pollution Control Board, Assam consent","Tea factories and hospitals need consent from the Pollution Control Board, Assam, usually with water and effluent records."],
+    ["Research data quality","Irrigation trials depend on accurate water records. Logged meters remove manual errors."],
+  ],
+  cases: [1,3,5],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Jorhat?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for industries and utilities located within Jorhat and surrounding areas.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Jorhat?",
-      a: "We offer expedited shipping to Jorhat, ensuring delivery within a few business days depending on the specific customization and regional logistics.",
-    },
-    {
-      q: "Can your flowmeters withstand Jorhat’s environmental conditions?",
-      a: "Absolutely. Our meters are engineered with high-grade materials specifically designed to maintain accuracy and durability in the humid and variable weather conditions of the Jorhat region.",
-    },
+    ["Can research farms meter irrigation trials?","Yes. Robust™ ultrasonic meters with data logging suit small trial lines."],
+    ["How can a tea factory measure steam?","Fit a VFM vortex meter on the main steam line."],
+    ["Do you deliver to Jorhat?","Yes. Meters are dispatched from our New Delhi factory and our engineers travel for commissioning."],
   ],
-};
+});

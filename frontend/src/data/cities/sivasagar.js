@@ -1,153 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const sivasagarSeoData = {
+export const sivasagarSeoData = cityPage({
   city: "Sivasagar",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Sivasagar | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Sivasagar, Industrial Instrumentation Suppliers Upper Assam, Electromagnetic Flow Meter Nazira, Ultrasonic Flowmeter Sivasagar, NABL Calibration Sivasagar, IOTAFLOW Assam",
-  metaDescription: "Flow meter manufacturer in Sivasagar: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for Sivasagar’s oil.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation in Sivasagar Oil Fields and Infrastructure Projects",
-      subHeading: "",
-      text: "Providing professional flow meter installation for oil exploration and urban development projects in Sivasagar.",
-      alt: "Industrial Flow Meter Installation in Sivasagar Oil Fields and Infrastructure Projects",
-      title: "IOTAFLOW Industrial Instrumentation Sivasagar"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Sivasagar Municipal Water Supply and ONGC Operations",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Sivasagar’s municipal water supply and petroleum facilities.",
-      alt: "Precision Electromagnetic Flow Meter for Sivasagar Municipal Water Supply and ONGC Operations",
-      title: "IOTAFLOW Electromagnetic Meter Sivasagar"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Sivasagar Technical and Industrial Units",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring industrial accuracy across the Sivasagar and Nazira region.",
-      alt: "NABL Traceable Calibration Services for Sivasagar Technical and Industrial Units",
-      title: "IOTAFLOW Calibration Lab Sivasagar"
-    },
+  state: "Assam",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Sivasagar | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Sivasagar for oil and gas field services, tea factories, heritage tourism sites and town water supply.",
+  metaKeywords: "flowmeter manufacturer in sivasagar, flowmeter supplier in sivasagar, flow meter sivasagar, sivasagar oil field flow meter, ONGC nazira flow meter, tea factory flow meter sivasagar, produced water flow meter, water supply meter sivasagar",
+  tagline: "Flow meters for Sivasagar's oil and gas fields, tea factories, heritage sites and water supply.",
+  hero: [
+    ["Water, Oil and Fuel Meters for Sivasagar's Oil and Gas Fields","MF-PRO, oval gear and Contoil® meters for field services."],
+    ["Steam and Fuel Meters for Tea Factories","VFM vortex and Contoil® meters."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description:
-        "With over 25+ years of expertise as a Flowmeter Manufacturer in Sivasagar, IOTAFLOW delivers deep technical knowledge in process instrumentation and industrial measurement systems.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description:
-        "We offer bespoke flow measurement solutions in Sivasagar, tailoring meter configurations to meet specific pipeline sizes, pressure ratings, and local project requirements.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description:
-        "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international clients in the Sivasagar region.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description:
-        "We are committed to serving industries across Sivasagar town, Nazira, and the surrounding regions with zero-defect product delivery and responsive technical assistance.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description:
-        "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Sivasagar.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description:
-        "Every flowmeter supplied in Sivasagar is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Sivasagar was the capital of the Ahom kingdom, and its monuments, such as the Rang Ghar, the Talatal Ghar and the Sivadol temple beside the great tank, draw visitors from across India. The district is also an oil and gas area: ONGC's Assam asset is headquartered at Nazira. There are many tea gardens and factories.",
+    "IOTAFLOW makes flow meters in New Delhi and supplies Sivasagar's oilfield contractors, tea factories, tourism sites and water agencies.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Sivasagar",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Sivasagar, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our industrial partners in the heart of Upper Assam's oil belt receive durable, high-efficacy products tailored to the specific pressure and temperature requirements of the local energy and utility sectors.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Sivasagar",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Sivasagar, we provide the technical reliability that modern infrastructure demands. Our extensive inventory serves the critical needs of Sivasagar’s oil and gas explorations (ONGC), historic conservation projects, and regional water distribution industries. From the central town hubs to the specialized drilling sites in Nazira, we act as a trusted partner, ensuring every facility is meticulously equipped with instruments that offer uncompromising safety and operational excellence.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Sivasagar",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Sivasagar, providing local laboratories and energy departments with a robust verification service designed for single-unit accuracy or network-wide audits. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the Sivasagar region.",
-          ],
-        }
-      ],
-    },
+  users: "In Sivasagar we supply oil and gas field service contractors, tea factory managers, hotels and tourism facilities, and water supply agencies.",
+  focus: [
+    "Flow Measurement for Oilfield Services",
+    "Oil and gas field work handles water, oils and fuel at many sites. Electromagnetic meters measure water and produced-water lines, oval gear meters suit oil transfer, and Contoil® meters account for diesel in rigs and generators.",
+    "Tea factories in the district use steam and fuel for drying. Vortex and Contoil® meters show energy per kilogram of made tea.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Ideal for ONGC operations and municipal water supply projects across Sivasagar’s oil belt.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Non-intrusive flow measurement solutions for oil exploration and historic site maintenance.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Reliable instruments for steam and gas measurement in Sivasagar’s petroleum facilities.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Accurate air and gas monitoring systems designed for energy and conservation departments.",
-    },
+  areasIntro: "These are Sivasagar's main flow measurement users.",
+  areas: [
+    ["Nazira & oilfield sites","Oil and gas services","Water lines, oil transfer, rig diesel",["mf","oval","contoil"]],
+    ["Tea factories","Tea processing","Steam, furnace and DG set fuel",["vortex","contoil"]],
+    ["Hotels & heritage sites","Tourism","Guest and building water",["robust"]],
+    ["Town water supply","Municipal schemes","Borewells, treated water mains",["mf","clamp"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Sivasagar",
-    paragraphs: [
-      "Accurate measurement is critical for regional growth, safety, and operational efficiency. Our flowmeters in Sivasagar are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in demanding environments.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Sivasagar. From automated drilling setups to monitoring systems in municipal water works, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern industrial processes.",
-      "Our solutions help industries across Assam minimize downtime, improve resource control, and maintain strict quality compliance standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["Pollution Control Board, Assam consent","Oilfield service units and tea factories need consent from the Pollution Control Board, Assam, usually with water and effluent records."],
+    ["Fuel accountability","Contractors are expected to account for diesel used on rigs and generators. Fuel meters give the record."],
+  ],
+  cases: [4,1,3],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Sivasagar?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for industries and utilities located within Sivasagar and surrounding areas.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Sivasagar?",
-      a: "We offer expedited shipping to Sivasagar, ensuring delivery within a few business days depending on the specific customization and regional logistics.",
-    },
-    {
-      q: "Can your flowmeters withstand Sivasagar’s environmental conditions?",
-      a: "Absolutely. Our meters are engineered with high-grade materials specifically designed to maintain accuracy and durability in the humid and historically rich landscape of the Sivasagar region.",
-    },
+    ["Which meter suits oil transfer?","An oval gear positive displacement meter, which stays accurate on thick oils."],
+    ["Can you meter rig and generator diesel?","Yes. Contoil® oil meters measure diesel use on engines and generators."],
+    ["Do you deliver to Sivasagar?","Yes. Meters are dispatched from our New Delhi factory and our engineers travel for commissioning."],
   ],
-};
+});

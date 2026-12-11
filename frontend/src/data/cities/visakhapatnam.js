@@ -1,153 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const visakhapatnamSeoData = {
+export const visakhapatnamSeoData = cityPage({
   city: "Visakhapatnam",
-  metaTitle: "Flow Meter Manufacturer in Visakhapatnam | IOTAFLOW",
-  metaKeywords: "flow meter manufacturer in Visakhapatnam, flow meter supplier Visakhapatnam, electromagnetic flow meter Visakhapatnam, ultrasonic flow meter Visakhapatnam, flow meter Andhra Pradesh, NABL flow meter calibration Visakhapatnam",
-  metaDescription: "Flow meter manufacturer in Visakhapatnam, Andhra Pradesh: electromagnetic, ultrasonic & vortex meters for the Visakhapatnam metropolitan region.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation in Visakhapatnam Steel Plant",
-      subHeading: "",
-      text: "Providing professional flow meter installation for heavy manufacturing and steel plants in Visakhapatnam.",
-      alt: "Industrial Flow Meter Installation in Visakhapatnam Steel Plant",
-      title: "IOTAFLOW Industrial Instrumentation Visakhapatnam"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Vizag Petroleum Refinery",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Vizag’s petroleum and chemical processing units.",
-      alt: "Precision Electromagnetic Flow Meter for Vizag Petroleum Refinery",
-      title: "IOTAFLOW Electromagnetic Meter Visakhapatnam"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Visakhapatnam Industrial Zones",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring industrial accuracy across the Visakhapatnam metropolitan region.",
-      alt: "NABL Traceable Calibration Services for Visakhapatnam Industrial Zones",
-      title: "IOTAFLOW Calibration Lab Visakhapatnam"
-    },
+  state: "Andhra Pradesh",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Visakhapatnam | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Visakhapatnam for the steel plant, refinery, Parawada pharma units, the port, city water and STPs.",
+  metaKeywords: "flowmeter manufacturer in visakhapatnam, flowmeter supplier in visakhapatnam, flow meter visakhapatnam, vizag steel plant flow meter, pharma city flow meter parawada, refinery flow meter visakhapatnam, port diesel flow meter vizag, STP flow meter visakhapatnam",
+  tagline: "Flow meters for Visakhapatnam's steel plant, refinery, pharma city, port and city water supply.",
+  hero: [
+    ["Cooling Water and Steam Meters for Vizag's Heavy Industry","Electromagnetic, insertion and vortex meters for steel and refinery utilities."],
+    ["Process and Effluent Meters for Parawada Pharma Units","MF-PRO, Mag-TER and PTFE-lined meters for solvents, water and ETPs."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description:
-        "With over 25+ years of expertise as a Flowmeter Manufacturer in Visakhapatnam, IOTAFLOW delivers deep technical knowledge in process instrumentation and industrial measurement systems.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description:
-        "We offer bespoke flow measurement solutions in Visakhapatnam, tailoring meter configurations to meet specific pipeline sizes, pressure ratings, and rigorous industrial requirements.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description:
-        "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international clients in the Visakhapatnam region.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description:
-        "We are committed to serving industries across Gajuwaka, Atchutapuram, and the Parawada pharma city with zero-defect product delivery and responsive technical assistance.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description:
-        "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Visakhapatnam.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description:
-        "Every flowmeter supplied in Visakhapatnam is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Visakhapatnam is Andhra Pradesh's largest city and main industrial centre. It has the Visakhapatnam Steel Plant run by RINL, an HPCL refinery, one of India's major ports, the Eastern Naval Command and a large pharma cluster at Parawada. The city also runs big water supply schemes and sewage plants for a fast-growing population.",
+    "IOTAFLOW makes flow meters in New Delhi and supplies Visakhapatnam's steel, refinery, pharma, port and municipal users.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Visakhapatnam",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Visakhapatnam, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our industrial partners in Andhra Pradesh receive durable, high-efficacy products tailored to the specific pressure and temperature requirements of the local heavy industry sector.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Visakhapatnam",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Visakhapatnam, we provide the technical reliability that modern plants demand. Our extensive inventory serves the critical needs of Vizag’s steel, pharmaceutical, and petroleum industries. From the major port-based corridors to the specialized manufacturing zones in Atchutapuram, we act as a trusted partner, ensuring every facility is meticulously equipped with instruments that offer uncompromising safety and operational excellence.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Visakhapatnam",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Visakhapatnam, providing local refineries, power plants, and labs with a robust verification service designed for single-unit accuracy or plant-wide audits. Each calibration is performed by expert engineers to ensure uncompromised hygiene and precision in measurement, making our services a perfect addition to any high-standard industrial facility in the Visakhapatnam region.",
-          ],
-        }
-      ],
-    },
+  users: "In Visakhapatnam we work with steel plant and refinery contractors, pharma plant engineering teams at Parawada, port and logistics operators, and city water and STP contractors.",
+  focus: [
+    "Flow Measurement for Steel, Refinery and Pharma",
+    "Steel and refinery plants circulate huge volumes of cooling water and use steam and compressed air everywhere. Insertion meters on large mains, electromagnetic meters on process lines and vortex meters on steam lines show where energy and water go. Our steel cooling case study describes such a system.",
+    "Pharma plants need accurate dosing of water and solvents, and effluent records for their ETPs. PTFE-lined electromagnetic meters suit corrosive liquids, and Mag-TER meters with telemetry send ETP outlet data to online monitoring.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate measurement for conductive liquids and wastewater projects across Visakhapatnam’s heavy industrial and port hubs.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Non-intrusive flow measurement solutions for oil, gas, and industrial utilities in Andhra Pradesh.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Precision steam and gas measurement systems for manufacturing plants in Vizag and Atchutapuram.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Reliable air and gas monitoring solutions designed for petroleum and pharmaceutical facilities.",
-    },
+  areasIntro: "These are Visakhapatnam's main flow measurement users.",
+  areas: [
+    ["Steel plant & ancillaries","Steel, foundries, fabrication","Cooling water, steam, compressed air",["insertion","mf","vortex"]],
+    ["Refinery & port area","Refining, bulk cargo, logistics","Oil transfer, fire water, diesel",["oval","fire","contoil"]],
+    ["Parawada pharma city","Bulk drugs, formulations","Process water, solvents, ETP outlet",["mf","mfter"]],
+    ["City water & STPs","Municipal utilities","Treated water mains, STP outlet",["mf","insertion"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Visakhapatnam",
-    paragraphs: [
-      "Accurate measurement is critical for industrial growth, safety, and operational efficiency. Our flowmeters in Visakhapatnam are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in demanding environments.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Visakhapatnam. From automated plant setups in Gajuwaka to monitoring systems in Parawada and Atchutapuram, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern industrial processes.",
-      "Our solutions help industries across Andhra Pradesh minimize downtime, improve production control, and maintain strict quality compliance standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["APPCB consent and effluent records","Industries need consent from the Andhra Pradesh Pollution Control Board (APPCB). Large plants must also connect effluent flow to online monitoring."],
+    ["Online effluent monitoring","Highly polluting units must send live outlet flow data. Mag-TER meters with telemetry support this."],
+  ],
+  cases: [1,3,6],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Visakhapatnam?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for industries located within Visakhapatnam and surrounding industrial zones.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Visakhapatnam?",
-      a: "We offer expedited shipping to Visakhapatnam, ensuring delivery within a few business days depending on the specific customization required.",
-    },
-    {
-      q: "Can your flowmeters withstand Vizag’s coastal and industrial conditions?",
-      a: "Absolutely. Our meters are engineered with high-grade, corrosion-resistant materials specifically designed to maintain accuracy and durability in the humid, saline, and heavy-industrial environment of Visakhapatnam.",
-    },
+    ["Which meter suits a large cooling water main?","A UF-1500 insertion ultrasonic meter, which fits large pipes without a full cut."],
+    ["Do you supply meters for pharma ETPs?","Yes. Mag-TER electromagnetic meters with telemetry suit ETP outlets and online monitoring."],
+    ["Do you supply fire water meters?","Yes. Fire flow meters for hydrant testing and fire water lines."],
   ],
-};
+});

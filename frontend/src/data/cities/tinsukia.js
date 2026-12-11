@@ -1,153 +1,42 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const tinsukiaSeoData = {
+export const tinsukiaSeoData = cityPage({
   city: "Tinsukia",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Tinsukia | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Tinsukia, Industrial Instrumentation Suppliers Upper Assam, Electromagnetic Flow Meter Digboi, Ultrasonic Flowmeter Tinsukia, NABL Calibration Tinsukia, IOTAFLOW Assam",
-  metaDescription: "Flow meter manufacturer in Tinsukia: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for Tinsukia’s coal mines and oil refineries.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation in Tinsukia Coal Mines and Petrochemical Projects",
-      subHeading: "",
-      text: "Providing professional flow meter installation for mining and heavy industrial development projects in Tinsukia.",
-      alt: "Industrial Flow Meter Installation in Tinsukia Coal Mines and Petrochemical Projects",
-      title: "IOTAFLOW Industrial Instrumentation Tinsukia"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Tinsukia Industrial Water and Oil Refineries",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Tinsukia’s industrial processing and refinery operations.",
-      alt: "Precision Electromagnetic Flow Meter for Tinsukia Industrial Water and Oil Refineries",
-      title: "IOTAFLOW Electromagnetic Meter Tinsukia"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Tinsukia Technical and Mining Units",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring industrial accuracy across the Tinsukia and Digboi region.",
-      alt: "NABL Traceable Calibration Services for Tinsukia Technical and Mining Units",
-      title: "IOTAFLOW Calibration Lab Tinsukia"
-    },
+  state: "Assam",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Tinsukia | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Tinsukia for the Digboi refinery belt, Margherita coalfields, tea factories, plywood units and water supply.",
+  metaKeywords: "flowmeter manufacturer in tinsukia, flowmeter supplier in tinsukia, flow meter tinsukia, digboi refinery flow meter, tinsukia tea flow meter, coal mine water meter margherita, oil flow meter tinsukia, diesel flow meter tinsukia",
+  tagline: "Flow meters for Tinsukia's Digboi refinery belt, Margherita coalfields, tea factories and water supply.",
+  hero: [
+    ["Oil, Steam and Water Meters for the Digboi Refinery Belt","Oval gear, vortex and electromagnetic meters."],
+    ["Mine Water and Diesel Meters for the Margherita Coalfields","MF-PRO, area-velocity and Contoil® meters."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description:
-        "With over 25+ years of expertise as a Flowmeter Manufacturer in Tinsukia, IOTAFLOW delivers deep technical knowledge in process instrumentation and industrial measurement systems.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description:
-        "We offer bespoke flow measurement solutions in Tinsukia, tailoring meter configurations to meet specific pipeline sizes, pressure ratings, and local project requirements.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description:
-        "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international clients in the Tinsukia region.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description:
-        "We are committed to serving industries across Tinsukia town, Digboi, and the surrounding regions with zero-defect product delivery and responsive technical assistance.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description:
-        "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Tinsukia.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description:
-        "Every flowmeter supplied in Tinsukia is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Tinsukia district is the eastern end of Assam's industrial belt. Digboi has Asia's oldest working oil refinery, now run by IndianOil. Coal is mined around Margherita and Ledo, and the district has many tea gardens and factories, plywood and wood units, and a major railway junction at Tinsukia town.",
+    "IOTAFLOW makes flow meters in New Delhi and supplies Tinsukia's oil, coal, tea and municipal users.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Tinsukia",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Tinsukia, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our industrial partners in the coal and oil-rich belt of Upper Assam receive durable, high-efficacy products tailored to the specific pressure and temperature requirements of the heavy manufacturing and energy sectors.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Tinsukia",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Tinsukia, we provide the technical reliability that modern infrastructure demands. Our extensive inventory serves the critical needs of Tinsukia’s coal mines, historical oil refineries in Digboi, and regional tea processing units. From the central commercial hubs to the specialized industrial zones, we act as a trusted partner, ensuring every facility is meticulously equipped with instruments that offer uncompromising safety and operational excellence.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Tinsukia",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Tinsukia, providing local laboratories and heavy industry departments with a robust verification service designed for single-unit accuracy or network-wide audits. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the Tinsukia region.",
-          ],
-        }
-      ],
-    },
+  users: "In Tinsukia we supply refinery and oilfield contractors, coal mining contractors, tea factory managers, plywood and wood-processing units, and water supply agencies.",
+  focus: [
+    "Flow Measurement for Oil and Coal",
+    "Refinery-linked work needs meters for crude and product transfer, cooling water, steam and effluent. Oval gear meters suit viscous oils, vortex meters steam, and electromagnetic meters water and effluent.",
+    "Coal pits pump water and use it for dust suppression, and large diesel fleets move coal. Electromagnetic meters on pumping lines, AV5500 meters on drains and Contoil® meters on fuel dispensers give a full water and fuel record. Our mining case study shows this setup.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Ideal for industrial processing and refinery operations across Tinsukia’s heavy industrial hubs.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Non-intrusive flow measurement solutions for mining and petrochemical utilities in Upper Assam.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Reliable instruments for steam and gas measurement in Tinsukia’s manufacturing plants.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Accurate air and gas monitoring systems designed for energy and coal mining sectors.",
-    },
+  areasIntro: "These are Tinsukia's main flow measurement users.",
+  areas: [
+    ["Digboi refinery belt","Refining, oilfield services","Oil transfer, steam, cooling water",["oval","vortex","mf"]],
+    ["Margherita & Ledo coalfields","Coal mining","Mine water, dust suppression, diesel",["mf","av","contoil"]],
+    ["Tea factories","Tea processing","Steam, furnace and DG set fuel",["vortex","contoil"]],
+    ["Plywood & wood units","Wood processing","Boiler steam, process water",["vortex","mf"]],
+    ["Town water supply","Municipal schemes","Intake and treated water mains",["mf","clamp"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Tinsukia",
-    paragraphs: [
-      "Accurate measurement is critical for regional growth, safety, and operational efficiency. Our flowmeters in Tinsukia are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in demanding environments.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Tinsukia. From automated mining setups to monitoring systems in Digboi, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern industrial processes.",
-      "Our solutions help industries across Upper Assam minimize downtime, improve resource control, and maintain strict quality compliance standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["Pollution Control Board, Assam consent","Refinery-linked, mining, tea and wood units need consent from the Pollution Control Board, Assam, usually with water and effluent records."],
+    ["Mine water discharge","Water pumped from coal workings must be measured before discharge. Logged meters give records for inspections."],
+  ],
+  cases: [4,1,6],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Tinsukia?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for industries and utilities located within Tinsukia and surrounding areas.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Tinsukia?",
-      a: "We offer expedited shipping to Tinsukia, ensuring delivery within a few business days depending on the specific customization and regional logistics.",
-    },
-    {
-      q: "Can your flowmeters withstand Tinsukia’s environmental conditions?",
-      a: "Absolutely. Our meters are engineered with high-grade materials specifically designed to maintain accuracy and durability in the humid and varied industrial climate of the Tinsukia region.",
-    },
+    ["Which meter suits viscous oil transfer?","An oval gear positive displacement meter, which stays accurate on thick oils."],
+    ["Which meter suits mine dewatering?","An MF-PRO electromagnetic meter, which handles water with suspended solids."],
+    ["Do you deliver to Tinsukia?","Yes. Meters are dispatched from our New Delhi factory and our engineers travel for commissioning."],
   ],
-};
+});
