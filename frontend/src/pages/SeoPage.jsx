@@ -618,7 +618,7 @@ function IndustrialAreasSeo({ areas, intro, cityName }) {
                 <th className="tw-p-3">Industrial area</th>
                 <th className="tw-p-3">Main industries</th>
                 <th className="tw-p-3">Typical flow measurement need</th>
-                <th className="tw-p-3">Suggested meter</th>
+                <th className="tw-p-3 tw-min-w-[150px]">Suggested meter</th>
               </tr>
             </thead>
             <tbody>
@@ -661,7 +661,7 @@ const SwipeHint = () => (
 
 const GUIDE_INTRO = [
   (c) => `Not sure which flowmeter your ${c} plant needs? Start from the fluid you want to measure. Every model below is in the IOTAFLOW range, and each link opens its full specifications.`,
-  (c) => `The fluids below are the ones ${c} users most often ask us to measure. Pick your fluid to see the meter type and model that suits it.`,
+  (c) => `The fluids below are common in and around ${c}. Pick yours to see the meter type and model that suits it.`,
   (c) => `Match the fluid in your ${c} pipeline to a meter type. Each model name links to its datasheet and specifications.`,
 ];
 
@@ -681,7 +681,7 @@ function FluidGuideSeo({ cityName, areas }) {
                 <th className="tw-p-3">What you measure</th>
                 <th className="tw-p-3">Meter type</th>
                 <th className="tw-p-3">IOTAFLOW model</th>
-                <th className="tw-p-3">Why it fits</th>
+                <th className="tw-p-3 tw-min-w-[220px]">Why it fits</th>
               </tr>
             </thead>
             <tbody>

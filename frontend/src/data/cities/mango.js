@@ -1,146 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const mangoSeoData = {
+export const mangoSeoData = cityPage({
   city: "Mango",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Mango | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Mango, Industrial Instrumentation Suppliers Mango, Electromagnetic Flow Meter Jharkhand, Ultrasonic Flowmeter Mango, NABL Calibration Mango, IOTAFLOW Steel & Metallurgy",
-  metaDescription: "Leading Flowmeter Manufacturer in Mango. Providing ISO-certified Electromagnetic and Ultrasonic.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Providing professional flow meter installation for the growing industrial and residential corridors of Mango.",
-      subHeading: "",
-      text: "Industrial Flow Meter Installation in Mango Industrial Area and Heavy Engineering Workshops",
-      alt: "Industrial Flow Meter Installation in Mango Industrial Area and Heavy Engineering Workshops",
-      title: "IOTAFLOW Industrial Instrumentation Mango"
-    },
-    {
-      img: slide2,
-      heading: "High precision electromagnetic flow meters optimized for Mango’s industrial water distribution and cooling circuit monitoring.",
-      subHeading: "",
-      text: "Precision Electromagnetic Flow Meter for Mango Industrial Water Cooling and Effluent Monitoring",
-      alt: "Precision Electromagnetic Flow Meter for Mango Industrial Water Cooling and Effluent Monitoring",
-      title: "IOTAFLOW Electromagnetic Meter Mango"
-    },
-    {
-      img: slide3,
-      heading: "Expert NABL traceable calibration services ensuring industrial accuracy across the Mango and Adityapur industrial zones.",
-      subHeading: "",
-      text: "NABL Traceable Calibration Services for Mango Quality Control and Metallurgical Testing Labs",
-      alt: "NABL Traceable Calibration Services for Mango Quality Control and Metallurgical Testing Labs",
-      title: "IOTAFLOW Calibration Lab Mango"
-    },
+  state: "Jharkhand",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Mango | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Mango for apartment blocks, hospitals, water supply mains, building STPs and workshops near Jamshedpur.",
+  metaKeywords: "flowmeter manufacturer in mango, flowmeter supplier in mango, flow meter mango, mango jamshedpur water meter, dimna road flow meter, apartment water meter jamshedpur, dimna lake water supply meter, housing society flow meter jharkhand",
+  tagline: "Flow meters for Mango's apartments, hospitals, shops and water supply network.",
+  hero: [
+    ["Water Meters for Mango Apartments and Hospitals","Robust ultrasonic meters with long battery life."],
+    ["Bulk Metering for the Mango Water Supply","MF-PRO and insertion meters for tanks and pumping mains."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description: "With over 25+ years of expertise as a Flowmeter Manufacturer in Mango, IOTAFLOW delivers specialized knowledge in instrumentation for the metallurgical and chemical sectors.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description: "We offer bespoke flow measurement solutions in Mango, tailoring meter configurations to handle the extreme temperatures and high-pressure demands of modern manufacturing.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description: "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international industrial clients.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description: "We are committed to serving the industrial heart of East Singhbhum, including the ancillary industries around Jamshedpur, with zero-defect product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description: "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Mango.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description: "Every flowmeter supplied in Mango is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Mango is the large residential town on the far bank of the Subarnarekha, joined to Jamshedpur by road bridges. It has its own municipal corporation and has grown fast along Dimna Road and the national highway, with flats, nursing homes, schools and markets. Dimna lake, at the foot of the Dalma hills, lies just beyond.",
+    "Demand here is about water rather than steel, and we supply the meters for it from New Delhi.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Mango",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Mango, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our partners in Jharkhand’s primary industrial hub receive durable, high-efficacy products tailored to the specific mechanical demands of ancillary engineering.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Mango",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Mango, we provide the technical reliability that modern industry demands. Our extensive inventory serves the critical needs of Mango’s chemical byproduct plants, small power facilities, and engineering workshops. From the central town zones to the surrounding industrial belts, we act as a trusted partner, ensuring every facility is meticulously equipped with instruments that offer uncompromising safety.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Mango",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Mango, providing local industrial laboratories and quality departments with a robust verification service designed for high-standard accuracy. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the Mango region.",
-          ],
-        }
-      ],
-    },
+  users: "Builders, apartment committees, hospital managers, plumbers and municipal water contractors in Mango can choose a meter from this page.",
+  focus: [
+    "Sharing Water Fairly in Tall Buildings",
+    "Many blocks mix river supply with a borewell. Two small meters, one on each source, tell the committee how much each gives and when the borewell starts to fail in summer.",
+    "In flats, a dispute over the water charge ends once each riser has a meter. Ultrasonic types have no wheel to jam, so sand from a borewell does not stop them.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Industrial Process Meters",
-      desc: "Specialized vortex and electromagnetic flowmeters with high-temperature resistance for manufacturing and engineering workshops in Mango.",
-    },
-    {
-      title: "Cooling Circuit Sensors",
-      desc: "Optimized monitoring for industrial water distribution and effluent discharge in local units.",
-    },
-    {
-      title: "Metallurgical Testing Tools",
-      desc: "NABL traceable calibration services for Mango’s testing labs and industrial quality control centers.",
-    },
-    {
-      title: "Resource Management Systems",
-      desc: "Advanced instrumentation helping local organizations minimize downtime and maintain strict quality standards.",
-    },
+  areasIntro: "These places in and near Mango need metering.",
+  areas: [
+    ["Dimna Road apartments","Flats, gated blocks","Tank inlet, risers, borewell",["robust","mf"]],
+    ["Hospitals and schools","Wards, hostels, kitchens","Building water, hot water",["robust","clamp"]],
+    ["Municipal supply","Intake, tanks, ward mains","Bulk and night flow",["mf","insertion"]],
+    ["Fire safety systems","Malls, high-rises","Pump test line",["fire"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Mango",
-    paragraphs: [
-      "Accurate measurement is critical for industrial productivity, resource management, and operational safety. Our flowmeters in Mango are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in harsh environments like high-pressure steam systems or high-temperature lines.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Mango. From automated monitoring setups in the local industrial zones to systems in municipal water works, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern processes. Our solutions help organizations across Mango minimize downtime, improve resource control, and maintain strict quality compliance standards.",
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["JSPCB consent","Big housing projects and hospitals in Mango need Jharkhand State Pollution Control Board consent for their sewage plants, with treated flow on record."],
+    ["Night flow check","Close to zero demand at 3 am is normal. A steady reading at that hour points to a leak in the zone."],
+  ],
+  cases: [3,5,2],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Mango?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for the industrial utilities located within Mango and the surrounding areas.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Mango?",
-      a: "We offer expedited shipping to Mango, ensuring delivery within a few business days depending on the specific customization and regional logistics.",
-    },
-    {
-      q: "Can your flowmeters handle the high-temperature conditions of industrial manufacturing?",
-      a: "Absolutely. We provide specialized vortex and electromagnetic flowmeters with high-temperature resistance and remote electronics specifically designed to maintain accuracy and reliability in Mango’s rigorous industrial environments.",
-    },
+    ["Which meter suits a flat owner's riser?","A small Robust ultrasonic water meter. It runs on its own battery."],
+    ["Can sand in borewell water harm it?","There is no wheel or gear inside to wear out. A simple strainer upstream is still wise."],
+    ["How is a fire pump checked?","Open the test line and read the fire pump test meter. It works without power."],
   ],
-};
+});

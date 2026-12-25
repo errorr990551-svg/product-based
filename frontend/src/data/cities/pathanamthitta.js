@@ -1,146 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const pathanamthittaSeoData = {
+export const pathanamthittaSeoData = cityPage({
   city: "Pathanamthitta",
-  metaTitle: "Flow Meter Manufacturer in Pathanamthitta | IOTAFLOW",
-  metaKeywords: "flow meter manufacturer in Pathanamthitta, flow meter supplier Pathanamthitta, electromagnetic flow meter Pathanamthitta, ultrasonic flow meter Pathanamthitta, flow meter Kerala, NABL flow meter calibration Pathanamthitta",
-  metaDescription: "Flow meter manufacturer in Pathanamthitta, Kerala: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for the Pathanamthitta district.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation for Rubber Processing and Latex Units in Pathanamthitta",
-      subHeading: "",
-      text: "Providing professional flow meter installation for the extensive rubber processing and plantation-based manufacturing sectors of the Pathanamthitta region.",
-      alt: "Industrial Flow Meter Installation for Rubber Processing and Latex Units in Pathanamthitta",
-      title: "IOTAFLOW Industrial Instrumentation Pathanamthitta"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Pathanamthitta Food Processing and Beverage Industries",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Pathanamthitta’s food processing, commercial utilities, and sustainable water distribution.",
-      alt: "Precision Electromagnetic Flow Meter for Pathanamthitta Food Processing and Beverage Industries",
-      title: "IOTAFLOW Electromagnetic Meter Pathanamthitta"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Pathanamthitta Quality Testing and Industrial Labs",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring technical accuracy for the manufacturing and agricultural sectors of Southern Kerala.",
-      alt: "NABL Traceable Calibration Services for Pathanamthitta Quality Testing and Industrial Labs",
-      title: "IOTAFLOW Calibration Lab Pathanamthitta"
-    },
+  state: "Kerala",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Pathanamthitta | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Pathanamthitta for hospitals, Sabarimala season water supply, hydel stations, rubber units and STPs.",
+  metaKeywords: "flowmeter manufacturer in pathanamthitta, flowmeter supplier in pathanamthitta, flow meter pathanamthitta, sabarimala water supply meter, pamba river flow meter, thiruvalla hospital water meter, adoor flow meter, hydro power water flow meter kerala",
+  tagline: "Flow meters for Pathanamthitta's hospitals, pilgrim water supply, hydel stations and rubber units.",
+  hero: [
+    ["Water Supply Meters for the Pilgrim Season","Clamp-on, insertion and MF-PRO meters for Pamba and nearby towns."],
+    ["Hospital Utility Meters for Thiruvalla and Adoor","BTU, hot water and STP metering."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description: "With over 25+ years of expertise as a Flowmeter Manufacturer in Pathanamthitta, IOTAFLOW delivers specialized knowledge in instrumentation for the region's agricultural and industrial base.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description: "We offer bespoke flow measurement solutions in Pathanamthitta, tailoring our meters to handle the viscosity of liquid latex and the rigorous standards of food production.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description: "From our manufacturing hub, we ensure prompt and secure delivery of high-quality flowmeters to the industrial clusters and plantation projects across the Pathanamthitta district.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description: "We are committed to serving the \"Pilgrim Capital of Kerala,\" supporting local cooperatives and private enterprises with high-performance product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description: "Our expert engineers provide dedicated on-site support, installation guidance, and technical consultation for complex industrial and utility projects in Pathanamthitta.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description: "Every flowmeter supplied in Pathanamthitta is ISO certified and built to meet the rigorous demands of industrial processing and resource management.",
-    },
+  intro: [
+    "More than half of Pathanamthitta district is forest. The Pamba, Achankovil and Manimala rivers rise or run here, and the hill shrine of Sabarimala draws millions of pilgrims between November and January. Thiruvalla, Kozhencherry and Adoor have large hospitals and medical colleges, supported by one of India's widest overseas communities. Hydel stations use the Kakki and Pamba reservoirs.",
+    "There are few big factories, so the main uses for a flow meter here are water, health care and power.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Pathanamthitta",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Pathanamthitta, specializing in the design of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our partners in South Kerala’s industrial landscape receive durable products designed to handle various media from pure water to complex industrial fluids and latex.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Pathanamthitta",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Pathanamthitta, we provide the technical reliability that the rubber and food sectors demand. Our inventory serves the critical needs of processing plants, agricultural units, and municipal water schemes. From the town center to the industrial areas of Adoor and Thiruvalla, we act as a trusted partner, ensuring every facility is equipped with precise instrumentation.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Pathanamthitta",
-          paragraphs: [
-            "Accuracy is a cornerstone of industrial quality and operational efficiency. We offer NABL Traceable Calibration in Pathanamthitta, providing local industrial laboratories and quality departments with a robust verification service. Each calibration is performed by expert engineers to ensure uncompromised precision, making our services essential for maintaining high standards in Pathanamthitta’s industrial landscape.",
-          ],
-        }
-      ],
-    },
+  users: "Hospital engineers, water supply contractors, hydel maintenance crews, rubber processors and hotel owners are the readers this page is for.",
+  focus: [
+    "Two Months That Test the Whole System",
+    "Pilgrim season pushes pumps, tanks and treatment plants to the limit. Metering every stage of the lift from the river shows spare capacity before the rush begins.",
+    "A hospital never closes, so its pipes should not be cut. Clamp-on sensors measure hot water, chilled water and supply lines from outside.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate measurement for conductive liquids and rubber processing across Pathanamthitta.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Non-intrusive flow measurement solutions for food processing and commercial utilities in Kerala.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Precision steam and gas measurement systems for manufacturing plants in Pathanamthitta.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Reliable air and gas monitoring solutions designed for industrial labs and quality testing.",
-    },
+  areasIntro: "Check which line below is closest to yours.",
+  areas: [
+    ["Pamba & Nilakkal","Pilgrim camps, pumping","Lifted water, tank filling, STP",["mf","clamp"]],
+    ["Thiruvalla, Kozhencherry, Adoor","Hospitals, colleges","Hot and chilled water, sewage",["btu","robust","mf"]],
+    ["Hydel stations","Penstocks, turbine cooling","Cooling water, large pipes",["insertion","clamp"]],
+    ["Rubber and food units","Latex, spices","Process water, steam",["mf","vortex"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Pathanamthitta",
-    paragraphs: [
-      "Accurate measurement is the key to operational excellence and resource conservation. Our flowmeters in Pathanamthitta are engineered to deliver consistent accuracy and long-term stability, even in the demanding environments of rubber manufacturing or the varied pressures of municipal water distribution.",
-      "Beyond manufacturing, we are recognized as a reliable Industrial Instrumentation Supplier in Pathanamthitta. Whether it's automated monitoring for a processing plant or systems for urban water management, we provide advanced solutions that integrate seamlessly into modern industrial processes. Our instruments help organizations across Pathanamthitta minimize waste and maintain strict operational standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["KSPCB consent","Hospitals, hotels and rubber units must hold Kerala State Pollution Control Board consent. Sewage plants need inlet and outlet readings."],
+    ["River health","The Pamba is under a long-running action plan, so treated sewage volume near the river is followed with care."],
+  ],
+  cases: [3,5,2],
   faqs: [
-    {
-      q: "Do you provide flow meters for the rubber industry in Pathanamthitta?",
-      a: "Yes, we offer specialized electromagnetic flow meters with specific linings and electrodes designed to accurately measure the flow of liquid rubber and latex common in Pathanamthitta’s processing units.",
-    },
-    {
-      q: "What is the delivery time for industrial meters in Pathanamthitta?",
-      a: "We provide expedited shipping to Pathanamthitta and its surrounding industrial hubs, ensuring your equipment arrives within a few business days.",
-    },
-    {
-      q: "Are your flow meters suitable for water management in large institutional campuses?",
-      a: "Absolutely. We provide high-precision flow meters ideal for monitoring water consumption in the many educational and healthcare institutions throughout the Pathanamthitta district.",
-    },
+    ["Can we test a pump's output without cutting the line?","Yes, with the portable PF 222/333 clamp-on ultrasonic meter."],
+    ["Which meter is used on turbine cooling water?","A UF-1500 clamp-on or MF-PRO meter, depending on pipe size."],
+    ["How does a hospital share out its AC cost?","By fitting ultrasonic BTU meters on each building's chilled water branch."],
   ],
-};
+});

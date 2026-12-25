@@ -35,7 +35,7 @@ export const eastGodavariSeoData = cityPage({
   cases: [4,1,3],
   faqs: [
     ["Can you measure flow in an open canal?","Yes. The AV5500 area-velocity meter measures open channels and partly full pipes."],
-    ["Which meter suits paper mill effluent?","An MF-PRO or Mag-TER electromagnetic meter, which handles fibres and solids."],
+    ["Which meter suits paper mill effluent?","An MF-PRO or MF-TER electromagnetic meter, which handles fibres and solids."],
     ["Do you deliver to East Godavari?","Yes. Meters are dispatched from our New Delhi factory and our engineers travel for commissioning."],
   ],
 });

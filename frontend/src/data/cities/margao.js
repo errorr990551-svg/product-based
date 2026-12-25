@@ -1,153 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const margaoSeoData = {
+export const margaoSeoData = cityPage({
   city: "Margao",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Margao | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Margao, Industrial Instrumentation Suppliers Margao, Electromagnetic Flow Meter South Goa, Ultrasonic Flowmeter Margao, NABL Calibration Margao, IOTAFLOW Commercial Solutions",
-  metaDescription: "Flow meter manufacturer in Margao: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for Margao’s diverse commercial and industrial.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation in Margao Manufacturing Units and Food Processing Clusters",
-      subHeading: "",
-      text: "Providing professional flow meter installation for the vibrant commercial and industrial corridors of Margao.",
-      alt: "Industrial Flow Meter Installation in Margao Manufacturing Units and Food Processing Clusters",
-      title: "IOTAFLOW Industrial Instrumentation Margao"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Margao Municipal Utilities and Commercial Water Monitoring",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Margao’s urban water distribution and commercial effluent monitoring.",
-      alt: "Precision Electromagnetic Flow Meter for Margao Municipal Utilities and Commercial Water Monitoring",
-      title: "IOTAFLOW Electromagnetic Meter Margao"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Margao Industrial Estates and Logistics Hubs",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring high-standard accuracy across the Margao and Salcete industrial zones.",
-      alt: "NABL Traceable Calibration Services for Margao Industrial Estates and Logistics Hubs",
-      title: "IOTAFLOW Calibration Lab Margao"
-    },
+  state: "Goa",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Margao | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Margao for South Goa water supply, resort HVAC, hospitals, seafood units and sewage treatment plants.",
+  metaKeywords: "flowmeter manufacturer in margao, flowmeter supplier in margao, flow meter margao, madgaon flow meter, south goa water meter, hotel BTU meter goa, STP flow meter margao, fish processing flow meter goa",
+  tagline: "Flow meters for South Goa's commercial capital: water supply, resorts, hospitals and seafood units.",
+  hero: [
+    ["Water and Sewage Meters for Margao and Salcete","MF-PRO and insertion meters for mains, pumping stations and STPs."],
+    ["BTU and Hot Water Meters for South Goa Resorts","Ultrasonic energy meters for chillers and laundries."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description:
-        "With over 25+ years of expertise as a Flowmeter Manufacturer in Margao, IOTAFLOW delivers deep technical knowledge in process instrumentation for diverse industrial applications.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description:
-        "We offer bespoke flow measurement solutions in Margao, tailoring meter configurations to meet the specific requirements of the local manufacturing and logistics sectors.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description:
-        "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international clients in the Margao region.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description:
-        "We are committed to serving the 'Commercial Capital' of Goa, including major industrial players and local enterprises, with zero-defect product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description:
-        "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Margao.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description:
-        "Every flowmeter supplied in Margao is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Margao, or Madgaon, is the trading centre of South Goa and the busiest railway junction on the Konkan line in the state. Wholesale markets, the district hospital, colleges and shopping streets sit in the town, and the beach resorts of Colva, Benaulim and Cavelossim lie a short drive west. Drinking water for the southern talukas comes largely from the Salaulim reservoir.",
+    "Our electromagnetic, ultrasonic and BTU meters go from New Delhi to utilities, resorts and contractors working in and around Margao.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Margao",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Margao, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our partners in South Goa's commercial heart receive durable, high-efficacy products tailored to the thermal and mechanical demands of the local industry.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Margao",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Margao, we provide the technical reliability that heavy industry demands. Our extensive inventory serves the critical needs of Margao’s industrial estates, railway facilities, and manufacturing plants. From the central city hubs to the sprawling industrial zones in Salcete, we act as a trusted partner, ensuring every facility is meticulously equipped with instruments that offer uncompromising safety.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Margao",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Margao, providing local industrial laboratories and utility departments with a robust verification service designed for commercial-grade accuracy. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the Margao region.",
-          ],
-        }
-      ],
-    },
+  users: "The meters below suit public works contractors, resort chief engineers, hospital facility teams, seafood processors and sewage plant operators around Margao.",
+  focus: [
+    "Water Balance for Resorts and Town Supply",
+    "Resorts buy tanker water in the dry months, so every kilolitre counts. A meter on the inlet, the kitchen, the laundry and the garden line shows where the water goes, and the STP outlet meter proves how much is reused.",
+    "On large town mains, an insertion ultrasonic meter goes in through small tappings instead of replacing a length of pipe. A clamp-on meter needs no tapping at all, which helps when one main feeds a whole ward.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate solutions for Margao's urban water distribution and commercial effluent monitoring.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Expert solutions for multi-city utility networks and logistics hubs across South Goa.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Reliable thermal mass and vortex meters designed for Margao's industrial manufacturing and logistics sectors.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Precision gas measurement systems for advanced industrial processing in the Margao-Salcete region.",
-    },
+  areasIntro: "Margao and the Salcete coast need these measurements.",
+  areas: [
+    ["Salcete beach resorts","Hotels, spas, laundries","Chilled water, hot water, reuse water",["btu","robust"]],
+    ["Town water network","Reservoir mains, zone supply","Bulk flow, night flow",["insertion","mf"]],
+    ["Seafood & cold storage","Freezing, ice making","Wash water, ice plant water, effluent",["mf"]],
+    ["Hospitals & malls","Wards, HVAC plants","Building water, chiller energy",["robust","btu"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Margao",
-    paragraphs: [
-      "Accurate measurement is critical for industrial productivity, safety, and operational efficiency. Our flowmeters in Margao are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in demanding environments like food processing or large-scale HVAC systems.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Margao. From automated warehouse setups to monitoring systems in municipal water works, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern industrial processes.",
-      "Our solutions help industries across Margao minimize downtime, improve resource control, and maintain strict quality compliance standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["GSPCB consent","Resorts, hospitals and seafood units around Margao need consent from the Goa State Pollution Control Board, and their sewage or effluent plants must show treated and reused volumes."],
+    ["Bulk water billing","Large users pay by the metered cubic metre. A calibrated meter on your side of the boundary lets you check the bill."],
+  ],
+  cases: [5,3,2],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Margao?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for the industrial units and utilities located within Margao and the surrounding Salcete belt.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Margao?",
-      a: "We offer expedited shipping to Margao, ensuring delivery within a few business days depending on the specific customization and regional logistics.",
-    },
-    {
-      q: "Can your flowmeters handle the diverse fluids used in food and beverage processing?",
-      a: "Absolutely. We provide specialized flowmeters with food-grade linings and hygienic connections specifically designed to maintain accuracy and compliance in Margao’s processing industries.",
-    },
+    ["Which meter should a resort STP use?","An electromagnetic meter at the inlet and outlet. Solids in sewage do not harm it because the bore is open."],
+    ["Which meter suits a seafood unit's effluent?","MF-PRO. Its full-bore pipe has nothing for fish waste to catch on, and it can send readings to the pollution board portal."],
+    ["Can a main be metered without a shutdown?","Yes. A UF-1500 clamp-on ultrasonic meter is fixed outside the pipe, so supply continues while it is fitted."],
   ],
-};
+});

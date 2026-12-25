@@ -1,146 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const ranchiSeoData = {
+export const ranchiSeoData = cityPage({
   city: "Ranchi",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Ranchi | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Ranchi, Industrial Instrumentation Suppliers Ranchi, Electromagnetic Flow Meter Jharkhand, Ultrasonic Flowmeter Ranchi, NABL Calibration Ranchi, IOTAFLOW Heavy Engineering & Governance",
-  metaDescription: "Flow meter manufacturer in Ranchi: electromagnetic, ultrasonic & vortex meters for heavy engineering units (HEC) & mineral processing industries.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Providing professional flow meter installation for the administrative and heavy industrial corridors of Ranchi.",
-      subHeading: "",
-      text: "Industrial Flow Meter Installation in Ranchi Heavy Engineering Complexes and Manufacturing Units",
-      alt: "Industrial Flow Meter Installation in Ranchi Heavy Engineering Complexes and Manufacturing Units",
-      title: "IOTAFLOW Industrial Instrumentation Ranchi"
-    },
-    {
-      img: slide2,
-      heading: "High precision electromagnetic flow meters optimized for Ranchi’s urban water distribution and sustainable smart city resource monitoring.",
-      subHeading: "",
-      text: "Precision Electromagnetic Flow Meter for Ranchi Municipal Water Supply and Smart City Utilities",
-      alt: "Precision Electromagnetic Flow Meter for Ranchi Municipal Water Supply and Smart City Utilities",
-      title: "IOTAFLOW Electromagnetic Meter Ranchi"
-    },
-    {
-      img: slide3,
-      heading: "Expert NABL traceable calibration services ensuring industrial accuracy across the Ranchi and Tatisilwai industrial zones.",
-      subHeading: "",
-      text: "NABL Traceable Calibration Services for Ranchi Quality Control and Industrial Research Labs",
-      alt: "NABL Traceable Calibration Services for Ranchi Quality Control and Industrial Research Labs",
-      title: "IOTAFLOW Calibration Lab Ranchi"
-    },
+  state: "Jharkhand",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Ranchi | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Ranchi for heavy engineering, Tupudana and Kokar units, hospitals, Hatia and Rukka water supply and STPs.",
+  metaKeywords: "flowmeter manufacturer in ranchi, flowmeter supplier in ranchi, flow meter ranchi, tupudana industrial area flow meter, kokar flow meter, namkum water meter, ranchi STP flow meter, heavy engineering flow meter ranchi",
+  tagline: "Flow meters for Ranchi's engineering plants, industrial areas, hospitals and city water works.",
+  hero: [
+    ["City Water Metering from Reservoir to Ward","MF-PRO and multi-channel insertion meters for Ranchi's mains."],
+    ["Meters for Tupudana, Kokar and Namkum Units","Air, steam, oil and process water measurement."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description: "With over 25+ years of expertise as a Flowmeter Manufacturer in Ranchi, IOTAFLOW delivers deep technical knowledge in process instrumentation for state capitals and heavy industry.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description: "We offer bespoke flow measurement solutions in Ranchi, tailoring meter configurations to handle the specific needs of large-scale manufacturing and municipal grids.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description: "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international industrial and government clients.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description: "We are committed to serving the 'City of Waterfalls,' including major engineering corporations and municipal bodies, with zero-defect product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description: "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Ranchi.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description: "Every flowmeter supplied in Ranchi is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Ranchi, the state capital, sits on the Chota Nagpur plateau at about 650 metres. A public sector heavy engineering complex at Dhurwa and national steel and mining consultancies made it an engineering city, and smaller factories work at Tupudana, Kokar and Namkum. Three reservoirs, at Kanke, Hatia and Rukka, supply its drinking water.",
+    "Many public tenders for the region are written in Ranchi. We help consultants size the meter correctly and then build it in New Delhi.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Ranchi",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Ranchi, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our partners in Jharkhand’s capital receive durable, high-efficacy products tailored to the specific accuracy requirements of heavy engineering and urban infrastructure.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Ranchi",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Ranchi, we provide the technical reliability that modern industry and public utilities demand. Our extensive inventory serves the critical needs of Ranchi’s heavy engineering units, mineral processing plants, and municipal water works. From the central town hubs to the industrial estates in Tatisilwai and Hatia, we act as a trusted partner, ensuring every facility is meticulously equipped with instruments that offer uncompromising safety.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Ranchi",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Ranchi, providing local industrial laboratories and utility departments with a robust verification service designed for high-standard accuracy. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the Ranchi region.",
-          ],
-        }
-      ],
-    },
+  users: "We offer sizing help to engineering consultants, water board contractors, hospital engineers, food and pharma units and workshop owners in Ranchi.",
+  focus: [
+    "Following the Water from Dam to Tap",
+    "Raw water leaves a reservoir, passes a treatment plant and splits into ward mains. A meter at each step shows the exact stretch where water goes missing, so repair teams dig in the right place.",
+    "Hospitals and offices on the plateau also spend on heating and cooling. Energy meters on hot and chilled water lines show the load of each block.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Heavy Engineering Meters",
-      desc: "Robust flow measurement solutions for large-scale manufacturing, HEC units, and tatisilwai industrial complexes.",
-    },
-    {
-      title: "Smart City Flow Solutions",
-      desc: "High-precision electromagnetic meters optimized for Ranchi’s urban water distribution and smart city monitoring.",
-    },
-    {
-      title: "High-Volume Water Mains",
-      desc: "Large diameter options specifically designed to maintain accuracy for Ranchi’s municipal and industrial water management needs.",
-    },
-    {
-      title: "Industrial Research Labs",
-      desc: "NABL-traceable on-site calibration services for quality control centers and industrial research labs in the capital region.",
-    },
+  areasIntro: "The main users in and around Ranchi are listed below.",
+  areas: [
+    ["Kanke, Hatia and Rukka works","City drinking water","Raw water, clear water mains",["insertion","mf"]],
+    ["Dhurwa engineering complex","Heavy castings, machine building","Cooling water, compressed air",["mf","schmidt"]],
+    ["Tupudana, Kokar, Namkum","Food, pharma, engineering","Steam, process water, boiler fuel",["vortex","mf","contoil"]],
+    ["Hospitals and institutes","Medical colleges, hotels","Chilled and hot water energy",["btu","robust"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Ranchi",
-    paragraphs: [
-      "Accurate measurement is critical for resource conservation, industrial productivity, and operational efficiency. Our flowmeters in Ranchi are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in demanding environments like high-pressure water mains or heavy industrial processing lines.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Ranchi. From automated monitoring setups in local manufacturing units to systems in municipal water works, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern processes. Our solutions help organizations across Ranchi minimize downtime, improve resource control, and maintain strict quality compliance standards.",
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["JSPCB consent","The Jharkhand State Pollution Control Board has its head office in Ranchi. Factories and hospitals need its consent, and flow at the ETP or STP outlet must be logged."],
+    ["Tender documents","Public tenders usually ask for a calibration certificate. NABL on-site calibration can be arranged after the meter is fitted."],
+  ],
+  cases: [3,1,5],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Ranchi?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for the industrial plants and municipal utilities located within Ranchi and the surrounding industrial zones.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Ranchi?",
-      a: "We offer expedited shipping to Ranchi, ensuring delivery within a few business days depending on the specific customization and regional logistics.",
-    },
-    {
-      q: "Can your flowmeters handle the high-volume measurement required for city water supply?",
-      a: "Absolutely. We provide specialized electromagnetic flowmeters with large diameter options specifically designed to maintain accuracy and provide long-term reliability for Ranchi’s municipal and industrial water management needs.",
-    },
+    ["Do you help consultants with meter sizing?","Yes. Send the flow range, pipe size and fluid, and our engineers will suggest a model."],
+    ["Which meter is right for a dam outlet main?","MF-PRO up to DN2000, or a multi-channel UF-1500 insertion meter for very large pipes."],
+    ["Can hospital blocks be billed for cooling?","Yes, with an ultrasonic BTU meter on each block's chilled water line."],
   ],
-};
+});

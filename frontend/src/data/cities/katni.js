@@ -1,146 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const katniSeoData = {
+export const katniSeoData = cityPage({
   city: "Katni",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Katni | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Katni, Industrial Instrumentation Suppliers Katni, Electromagnetic Flow Meter Madhya Pradesh, Ultrasonic Flowmeter Katni, NABL Calibration Katni, IOTAFLOW Lime & Mineral Hub",
-  metaDescription: "Flow meter manufacturer in Katni: electromagnetic, ultrasonic & vortex meters for lime plants, mineral processing units & pulse mills.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation for Lime Processing and Mineral Units in Katni",
-      subHeading: "",
-      text: "Providing professional flow meter installation for the specialized lime manufacturing and mineral processing sectors of the Katni industrial belt.",
-      alt: "Industrial Flow Meter Installation for Lime Processing and Mineral Units in Katni",
-      title: "IOTAFLOW Industrial Instrumentation Katni"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Katni Pulse Mills and Food Processing Units",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Katni’s extensive pulse mills, food processing, and sustainable water distribution.",
-      alt: "Precision Electromagnetic Flow Meter for Katni Pulse Mills and Food Processing Units",
-      title: "IOTAFLOW Electromagnetic Meter Katni"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Katni Industrial Quality and Testing Labs",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring technical accuracy for the high-volume manufacturing and utility sectors of East Madhya Pradesh.",
-      alt: "NABL Traceable Calibration Services for Katni Industrial Quality and Testing Labs",
-      title: "IOTAFLOW Calibration Lab Katni"
-    },
+  state: "Madhya Pradesh",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Katni | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Katni for lime and refractory units, marble cutting, Kymore cement, mines, rice mills and the rail junction.",
+  metaKeywords: "flowmeter manufacturer in katni, flowmeter supplier in katni, flow meter katni, katni lime kiln flow meter, marble cutting water meter, kymore cement flow meter, refractory flow meter katni, katni ordnance factory flow meter",
+  tagline: "Flow meters for Katni's lime, marble, refractory and cement units and rail town.",
+  hero: [
+    ["Water Recycling Meters for Marble and Stone Units","Rubber-lined MF-PRO for stone slurry."],
+    ["Fuel and Air Meters for Lime and Refractory Kilns","Contoil and Schmidt thermal meters."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description: "With over 25+ years of expertise as a Flowmeter Manufacturer in Katni, IOTAFLOW delivers specialized knowledge in instrumentation for the region's unique mineral and agricultural base.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description: "We offer bespoke flow measurement solutions in Katni, tailoring our meters to handle abrasive lime slurries and the hygienic requirements of large-scale pulse milling.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description: "From our manufacturing hub, we ensure prompt and secure delivery of high-quality flowmeters to the industrial clusters and infrastructure projects across the Katni district.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description: "We are committed to serving the \"City of Lime,\" supporting local mineral exporters and manufacturing units with high-performance product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description: "Our expert engineers provide dedicated on-site support, installation guidance, and technical consultation for complex industrial and utility projects in Katni.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description: "Every flowmeter supplied in Katni is ISO certified and built to withstand the demanding mechanical stress of mineral processing and heavy industrial utility.",
-    },
+  intro: [
+    "Katni is a mineral town. Limestone, marble, bauxite, dolomite and clay are all mined in the district, and lime, refractory bricks and cement have been made here for over a hundred years, with a historic cement works at Kymore. It is one of the largest railway junctions in the country and has an ordnance factory. Rice and dal mills serve the farms around.",
+    "Our meters for Katni have to live with lime dust and stone slurry. They are specified for that when we build them in New Delhi.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Katni",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Katni, specializing in the design of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our partners in Madhya Pradesh’s mineral heartland receive durable products designed to handle various media from pure water to complex industrial slurries.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Katni",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Katni, we provide the technical reliability that the lime, mineral, and food processing sectors demand. Our inventory serves the critical needs of lime kilns, dal mills, and municipal water schemes. From the city center to the surrounding industrial zones, we act as a trusted partner, ensuring every facility is equipped with precise instrumentation.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Katni",
-          paragraphs: [
-            "Accuracy is a cornerstone of industrial quality and operational efficiency. We offer NABL Traceable Calibration in Katni, providing local industrial laboratories and quality departments with a robust verification service. Each calibration is performed by expert engineers to ensure uncompromised precision, making our services essential for maintaining high standards in Katni’s industrial landscape.",
-          ],
-        }
-      ],
-    },
+  users: "Lime kiln owners, marble processors, brick makers, cement and mine engineers and rice millers can send us their line details for a quote.",
+  focus: [
+    "Stone, Fire and Reused Water",
+    "Gang saws need a river of water, almost all of which can be settled and used again. A meter on fresh make-up shows how good the settling tank really is.",
+    "A lime kiln has a best ratio of air to fuel. Measuring both, not just the fuel, is what keeps lime soft-burnt and the chimney clear.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate measurement for lime slurries and conductive liquids in Katni’s industrial units.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Non-intrusive flow measurement solutions for mineral processing and municipal water projects in Katni.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Precision steam and gas measurement systems for pulse mills and regional manufacturing plants.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Reliable air and gas monitoring solutions designed for industrial quality and mineral testing labs.",
-    },
+  areasIntro: "Look up your trade in Katni below.",
+  areas: [
+    ["Marble and stone units","Sawing, polishing","Slurry return, make-up water",["mf"]],
+    ["Lime and refractory kilns","Burning, brick making","Furnace oil, combustion air",["contoil","schmidt"]],
+    ["Kymore cement & mines","Cement, limestone","Cooling water, pit pumping",["mf","insertion"]],
+    ["Junction & rice mills","Railway, parboiling","Colony water, boiler steam",["robust","vortex"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Katni",
-    paragraphs: [
-      "Accurate measurement is the key to operational excellence and resource conservation. Our flowmeters in Katni are engineered to deliver consistent accuracy and long-term stability, even in the demanding environments of lime production or the varied pressures of municipal water distribution.",
-      "Beyond manufacturing, we are recognized as a reliable Industrial Instrumentation Supplier in Katni. Whether it's automated monitoring for a pulse mill or systems for urban water management, we provide advanced solutions that integrate seamlessly into modern industrial processes. Our instruments help organizations across Katni minimize waste and maintain strict operational standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["MPPCB consent","Lime, stone and refractory units need Madhya Pradesh Pollution Control Board consent. Marble slurry must be settled, not let into drains."],
+    ["Mine lease water","Pits that touch groundwater need permission to pump, along with a log of volumes."],
+  ],
+  cases: [6,4,1],
   faqs: [
-    {
-      q: "Do you provide flow meters for the lime industry in Katni?",
-      a: "Yes, we offer specialized electromagnetic flow meters with abrasion-resistant linings designed specifically to handle the process water and chemical slurries used in Katni’s lime manufacturing.",
-    },
-    {
-      q: "What is the delivery time for industrial meters in Katni?",
-      a: "We provide expedited shipping to Katni and the surrounding region, ensuring your equipment arrives within a few business days.",
-    },
-    {
-      q: "Are your flow meters suitable for the dal mills in Katni?",
-      a: "Absolutely. We provide high-precision flow meters ideal for monitoring water and fluid usage in the food and pulse processing industries prevalent in the Katni region.",
-    },
+    ["Which liner is best for marble slurry?","Rubber or polyurethane. Both stand up to fine stone particles."],
+    ["Can kiln air be measured?","Yes, by a Schmidt thermal mass meter in the air duct or pipe."],
+    ["Do small lime units need a fuel meter?","It helps. Fuel is the largest cost in lime, and a Contoil meter shows it per batch."],
   ],
-};
+});

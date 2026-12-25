@@ -1,153 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const taleigaoSeoData = {
+export const taleigaoSeoData = cityPage({
   city: "Taleigao",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Taleigao | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Taleigao, Industrial Instrumentation Suppliers Taleigao, Electromagnetic Flow Meter Panaji Suburb, Ultrasonic Flowmeter Taleigao, NABL Calibration Taleigao, IOTAFLOW Urban Growth",
-  metaDescription: "Flow meter manufacturer in Taleigao: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for Taleigao’s rapid residential expansion.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation in Taleigao Educational Institutions and Research Labs",
-      subHeading: "",
-      text: "Providing professional flow meter installation for the advanced institutional and residential corridors of Taleigao.",
-      alt: "Industrial Flow Meter Installation in Taleigao Educational Institutions and Research Labs",
-      title: "IOTAFLOW Industrial Instrumentation Taleigao"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Taleigao Smart City Water Distribution and Residential Complexes",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Taleigao’s modern urban water networks and smart monitoring systems.",
-      alt: "Precision Electromagnetic Flow Meter for Taleigao Smart City Water Distribution and Residential Complexes",
-      title: "IOTAFLOW Electromagnetic Meter Taleigao"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Taleigao Institutional and Utility Facilities",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring administrative and technical accuracy across the Taleigao and Panaji periphery.",
-      alt: "NABL Traceable Calibration Services for Taleigao Institutional and Utility Facilities",
-      title: "IOTAFLOW Calibration Lab Taleigao"
-    },
+  state: "Goa",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Taleigao | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Taleigao for campuses, research labs, hospitals, hotels and high-rise housing near Panaji and Dona Paula.",
+  metaKeywords: "flowmeter manufacturer in taleigao, flowmeter supplier in taleigao, flow meter taleigao, dona paula flow meter, goa university lab flow meter, campus water meter goa, miramar hotel BTU meter, bambolim hospital water meter",
+  tagline: "Flow meters for Taleigao's campuses, laboratories, hospitals and residential towers.",
+  hero: [
+    ["Campus and Laboratory Water Metering in Taleigao","Robust ultrasonic, clamp-on and MF-PRO meters."],
+    ["Chilled Water Energy Meters for Hotels and Hospitals","Ultrasonic BTU meters with Modbus output."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description:
-        "With over 25+ years of expertise as a Flowmeter Manufacturer in Taleigao, IOTAFLOW delivers deep technical knowledge in process instrumentation for emerging urban hubs.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description:
-        "We offer bespoke flow measurement solutions in Taleigao, tailoring meter configurations to meet the specific requirements of large-scale residential projects and institutional utilities.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description:
-        "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international real estate and academic clients.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description:
-        "We are committed to serving the 'Fastest Growing Suburb' of Goa, including major developers and government bodies, with zero-defect product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description:
-        "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Taleigao.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description:
-        "Every flowmeter supplied in Taleigao is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Taleigao plateau joins Panaji to Dona Paula. Goa University has its campus here, the National Institute of Oceanography is close by, and the state medical college hospital at Bambolim is a few minutes away. The old paddy fields below the plateau now stand beside some of Goa's densest new housing, with an indoor stadium and convention venues nearby.",
+    "Our meters reach campus engineers, laboratory planners and housing developers in the area from the factory in New Delhi.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Taleigao",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Taleigao, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our partners in North Goa’s most dynamic residential hub receive durable, high-efficacy products tailored to the specific accuracy requirements of modern urban infrastructure.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Taleigao",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Taleigao, we provide the technical reliability that modern urban setups demand. Our extensive inventory serves the critical needs of Taleigao’s educational campuses, luxury apartment complexes, and localized water treatment systems. From the university areas to the newly developed smart zones, we act as a trusted partner, ensuring every facility is meticulously equipped with instruments that offer uncompromising safety.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Taleigao",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Taleigao, providing local laboratories, universities, and utility departments with a robust verification service designed for high-standard accuracy. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the Taleigao region.",
-          ],
-        }
-      ],
-    },
+  users: "It is written for institute estate offices, laboratory fit-out firms, hospital engineers and builders of residential towers.",
+  focus: [
+    "Campus Networks and Test Rigs",
+    "A campus is a small town with one water bill. Meters at the inlet, hostels, canteen and laboratories turn that bill into useful parts, and night readings show leaks in buried pipe.",
+    "Teaching and research rigs need a trusted reference. A portable clamp-on ultrasonic meter moves from one pipe to the next, and gives students and staff a value to compare with.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate solutions for Taleigao's modern urban water networks and smart monitoring systems.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Expert solutions for academic campuses and high-end residential complexes across North Goa.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Reliable thermal mass and vortex meters designed for Taleigao's expanding institutional and utility sectors.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Precision gas measurement systems for advanced HVAC in the Taleigao region.",
-    },
+  areasIntro: "Around Taleigao the main measurement points are these.",
+  areas: [
+    ["University & institutes","Hostels, labs, canteens","Zone water, test rigs",["robust","clamp"]],
+    ["Hospitals near Bambolim","Wards, laundry, HVAC","Hot water, chilled water, sewage",["btu","mf"]],
+    ["Miramar & Dona Paula hotels","Rooms, pools, kitchens","Pool make-up, cooling energy",["robust","btu"]],
+    ["Residential towers","Apartments, clubhouses","Municipal, borewell and reuse water",["robust","mf"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Taleigao",
-    paragraphs: [
-      "Accurate measurement is critical for resource efficiency, safety, and operational excellence. Our flowmeters in Taleigao are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in integrated smart city water networks or large-scale institutional HVAC systems.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Taleigao. From automated building systems to monitoring networks in modern gated communities, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern urban processes.",
-      "Our solutions help organizations across Taleigao minimize downtime, improve resource control, and maintain strict quality compliance standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["GSPCB consent","Hospitals and large housing projects need Goa State Pollution Control Board consent for their sewage plants, and the board expects treated volume to be logged."],
+    ["Leak control on buried pipe","Compare the main meter with the sum of the zone meters each month. A growing gap means a leak underground."],
+  ],
+  cases: [5,3,4],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Taleigao?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for the institutional units and residential utilities located within Taleigao and the surrounding Tiswadi area.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Taleigao?",
-      a: "We offer expedited shipping to Taleigao, ensuring delivery within a few business days depending on the specific customization and regional logistics.",
-    },
-    {
-      q: "Can your flowmeters handle the measurement of treated sewage water for garden irrigation?",
-      a: "Absolutely. We provide specialized flowmeters with robust linings specifically designed to maintain accuracy in effluent monitoring and recycled water systems for Taleigao’s modern residential developments.",
-    },
+    ["Do you have a portable meter for a lab?","Yes. The portable PF 222/333 clamp-on meter fits many pipe sizes."],
+    ["Can a swimming pool line be metered?","Yes. A small ultrasonic or magnetic meter shows make-up water and reveals leaks."],
+    ["Do the meters connect to a building management system?","Yes, through Modbus, pulse or 4-20 mA outputs."],
   ],
-};
+});

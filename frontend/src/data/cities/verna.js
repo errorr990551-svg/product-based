@@ -1,153 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const vernaSeoData = {
+export const vernaSeoData = cityPage({
   city: "Verna",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Verna | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Verna, Industrial Instrumentation Suppliers Verna, Electromagnetic Flow Meter Goa, Ultrasonic Flowmeter Verna, NABL Calibration Verna, IOTAFLOW Industrial Estate",
-  metaDescription: "Flow meter manufacturer in Verna: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for Verna’s massive industrial estate.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation in Verna Industrial Estate and Manufacturing Facilities",
-      subHeading: "",
-      text: "Providing professional flow meter installation for the high-capacity manufacturing corridors of Verna.",
-      alt: "Industrial Flow Meter Installation in Verna Industrial Estate and Manufacturing Facilities",
-      title: "IOTAFLOW Industrial Instrumentation Verna"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Verna Industrial Water Distribution and Waste Management",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Verna’s heavy-duty industrial water monitoring and effluent control.",
-      alt: "Precision Electromagnetic Flow Meter for Verna Industrial Water Distribution and Waste Management",
-      title: "IOTAFLOW Electromagnetic Meter Verna"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Verna Pharmaceutical and Engineering Units",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring technical accuracy across the Verna Industrial Estate and surrounding manufacturing zones.",
-      alt: "NABL Traceable Calibration Services for Verna Pharmaceutical and Engineering Units",
-      title: "IOTAFLOW Calibration Lab Verna"
-    },
+  state: "Goa",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Verna | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Verna for pharma plants, electronics and engineering units in Goa's largest industrial estate.",
+  metaKeywords: "flowmeter manufacturer in verna, flowmeter supplier in verna, flow meter verna, verna industrial estate flow meter, pharma flow meter goa, purified water flow meter verna, compressed air flow meter goa, BTU meter verna",
+  tagline: "Flow meters for the pharma, electronics and engineering plants of Verna Industrial Estate.",
+  hero: [
+    ["Process Water and Utility Meters for Verna Pharma Plants","MF-PRO, UF-1500 clamp-on and BTU meters for formulation units."],
+    ["Compressed Air and Steam Metering in Verna Industrial Estate","Schmidt thermal mass and VFM vortex meters."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description:
-        "With over 25+ years of expertise as a Flowmeter Manufacturer in Verna, IOTAFLOW delivers deep technical knowledge in process instrumentation for Goa's primary industrial hub.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description:
-        "We offer bespoke flow measurement solutions in Verna, tailoring meter configurations to handle the high-vibration and rigorous demands of pharmaceutical and engineering production lines.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description:
-        "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international manufacturing giants in the Verna region.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description:
-        "We are committed to serving the 'Industrial Core' of Goa, including multinational corporations and local units, with zero-defect product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description:
-        "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Verna.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description:
-        "Every flowmeter supplied in Verna is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Verna Industrial Estate, on the plateau between Margao and the airport at Dabolim, is the largest industrial estate in Goa. Its plots hold medicine formulation plants, electronics and electrical assembly units, engineering workshops and packaging makers. Most of them share the same needs: treated water, clean compressed air, chilled water for air handling and steam for process heating.",
+    "We build flow meters in New Delhi and send them to Verna's plant engineers, utility contractors and effluent plant operators.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Verna",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Verna, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our industrial partners in Goa's largest industrial estate receive durable, high-efficacy products tailored to the specific thermal and mechanical demands of the pharmaceutical, chemical, and engineering sectors.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Verna",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Verna, we provide the technical reliability that heavy industry demands. Our extensive inventory serves the critical needs of Verna’s captive power plants, biotech labs, and precision engineering shops. From the central manufacturing hubs to the sprawling estates, we act as a trusted partner, ensuring every facility is meticulously equipped with instruments that offer uncompromising safety.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Verna",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Verna, providing local industrial laboratories and quality control departments with a robust verification service designed for heavy-duty accuracy. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the Verna region.",
-          ],
-        }
-      ],
-    },
+  users: "This page is for pharma utility managers, clean room HVAC contractors, electronics plant maintenance teams and factory ETP operators in Verna.",
+  focus: [
+    "Utility Metering in Formulation Plants",
+    "A tablet or capsule plant spends more energy on air handling than on the machines themselves. BTU meters on each chilled water branch show which clean room block takes the cooling, and that figure goes straight into the energy audit.",
+    "Pipes carrying treated water should not be cut during production. A clamp-on ultrasonic meter reads through the wall, so the check is done without opening the line.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate solutions for Verna's heavy-duty industrial water monitoring and effluent control.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Expert solutions for high-tech biotech labs and precision engineering shops across Goa.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Reliable thermal mass and vortex meters designed for Verna's large-scale manufacturing and pharmaceutical sectors.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Precision gas measurement systems for advanced industrial processing in the Verna Industrial Estate.",
-    },
+  areasIntro: "Work in Verna usually falls under one of these headings.",
+  areas: [
+    ["Medicine formulation units","Tablets, capsules, injectables","Treated water, chilled water, boiler steam",["clamp","btu","vortex"]],
+    ["Electronics & electrical assembly","Panels, components","Dry compressed air, nitrogen",["schmidt","trx"]],
+    ["Engineering & packaging","Fabrication, cartons, plastics","Cooling water, air",["mf","schmidt"]],
+    ["Factory ETPs and STPs","Shared by all plots","Inlet, outlet and reuse flow",["mf"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Verna",
-    paragraphs: [
-      "Accurate measurement is critical for industrial productivity, safety, and operational efficiency. Our flowmeters in Verna are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in harsh environments like chemical processing or heavy-duty cooling systems.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Verna. From automated plant setups in the Verna Industrial Area to monitoring systems in municipal water works, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern industrial processes.",
-      "Our solutions help industries across Verna minimize downtime, improve resource control, and maintain strict quality compliance standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["GSPCB consent","Factories on the Verna plateau operate under consent from the Goa State Pollution Control Board. Consent conditions normally limit daily discharge, so the ETP outlet needs a meter with a running total."],
+    ["Audit-ready utility records","Pharma buyers and auditors ask for calibrated instruments. IOTAFLOW offers NABL on-site calibration with certificates."],
+  ],
+  cases: [5,6,3],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Verna?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for the pharmaceutical plants and industrial utilities located within the Verna Industrial Estate.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Verna?",
-      a: "We offer expedited shipping to Verna, ensuring delivery within a few business days depending on the specific customization and regional logistics.",
-    },
-    {
-      q: "Can your flowmeters handle the sterile requirements of pharmaceutical manufacturing?",
-      a: "Absolutely. We provide specialized flowmeters with sanitary fittings and specialized linings specifically designed to maintain accuracy and hygiene in Verna’s pharmaceutical and biotech sectors.",
-    },
+    ["Can you measure treated water without cutting the pipe?","Yes. A clamp-on ultrasonic meter is strapped outside the pipe and nothing touches the water."],
+    ["How do I split the chilled water bill between blocks?","Fit one ultrasonic BTU meter per block. Each one totals the cooling energy used."],
+    ["Which meter is right for compressed air headers?","A Schmidt thermal mass sensor. It reads very low flow too, so night-time leaks show up."],
   ],
-};
+});

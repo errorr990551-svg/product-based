@@ -1,146 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const jabalpurSeoData = {
+export const jabalpurSeoData = cityPage({
   city: "Jabalpur",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Jabalpur | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Jabalpur, Industrial Instrumentation Suppliers Jabalpur, Electromagnetic Flow Meter Madhya Pradesh, Ultrasonic Flowmeter Jabalpur, NABL Calibration Jabalpur, IOTAFLOW Defense & Mineral Hub",
-  metaDescription: "Flow meter manufacturer in Jabalpur: electromagnetic, ultrasonic & vortex meters for defense factories, mineral processing units & food industries.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation for Defense Factories and Heavy Engineering in Jabalpur",
-      subHeading: "",
-      text: "Providing professional flow meter installation for the critical defense production and heavy engineering sectors of the Jabalpur industrial zone.",
-      alt: "Industrial Flow Meter Installation for Defense Factories and Heavy Engineering in Jabalpur",
-      title: "IOTAFLOW Industrial Instrumentation Jabalpur"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Jabalpur Mineral Processing and Agri-Industrial Units",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Jabalpur’s mineral processing, food production, and sustainable urban water distribution.",
-      alt: "Precision Electromagnetic Flow Meter for Jabalpur Mineral Processing and Agri-Industrial Units",
-      title: "IOTAFLOW Electromagnetic Meter Jabalpur"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Jabalpur Industrial Quality and Testing Labs",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring technical accuracy for the manufacturing and industrial clusters of the Mahakoshal region.",
-      alt: "NABL Traceable Calibration Services for Jabalpur Industrial Quality and Testing Labs",
-      title: "IOTAFLOW Calibration Lab Jabalpur"
-    },
+  state: "Madhya Pradesh",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Jabalpur | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Jabalpur for defence factories, Bargi canals, Richhai and Adhartal units, hospitals and Narmada water supply.",
+  metaKeywords: "flowmeter manufacturer in jabalpur, flowmeter supplier in jabalpur, flow meter jabalpur, ordnance factory flow meter, bargi dam flow meter, richhai industrial area flow meter, jabalpur water supply meter, bhedaghat flow meter",
+  tagline: "Flow meters for Jabalpur's defence factories, Bargi canals, local industry and Narmada water works.",
+  hero: [
+    ["Canal and Dam Water Meters for the Bargi Command","AV5500 and UF-1500 insertion meters."],
+    ["Factory Utility Meters for Defence and Engineering Works","Air, steam, water and fuel oil."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description: "With over 25+ years of expertise as a Flowmeter Manufacturer in Jabalpur, IOTAFLOW delivers specialized knowledge in instrumentation for the region's high-compliance industrial base.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description: "We offer bespoke flow measurement solutions in Jabalpur, tailoring our meters to handle the rigorous standards of defense manufacturing and the abrasive slurries of mineral processing.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description: "From our manufacturing hub, we ensure prompt and secure delivery of high-quality flowmeters to the industrial clusters and infrastructure projects across the Jabalpur district.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description: "We are committed to serving the \"Marble City,\" supporting local manufacturing units and public utilities with high-performance product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description: "Our expert engineers provide dedicated on-site support, installation guidance, and technical consultation for complex industrial and utility projects in Jabalpur.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description: "Every flowmeter supplied in Jabalpur is ISO certified and built to meet the rigorous demands of heavy industrial processing and resource management.",
-    },
+  intro: [
+    "Jabalpur stands on the Narmada near the marble cliffs of Bhedaghat. It has built guns, vehicles and ammunition for over a century, and its ordnance factories are among the largest employers. The state high court, a cantonment, railway zone offices and farm and veterinary universities are here. Upstream, the Bargi dam sends water to canals on both banks and to the city.",
+    "Public works in Jabalpur need clear paperwork as well as good meters. We supply both from New Delhi.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Jabalpur",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Jabalpur, specializing in the design of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our partners in Madhya Pradesh’s Mahakoshal hub receive durable products designed to handle various media from pure water to complex industrial pulps.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Jabalpur",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Jabalpur, we provide the technical reliability that the defense, mineral, and food sectors demand. Our inventory serves the critical needs of ordnance factories, processing plants, and municipal water schemes. From the city center to the surrounding industrial zones, we act as a trusted partner, ensuring every facility is equipped with precise instrumentation.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Jabalpur",
-          paragraphs: [
-            "Accuracy is a cornerstone of industrial quality and operational efficiency. We offer NABL Traceable Calibration in Jabalpur, providing local industrial laboratories and quality departments with a robust verification service. Each calibration is performed by expert engineers to ensure uncompromised precision, making our services essential for maintaining high standards in Jabalpur’s industrial landscape.",
-          ],
-        }
-      ],
-    },
+  users: "Works managers, canal contractors, cantonment and railway engineers, hospitals and small factories at Richhai and Adhartal are the intended users.",
+  focus: [
+    "Old Factories, New Data",
+    "Factories built generations ago have pipes that nobody has mapped fully. A portable clamp-on survey gives a first picture of flows before any money is spent on fixed meters.",
+    "On the Bargi canals, water must reach the last farm. Flow at the head, middle and tail of a distributary shows where it is being drawn off.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate measurement for defense manufacturing and mineral-rich slurries in Jabalpur.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Non-intrusive flow measurement solutions for mineral processing and municipal water projects in Jabalpur.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Precision steam and gas measurement systems for defense factories and heavy engineering plants.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Reliable air and gas monitoring solutions designed for industrial quality and research testing labs.",
-    },
+  areasIntro: "Jabalpur's institutions and farms use these meters.",
+  areas: [
+    ["Defence factories","Vehicles, guns, ammunition","Compressed air, steam, cooling water",["schmidt","vortex","mf"]],
+    ["Bargi command","Main canals, distributaries","Open channel flow, lift mains",["av","insertion"]],
+    ["Richhai & Adhartal","Food, garments, fabrication","Boiler fuel, process water",["contoil","mf"]],
+    ["Cantonment, railway, campuses","Housing, hospitals","Bulk and building water",["mf","robust"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Jabalpur",
-    paragraphs: [
-      "Accurate measurement is the key to operational excellence and resource conservation. Our flowmeters in Jabalpur are engineered to deliver consistent accuracy and long-term stability, even in the demanding environments of mineral processing or the varied pressures of municipal water distribution.",
-      "Beyond manufacturing, we are recognized as a reliable Industrial Instrumentation Supplier in Jabalpur. Whether it's automated monitoring for a processing plant or systems for urban water management, we provide advanced solutions that integrate seamlessly into modern industrial processes. Our instruments help organizations across Jabalpur minimize waste and maintain strict operational standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["MPPCB consent","Factories in Jabalpur need Madhya Pradesh Pollution Control Board consent. Discharge towards the Narmada is checked closely."],
+    ["Flow survey before purchase","A one-day portable meter survey often cuts the number of fixed meters needed. It also gives the right size for each."],
+  ],
+  cases: [4,3,1],
   faqs: [
-    {
-      q: "Do you provide flow meters for defense factories in Jabalpur?",
-      a: "Yes, we offer specialized electromagnetic and vortex flow meters that meet the high-precision and safety requirements of Jabalpur’s extensive defense and ordnance manufacturing units.",
-    },
-    {
-      q: "What is the delivery time for industrial meters in Jabalpur?",
-      a: "We provide expedited shipping to Jabalpur and the surrounding Mahakoshal region, ensuring your equipment arrives within a few business days.",
-    },
-    {
-      q: "Are your flow meters suitable for mineral processing units?",
-      a: "Absolutely. We provide robust flow meters with abrasion-resistant linings designed to handle the mineral-rich slurries and process water common in Jabalpur’s industrial sector.",
-    },
+    ["Can you survey flows before we buy meters?","Contact us with the line list. The PF 222/333 portable meter is made for this kind of check."],
+    ["Which meter is used in distributary canals?","AV5500 area velocity meters."],
+    ["Do meters come with test papers?","NABL on-site calibration with certificates is available for installed meters."],
   ],
-};
+});

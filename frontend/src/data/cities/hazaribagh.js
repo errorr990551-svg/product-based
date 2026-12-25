@@ -1,146 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const hazaribaghSeoData = {
+export const hazaribaghSeoData = cityPage({
   city: "Hazaribagh",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Hazaribagh | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Hazaribagh, Industrial Instrumentation Suppliers Hazaribagh, Electromagnetic Flow Meter Jharkhand, Ultrasonic Flowmeter Hazaribagh, NABL Calibration Hazaribagh, IOTAFLOW Coal & Education Hub",
-  metaDescription: "Flow meter manufacturer in Hazaribagh: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for Hazaribagh’s coal mining projects.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Providing professional flow meter installation for the critical coal mining and resource extraction corridors of Hazaribagh.",
-      subHeading: "",
-      text: "Industrial Flow Meter Installation for Coal Mining and Mineral Processing in Hazaribagh",
-      alt: "Industrial Flow Meter Installation for Coal Mining and Mineral Processing in Hazaribagh",
-      title: "IOTAFLOW Industrial Instrumentation Hazaribagh"
-    },
-    {
-      img: slide2,
-      heading: "High precision electromagnetic flow meters optimized for Hazaribagh’s urban water distribution and large-scale power utility monitoring.",
-      subHeading: "",
-      text: "Precision Electromagnetic Flow Meter for Hazaribagh Municipal Water Supply and Thermal Power Utilities",
-      alt: "Precision Electromagnetic Flow Meter for Hazaribagh Municipal Water Supply and Thermal Power Utilities",
-      title: "IOTAFLOW Electromagnetic Meter Hazaribagh"
-    },
-    {
-      img: slide3,
-      heading: "Expert NABL traceable calibration services ensuring industrial accuracy across the Hazaribagh and Barkakana industrial zones.",
-      subHeading: "",
-      text: "NABL Traceable Calibration Services for Hazaribagh Research Labs and Mining Quality Control",
-      alt: "NABL Traceable Calibration Services for Hazaribagh Research Labs and Mining Quality Control",
-      title: "IOTAFLOW Calibration Lab Hazaribagh"
-    },
+  state: "Jharkhand",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Hazaribagh | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Hazaribagh for coal mining at Barkagaon, town water supply, institutes, dairy, rice mills and irrigation.",
+  metaKeywords: "flowmeter manufacturer in hazaribagh, flowmeter supplier in hazaribagh, flow meter hazaribagh, barkagaon coal mine flow meter, hazaribagh water supply meter, tilaiya dam flow meter, stone crusher water meter, rice mill flow meter hazaribagh",
+  tagline: "Flow meters for Hazaribagh's coal blocks, water supply, institutes and farms.",
+  hero: [
+    ["Mine and Dust-Control Water Meters near Barkagaon","MF-PRO meters for pumps, sprinklers and tanker filling."],
+    ["Water Supply Meters for a Growing Hill Town","Insertion, magnetic and ultrasonic meters."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description: "With over 25+ years of expertise as a Flowmeter Manufacturer in Hazaribagh, IOTAFLOW delivers deep technical knowledge in process instrumentation for the energy and mining sectors.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description: "We offer bespoke flow measurement solutions in Hazaribagh, tailoring meter configurations to handle abrasive coal slurries and the high-vibration environments of thermal plants.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description: "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international energy and industrial clients.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description: "We are committed to serving the 'Land of a Thousand Gardens,' including major mining corporations and educational research labs, with zero-defect product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description: "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Hazaribagh.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description: "Every flowmeter supplied in Hazaribagh is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Hazaribagh lies on a cool plateau known for its lake, its forests and the painted walls of its villages. It is a divisional headquarters with a university, police training centres and hospitals. Large opencast coal blocks have opened towards Barkagaon, and stone, rice and dairy units serve the local market. The Tilaiya and Konar dams of the Damodar valley scheme are not far away.",
+    "IOTAFLOW supplies both sides of this economy, mines and towns, with meters made in New Delhi.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Hazaribagh",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Hazaribagh, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our partners in Jharkhand’s mining and educational heart receive durable, high-efficacy products tailored to the specific mechanical demands of coal extraction and power generation.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Hazaribagh",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Hazaribagh, we provide the technical reliability that modern infrastructure demands. Our extensive inventory serves the critical needs of Hazaribagh’s thermal power stations, coal washeries, and university research labs. From the central town hubs to the sprawling mining sites in Barkagaon, we act as a trusted partner, ensuring every facility is meticulously equipped with instruments that offer uncompromising safety.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Hazaribagh",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Hazaribagh, providing local industrial laboratories and utility departments with a robust verification service designed for high-standard accuracy. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the Hazaribagh region.",
-          ],
-        }
-      ],
-    },
+  users: "It suits mine contractors, public health engineers, dairy and rice mill owners, and estate offices of colleges and training centres.",
+  focus: [
+    "Two Kinds of Water: Mine and Town",
+    "Opencast mines spray haul roads all day. A meter at each tanker filling point records every load, so billing by trip is no longer guesswork.",
+    "In town, summer supply is tight. Zone meters show which area draws more than its share and where pressure should be trimmed at night.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Coal Slurry Meters",
-      desc: "Electromagnetic flowmeters with abrasion-resistant linings designed for coal processing and mining in Hazaribagh.",
-    },
-    {
-      title: "Power Utility Sensors",
-      desc: "High-precision monitoring for thermal power utilities, steam systems, and urban water distribution.",
-    },
-    {
-      title: "Research Lab Instrumentation",
-      desc: "NABL traceable calibration and measurement solutions for university research labs and quality control zones.",
-    },
-    {
-      title: "Barkagaon Mining Solutions",
-      desc: "Durable flowmeters built to withstand debris and hash environments in Jharkhand's coal heartland.",
-    },
+  areasIntro: "Look for your site type in this table.",
+  areas: [
+    ["Barkagaon coal blocks","Opencast mining","Dust suppression, tanker filling, pit pumps",["mf"]],
+    ["Town water works","Treatment, storage","Raw water, zone mains",["insertion","mf"]],
+    ["Rice, dairy & stone units","Processing, crushing","Boiler steam, wash water, sprays",["vortex","mf"]],
+    ["Campuses","University, training centres","Hostel and kitchen water",["robust"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Hazaribagh",
-    paragraphs: [
-      "Accurate measurement is critical for resource management, energy safety, and operational efficiency. Our flowmeters in Hazaribagh are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in harsh environments like coal slurry lines or high-pressure steam systems in power plants.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Hazaribagh. From automated monitoring setups in the local mining zones to systems in municipal water works, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern processes. Our solutions help organizations across Hazaribagh minimize downtime, improve resource control, and maintain strict quality compliance standards.",
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["JSPCB consent","Coal blocks, crushers and mills need consent from the Jharkhand State Pollution Control Board. Dust control water is often part of the conditions."],
+    ["Tanker accounting","A totaliser at the filling point gives a daily figure for both contractor and mine."],
+  ],
+  cases: [4,3,2],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Hazaribagh?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for the mining utilities and power plants located within Hazaribagh and the surrounding district.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Hazaribagh?",
-      a: "We offer expedited shipping to Hazaribagh, ensuring delivery within a few business days depending on the specific customization and regional logistics.",
-    },
-    {
-      q: "Can your flowmeters handle the measurement of water for coal washing?",
-      a: "Absolutely. We provide specialized electromagnetic flowmeters with robust, abrasion-resistant linings specifically designed to maintain accuracy and withstand debris in Hazaribagh’s coal processing and mining sectors.",
-    },
+    ["Can a meter record every tanker filled?","Yes. The pulse output counts each litre, and IOT Sense can store readings by time."],
+    ["What suits a rice mill boiler?","A VFM vortex meter on the main steam line."],
+    ["Is there a meter for a hostel block?","A Robust ultrasonic water meter on the tank outlet is enough for most blocks."],
   ],
-};
+});

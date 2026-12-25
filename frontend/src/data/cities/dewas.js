@@ -1,146 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const dewasSeoData = {
+export const dewasSeoData = cityPage({
   city: "Dewas",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Dewas | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Dewas, Industrial Instrumentation Suppliers Dewas, Electromagnetic Flow Meter Madhya Pradesh, Ultrasonic Flowmeter Dewas, NABL Calibration Dewas, IOTAFLOW Pharma & Auto Hub",
-  metaDescription: "Flow meter manufacturer in Dewas: electromagnetic, ultrasonic & vortex meters for pharmaceutical plants, automobile manufacturing & chemical industries.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation for Pharmaceutical and Chemical Plants in Dewas",
-      subHeading: "",
-      text: "Providing professional flow meter installation for the major pharmaceutical and chemical manufacturing clusters of the Dewas industrial belt.",
-      alt: "Industrial Flow Meter Installation for Pharmaceutical and Chemical Plants in Dewas",
-      title: "IOTAFLOW Industrial Instrumentation Dewas"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Dewas Automobile Manufacturing and Engineering Units",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Dewas’s automobile engineering, heavy manufacturing, and sustainable water distribution.",
-      alt: "Precision Electromagnetic Flow Meter for Dewas Automobile Manufacturing and Engineering Units",
-      title: "IOTAFLOW Electromagnetic Meter Dewas"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Dewas Industrial Testing and Quality Control Labs",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring technical accuracy for the high-compliance industrial and utility sectors of Western Madhya Pradesh.",
-      alt: "NABL Traceable Calibration Services for Dewas Industrial Testing and Quality Control Labs",
-      title: "IOTAFLOW Calibration Lab Dewas"
-    },
+  state: "Madhya Pradesh",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Dewas | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Dewas for soya processing, pharma, engines and pumps, leather, the note press town and industrial water supply.",
+  metaKeywords: "flowmeter manufacturer in dewas, flowmeter supplier in dewas, flow meter dewas, dewas industrial area flow meter, soya plant flow meter dewas, leather unit effluent meter, dewas narmada water meter, solvent extraction flow meter",
+  tagline: "Flow meters for Dewas's soya, pharma, engineering and leather units and piped industrial water.",
+  hero: [
+    ["Meters for Soya Oil and Food Plants in Dewas","Oval gear, vortex and magnetic types."],
+    ["Industrial Water Supply Metering","Bulk and unit-wise meters for piped Narmada water."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description: "With over 25+ years of expertise as a Flowmeter Manufacturer in Dewas, IOTAFLOW delivers specialized knowledge in instrumentation for the region's diverse industrial landscape.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description: "We offer bespoke flow measurement solutions in Dewas, tailoring our meters to handle corrosive chemicals, high-purity pharma fluids, and large-scale industrial water lines.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description: "From our manufacturing hub, we ensure prompt and secure delivery of high-quality flowmeters to the industrial units and infrastructure projects across the Dewas district.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description: "We are committed to serving the \"Industrial Capital of Malwa,\" supporting global manufacturing brands and local enterprises with high-performance product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description: "Our expert engineers provide dedicated on-site support, installation guidance, and technical consultation for complex industrial and utility projects in Dewas.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description: "Every flowmeter supplied in Dewas is ISO certified and built to meet the rigorous safety and precision standards of the pharma and auto industries.",
-    },
+  intro: [
+    "Dewas, below the Chamunda hill, became an industrial town in the 1970s and is home to a currency note press. Its industrial areas on the Agra to Mumbai road hold soya plants, pharma factories, tractor and engine works, leather and textile units. Wind turbines stand on the ridges around it. The town once ran so short of water that it came by train, and Narmada water is now piped in for both homes and factories.",
+    "Water that scarce deserves a good meter. Ours come from New Delhi, sized for each inlet.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Dewas",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Dewas, specializing in the design of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our partners in Madhya Pradesh’s industrial heartland receive durable products designed to handle various media from pure water to aggressive chemical agents.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Dewas",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Dewas, we provide the technical reliability that the pharmaceutical, automobile, and chemical sectors demand. Our inventory serves the critical needs of large-scale manufacturing plants, engineering units, and municipal water schemes. From the city center to the surrounding industrial zones, we act as a trusted partner, ensuring every facility is equipped with precise instrumentation.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Dewas",
-          paragraphs: [
-            "Accuracy is a cornerstone of industrial quality and operational efficiency. We offer NABL Traceable Calibration in Dewas, providing local industrial laboratories and quality departments with a robust verification service. Each calibration is performed by expert engineers to ensure uncompromised precision, making our services essential for maintaining high standards in Dewas’s industrial landscape.",
-          ],
-        }
-      ],
-    },
+  users: "Soya and food processors, drug makers, engine and pump factories, tanneries and industrial water operators are the users covered.",
+  focus: [
+    "Oil, Steam and Costly Water",
+    "Soya oil plants use solvent to pull oil from flakes and steam to drive the solvent off again. Steam per tonne of seed is the best single sign of how well the plant runs.",
+    "Factories here pay a high rate for piped water. A check meter behind the supplier's meter, and one on the ETP reuse line, keep both the bill and the consent file honest.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate measurement for conductive liquids and chemical agents in Dewas’s industrial plants.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Non-intrusive flow measurement solutions for pharmaceutical labs and automobile manufacturing cooling systems.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Precision steam and gas measurement systems for heavy manufacturing and industrial engineering plants.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Reliable air and gas monitoring solutions designed for industrial testing and quality control labs.",
-    },
+  areasIntro: "The industrial areas of Dewas contain these users.",
+  areas: [
+    ["Soya and food plants","Oil, flour, protein","Steam, soya oil, cooling water",["vortex","oval","mf"]],
+    ["Pharma factories","Bulk drugs, tablets","Chilled water, ETP outlet",["btu","mf"]],
+    ["Engines, pumps, tractors","Test beds, machining","Diesel, test water, air",["contoil","mf","schmidt"]],
+    ["Leather units","Tanning, finishing","Salty effluent",["mf"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Dewas",
-    paragraphs: [
-      "Accurate measurement is the key to operational excellence and resource conservation. Our flowmeters in Dewas are engineered to deliver consistent accuracy and long-term stability, even in the demanding environments of chemical processing or the varied pressures of municipal water distribution.",
-      "Beyond manufacturing, we are recognized as a reliable Industrial Instrumentation Supplier in Dewas. Whether it's automated monitoring for an automobile assembly unit or systems for urban water management, we provide advanced solutions that integrate seamlessly into modern industrial processes. Our instruments help organizations across Dewas minimize waste and maintain strict operational standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["MPPCB consent","Tanneries, drug makers and oil plants in Dewas hold Madhya Pradesh Pollution Control Board consent and must report effluent volume."],
+    ["Check metering","If your meter and the supplier's differ by more than their joint accuracy, ask for calibration of both."],
+  ],
+  cases: [6,3,4],
   faqs: [
-    {
-      q: "Do you provide flow meters for the pharmaceutical industry in Dewas?",
-      a: "Yes, we offer specialized electromagnetic flow meters with stainless steel (SS316) bodies and hygienic linings, perfect for the strict purity and safety standards of Dewas’s pharma sector.",
-    },
-    {
-      q: "What is the delivery time for industrial meters in Dewas?",
-      a: "We provide expedited shipping to Dewas and the surrounding Malwa region, ensuring your equipment arrives within a few business days.",
-    },
-    {
-      q: "Are your flow meters suitable for chemical and engineering plants?",
-      a: "Absolutely. We provide robust flow meters with chemical-resistant linings (like PTFE) and durable sensors designed to withstand the demanding conditions of Dewas’s chemical and automobile manufacturing units.",
-    },
+    ["Which meter suits engine test beds?","A Contoil diesel meter for fuel and an MF-PRO for cooling water."],
+    ["Can salty tannery waste be measured?","Yes. Use MF-PRO with a PTFE liner and electrodes suited to salt."],
+    ["How can I check the water supplier's bill?","Fit your own meter just after theirs and compare monthly totals."],
   ],
-};
+});

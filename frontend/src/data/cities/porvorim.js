@@ -1,153 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const porvorimSeoData = {
+export const porvorimSeoData = cityPage({
   city: "Porvorim",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Porvorim | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Porvorim, Industrial Instrumentation Suppliers Porvorim, Electromagnetic Flow Meter North Goa, Ultrasonic Flowmeter Porvorim, NABL Calibration Porvorim, IOTAFLOW Premium Infrastructure",
-  metaDescription: "Flow meter manufacturer in Porvorim: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for Porvorim’s high-end residential and commercial.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation in Porvorim Commercial Complexes and IT Parks",
-      subHeading: "",
-      text: "Providing professional flow meter installation for the modern commercial and corporate corridors of Porvorim.",
-      alt: "Industrial Flow Meter Installation in Porvorim Commercial Complexes and IT Parks",
-      title: "IOTAFLOW Industrial Instrumentation Porvorim"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Porvorim Smart Water Management and Luxury Residential Projects",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Porvorim’s premium urban water distribution and smart monitoring.",
-      alt: "Precision Electromagnetic Flow Meter for Porvorim Smart Water Management and Luxury Residential Projects",
-      title: "IOTAFLOW Electromagnetic Meter Porvorim"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Porvorim Research Units and Institutional Facilities",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring administrative and technical accuracy across the Porvorim and Socorro regions.",
-      alt: "NABL Traceable Calibration Services for Porvorim Research Units and Institutional Facilities",
-      title: "IOTAFLOW Calibration Lab Porvorim"
-    },
+  state: "Goa",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Porvorim | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Porvorim for offices, malls, housing societies and public buildings: water, chilled water and STP reuse.",
+  metaKeywords: "flowmeter manufacturer in porvorim, flowmeter supplier in porvorim, flow meter porvorim, porvorim apartment water meter, office BTU meter goa, mall HVAC meter goa, STP reuse meter porvorim, alto porvorim flow meter",
+  tagline: "Flow meters for Porvorim's offices, malls, housing societies and government buildings.",
+  hero: [
+    ["Water and Energy Meters for Porvorim Buildings","BTU and ultrasonic meters for offices, malls and apartments."],
+    ["STP and Reuse Metering for Housing Societies","MF-PRO meters for inlet, outlet and flushing lines."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description:
-        "With over 25+ years of expertise as a Flowmeter Manufacturer in Porvorim, IOTAFLOW delivers deep technical knowledge in process instrumentation for sophisticated urban environments.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description:
-        "We offer bespoke flow measurement solutions in Porvorim, tailoring meter configurations to seamlessly integrate with modern Building Management Systems (BMS).",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description:
-        "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international real estate and commercial clients.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description:
-        "We are committed to serving the 'Upscale Suburban Hub' of North Goa, including top-tier developers and government offices, with zero-defect product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description:
-        "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Porvorim.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description:
-        "Every flowmeter supplied in Porvorim is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Porvorim stands on the hill across the Mandovi from Panaji. The Goa Legislative Assembly and the state secretariat are here, and the stretch along the highway has filled with offices, showrooms, a large mall, hotels and apartment blocks. There is little heavy industry. What people need to measure is building water, air-conditioning energy and recycled sewage.",
+    "We help architects, consultants and facility managers choose the right meter and ship it from New Delhi.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Porvorim",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Porvorim, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our partners in North Goa's most developed suburban district receive durable, high-efficacy products tailored to the specific needs of modern infrastructure and commercial buildings.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Porvorim",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Porvorim, we provide the technical reliability that modern commercial setups demand. Our extensive inventory serves the critical needs of Porvorim’s shopping malls, luxury hotels, and emerging IT hubs. From the legislative capital area to the high-end residential estates, we act as a trusted partner, ensuring every facility is meticulously equipped with instruments that offer uncompromising safety.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Porvorim",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Porvorim, providing local corporate laboratories and utility departments with a robust verification service designed for high-precision accuracy. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the Porvorim region.",
-          ],
-        }
-      ],
-    },
+  users: "Building consultants, housing society managers, mall engineers and contractors on public buildings are the people this page is written for.",
+  focus: [
+    "Fair Billing in Shared Buildings",
+    "When tenants share one chiller plant, a flat charge feels unfair to the small shop. A BTU meter on each branch turns the bill into a simple reading of cooling used.",
+    "Societies on the hill rely on pumped water and tankers. Metering each tower separately makes a leaking tank or running flush valve easy to trace.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate solutions for Porvorim's premium urban water distribution and smart monitoring.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Expert solutions for multi-city utilities and modern residential setups across North Goa.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Reliable thermal mass and vortex meters designed for Porvorim's emerging IT and corporate sectors.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Precision gas measurement systems for advanced building management in the Porvorim region.",
-    },
+  areasIntro: "These building types account for most needs in Porvorim.",
+  areas: [
+    ["Government complex","Assembly, secretariat, offices","Domestic water, fire water, chilled water",["robust","fire","btu"]],
+    ["Malls & showrooms","Retail, food courts","Tenant cooling energy, kitchen water",["btu","robust"]],
+    ["Apartment societies","Towers, villas","Tower-wise water, borewell, tanker",["robust","mf"]],
+    ["Building STPs","Reuse for flushing and gardens","Inlet, treated and reuse flow",["mf"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Porvorim",
-    paragraphs: [
-      "Accurate measurement is critical for resource efficiency, safety, and operational excellence. Our flowmeters in Porvorim are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in integrated smart city setups or high-rise water management systems.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Porvorim. From automated building setups near the NH-66 corridor to monitoring systems in high-end gated communities, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern urban processes.",
-      "Our solutions help organizations across Porvorim minimize downtime, improve resource control, and maintain strict quality compliance standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["GSPCB consent","Large residential and commercial projects get consent from the Goa State Pollution Control Board on condition that sewage is treated on site. Meters show the treated and reused share."],
+    ["Fire pump testing","Public buildings must keep fire pumps ready. A fire pump test meter reads the flow during the yearly test directly on a dial."],
+  ],
+  cases: [5,2,3],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Porvorim?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for the commercial buildings and utilities located within Porvorim and the surrounding Bardez areas.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Porvorim?",
-      a: "We offer expedited shipping to Porvorim, ensuring delivery within a few business days depending on the specific customization and regional logistics.",
-    },
-    {
-      q: "Can your flowmeters be linked to mobile monitoring apps?",
-      a: "Absolutely. We provide specialized flowmeters with wireless connectivity and cloud-integration features specifically designed to maintain data accuracy for Porvorim’s modern, tech-savvy facility managers.",
-    },
+    ["How is tenant cooling billed?","Each branch gets an ultrasonic BTU meter. Its energy total, read monthly, becomes the bill."],
+    ["Can meters be read without climbing to the terrace?","Yes. Meters with wireless or wired outputs can be read from an office screen or phone."],
+    ["What is needed to test a fire pump?","A fire pump test meter in the test line. It needs no electricity."],
   ],
-};
+});

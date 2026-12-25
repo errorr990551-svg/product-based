@@ -8,7 +8,7 @@ export const paontaSahibSeoData = cityPage({
   metaKeywords: "flowmeter manufacturer in paonta sahib, flowmeter supplier in paonta sahib, flow meter paonta sahib, paonta sahib pharma flow meter, paonta industrial area flow meter, yamuna water flow meter, ETP flow meter paonta, borewell flow meter paonta sahib",
   tagline: "Flow meters for Paonta Sahib's pharma and process units, pilgrim facilities and water supply.",
   hero: [
-    ["Process and ETP Meters for Paonta Sahib Industry","MF-PRO, Mag-TER and VFM vortex meters."],
+    ["Process and ETP Meters for Paonta Sahib Industry","MF-PRO, MF-TER and VFM vortex meters."],
     ["Water Meters for Pilgrim Facilities and Town Supply","Robust™ and clamp-on meters."],
   ],
   intro: [
@@ -18,7 +18,7 @@ export const paontaSahibSeoData = cityPage({
   users: "Our Paonta Sahib users are pharma and chemical plant engineers, engineering units, the managers of pilgrim facilities, and water supply agencies.",
   focus: [
     "Flow Measurement for Pharma and Process Units",
-    "Pharma and chemical units need meters for purified water, steam and effluent. Electromagnetic and vortex meters cover these lines, and Mag-TER meters with telemetry report ETP outlet flow.",
+    "Pharma and chemical units need meters for purified water, steam and effluent. Electromagnetic and vortex meters cover these lines, and MF-TER meters with telemetry report ETP outlet flow.",
     "Langar kitchens and pilgrim facilities use large amounts of water on festival days. Robust™ meters and clamp-on meters show demand and help plan supply.",
   ],
   areasIntro: "Paonta Sahib's flow measurement needs fall into these groups.",
@@ -34,7 +34,7 @@ export const paontaSahibSeoData = cityPage({
   ],
   cases: [6,3,5],
   faqs: [
-    ["Which meter suits a pharma ETP outlet?","A Mag-TER electromagnetic meter with telemetry."],
+    ["Which meter suits a pharma ETP outlet?","A MF-TER electromagnetic meter with telemetry."],
     ["Can you measure kitchen water supply on festival days?","Yes. The UF-1500 clamp-on meter fits on existing pipes and can be moved."],
     ["Do you deliver to Paonta Sahib?","Yes. Meters are dispatched from our New Delhi factory and our engineers travel for commissioning."],
   ],

@@ -1,153 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const mapusaSeoData = {
+export const mapusaSeoData = cityPage({
   city: "Mapusa",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Mapusa | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Mapusa, Industrial Instrumentation Suppliers Mapusa, Electromagnetic Flow Meter North Goa, Ultrasonic Flowmeter Mapusa, NABL Calibration Mapusa, IOTAFLOW North Goa Hub",
-  metaDescription: "Flow meter manufacturer in Mapusa: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for Mapusa’s northern industrial estates.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation in Mapusa Industrial Estates and Manufacturing Units",
-      subHeading: "",
-      text: "Providing professional flow meter installation for the expanding industrial and production corridors of Mapusa.",
-      alt: "Industrial Flow Meter Installation in Mapusa Industrial Estates and Manufacturing Units",
-      title: "IOTAFLOW Industrial Instrumentation Mapusa"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Mapusa Municipal Water Systems and Northern Goa Utility Networks",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Mapusa’s regional water distribution and northern district monitoring.",
-      alt: "Precision Electromagnetic Flow Meter for Mapusa Municipal Water Systems and Northern Goa Utility Networks",
-      title: "IOTAFLOW Electromagnetic Meter Mapusa"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Mapusa and Bardez Industrial Zones",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring industrial accuracy across the Mapusa and Bardez manufacturing belts.",
-      alt: "NABL Traceable Calibration Services for Mapusa and Bardez Industrial Zones",
-      title: "IOTAFLOW Calibration Lab Mapusa"
-    },
+  state: "Goa",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Mapusa | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Mapusa for Bardez water supply, Calangute and Baga hotels, Mapusa industrial estate units and STPs.",
+  metaKeywords: "flowmeter manufacturer in mapusa, flowmeter supplier in mapusa, flow meter mapusa, bardez water meter, calangute hotel BTU meter, north goa flow meter, mapusa industrial estate flow meter, hotel STP flow meter goa",
+  tagline: "Flow meters for Mapusa's workshops, Bardez water supply and the North Goa hotel belt.",
+  hero: [
+    ["Hotel Water and Cooling Meters for the North Goa Coast","BTU and Robust ultrasonic meters for Calangute, Baga and Candolim."],
+    ["Bulk Water Meters for Bardez Taluka","MF-PRO and insertion meters for treatment plant and zone mains."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description:
-        "With over 25+ years of expertise as a Flowmeter Manufacturer in Mapusa, IOTAFLOW delivers deep technical knowledge in process instrumentation for diverse northern Goa industries.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description:
-        "We offer bespoke flow measurement solutions in Mapusa, tailoring meter configurations to handle the specific operational demands of local manufacturing and small-scale industries.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description:
-        "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international clients in the Mapusa region.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description:
-        "We are committed to serving the 'Gateway to North Goa,' including major industrial players and local units, with zero-defect product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description:
-        "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Mapusa.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description:
-        "Every flowmeter supplied in Mapusa is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Mapusa is the market town of Bardez taluka, known across Goa for its Friday bazaar. It serves the busiest tourist stretch in the state, from Candolim through Calangute and Baga to Anjuna. A small industrial estate on the edge of town has food, plastics and engineering units, and the Assonora treatment plant supplies much of the taluka's drinking water.",
+    "IOTAFLOW supports hotel engineers, water contractors and small manufacturers here with meters dispatched from New Delhi.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Mapusa",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Mapusa, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our industrial partners in North Goa's commercial hub receive durable, high-efficacy products tailored to the specific mechanical demands of the region's diverse industrial base.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Mapusa",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Mapusa, we provide the technical reliability that growing industries demand. Our extensive inventory serves the critical needs of Mapusa’s industrial estates, tourism-related infrastructure, and local workshops. From the central town hubs to the sprawling industrial zones in Bardez, we act as a trusted partner, ensuring every facility is meticulously equipped with instruments that offer uncompromising safety.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Mapusa",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Mapusa, providing local industrial laboratories and utility departments with a robust verification service designed for industrial-grade accuracy. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the Mapusa region.",
-          ],
-        }
-      ],
-    },
+  users: "If you maintain a hotel, install plumbing or HVAC, build water supply schemes or run a small factory near Mapusa, these meters are meant for you.",
+  focus: [
+    "Seasonal Demand in the Hotel Belt",
+    "Occupancy swings between a full December and a quiet monsoon, so a meter must stay accurate at both high and very low flow. Static ultrasonic meters start reading at a trickle and have no moving parts to wear.",
+    "Shared borewell and tanker supply makes disputes common. Pulse output from each meter can feed one screen, so owners and tenants see the same numbers.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate solutions for Mapusa's regional water distribution and northern district monitoring.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Expert solutions for multi-city utilities and tourism infrastructure across North Goa.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Reliable thermal mass and vortex meters designed for Mapusa's expanding manufacturing belts.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Precision gas measurement systems for advanced industrial processing in the Mapusa-Bardez region.",
-    },
+  areasIntro: "Four groups of users make up most of the demand near Mapusa.",
+  areas: [
+    ["Calangute, Baga & Candolim","Hotels, restaurants, clubs","Cold and hot water, chilled water",["robust","btu"]],
+    ["Mapusa industrial estate","Food, plastics, fabrication","Process water, compressed air",["mf","schmidt"]],
+    ["Bardez water supply","Treatment plant, reservoirs","Raw and clear water mains",["insertion","mf"]],
+    ["Apartment complexes","Housing, holiday homes","Tanker, borewell and STP reuse water",["robust","mf"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Mapusa",
-    paragraphs: [
-      "Accurate measurement is critical for industrial productivity, safety, and operational efficiency. Our flowmeters in Mapusa are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in demanding environments like regional water supply or light manufacturing.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Mapusa. From automated setups in the Colvale and Mapusa Industrial Areas to monitoring systems in municipal water works, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern industrial processes.",
-      "Our solutions help industries across Mapusa minimize downtime, improve resource control, and maintain strict quality compliance standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["GSPCB consent","Hotels above the size limits set by the Goa State Pollution Control Board must run an STP under consent. A meter on the treated line is the simplest proof that the plant is working."],
+    ["Borewell registration","Goa has its own groundwater law, and wells used for commercial supply need permission. A meter records what is drawn."],
+  ],
+  cases: [5,3,6],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Mapusa?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for the industrial units and utilities located within Mapusa and the surrounding Bardez belt.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Mapusa?",
-      a: "We offer expedited shipping to Mapusa, ensuring delivery within a few business days depending on the specific customization and regional logistics.",
-    },
-    {
-      q: "Can your flowmeters handle the seasonal variations in water demand?",
-      a: "Absolutely. We provide specialized flowmeters with wide turn-down ratios specifically designed to maintain high accuracy during both peak and off-peak demand periods in Mapusa’s utility networks.",
-    },
+    ["Which meter works in both high and low season?","A static ultrasonic meter such as Robust. It covers a wide range, from a trickle to full flow."],
+    ["Can one display show several meters?","Yes. Pulse or Modbus signals from all meters can go to one IOT Sense dashboard."],
+    ["Do you supply small sizes for restaurants?","Yes. Ultrasonic water meters are available in domestic and small commercial sizes."],
   ],
-};
+});

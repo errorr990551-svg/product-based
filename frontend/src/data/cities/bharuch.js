@@ -8,7 +8,7 @@ export const bharuchSeoData = cityPage({
   metaKeywords: "flowmeter manufacturer in bharuch, flowmeter supplier in bharuch, flow meter bharuch, ankleshwar GIDC flow meter, dahej PCPIR flow meter, jhagadia flow meter, chemical flow meter bharuch, ETP flow meter ankleshwar",
   tagline: "Flow meters for Bharuch's Ankleshwar, Dahej and Jhagadia chemical estates and fertiliser plants.",
   hero: [
-    ["Corrosion-Resistant Meters for Ankleshwar and Dahej Chemicals","PTFE-lined MF-PRO and Mag-TER meters."],
+    ["Corrosion-Resistant Meters for Ankleshwar and Dahej Chemicals","PTFE-lined MF-PRO and MF-TER meters."],
     ["Steam, Gas and Utility Meters for Large Process Plants","VFM vortex, Schmidt thermal and insertion meters."],
   ],
   intro: [
@@ -18,7 +18,7 @@ export const bharuchSeoData = cityPage({
   users: "Our Bharuch users are chemical and pharma plant engineers in Ankleshwar, Dahej and Jhagadia, fertiliser plant teams, port operators, and CETP and effluent pipeline operators.",
   focus: [
     "Flow Measurement for Chemical Estates",
-    "Chemical plants dose acids, alkalis and solvents, and every unit must account for its effluent. PTFE-lined electromagnetic meters handle corrosive liquids, and Mag-TER meters with telemetry record discharge to the CETP and online monitoring.",
+    "Chemical plants dose acids, alkalis and solvents, and every unit must account for its effluent. PTFE-lined electromagnetic meters handle corrosive liquids, and MF-TER meters with telemetry record discharge to the CETP and online monitoring.",
     "Large process plants use steam, nitrogen and compressed air across many units. Vortex and Schmidt thermal meters show use by plant and help find leaks.",
   ],
   areasIntro: "Bharuch's flow measurement needs fall into these groups.",

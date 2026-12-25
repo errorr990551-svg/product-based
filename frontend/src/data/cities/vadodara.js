@@ -9,7 +9,7 @@ export const vadodaraSeoData = cityPage({
   tagline: "Flow meters for Vadodara's refinery and petrochemical belt, chemical estates and engineering units.",
   hero: [
     ["Process and Utility Meters for Vadodara's Refinery and Petrochemicals","Vortex, oval gear and electromagnetic meters."],
-    ["Corrosion-Resistant Meters for Nandesari Chemicals","PTFE-lined MF-PRO and Mag-TER meters."],
+    ["Corrosion-Resistant Meters for Nandesari Chemicals","PTFE-lined MF-PRO and MF-TER meters."],
   ],
   intro: [
     "Vadodara is a major petrochemical and engineering centre. IndianOil's Gujarat refinery at Koyali and large petrochemical and fertiliser plants surround the city, Nandesari is a dense chemical estate, and Makarpura, Savli and Waghodia host engineering, power equipment, rail coach and pharma units. The city is also home to the MS University and a large public sector presence.",
@@ -19,7 +19,7 @@ export const vadodaraSeoData = cityPage({
   focus: [
     "Flow Measurement for Petrochemicals and Chemicals",
     "Refinery and petrochemical utilities need steam, cooling water, fuel oil and effluent measured. Vortex meters suit steam, oval gear meters suit oils, and electromagnetic meters suit water and effluent.",
-    "Chemical units handle corrosive liquids. PTFE-lined electromagnetic meters resist attack, and Mag-TER meters with telemetry report ETP outlet flow online.",
+    "Chemical units handle corrosive liquids. PTFE-lined electromagnetic meters resist attack, and MF-TER meters with telemetry report ETP outlet flow online.",
   ],
   areasIntro: "These are Vadodara's main flow measurement users.",
   areas: [

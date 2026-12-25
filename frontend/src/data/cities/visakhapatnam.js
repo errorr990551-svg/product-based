@@ -9,7 +9,7 @@ export const visakhapatnamSeoData = cityPage({
   tagline: "Flow meters for Visakhapatnam's steel plant, refinery, pharma city, port and city water supply.",
   hero: [
     ["Cooling Water and Steam Meters for Vizag's Heavy Industry","Electromagnetic, insertion and vortex meters for steel and refinery utilities."],
-    ["Process and Effluent Meters for Parawada Pharma Units","MF-PRO, Mag-TER and PTFE-lined meters for solvents, water and ETPs."],
+    ["Process and Effluent Meters for Parawada Pharma Units","MF-PRO, MF-TER and PTFE-lined meters for solvents, water and ETPs."],
   ],
   intro: [
     "Visakhapatnam is Andhra Pradesh's largest city and main industrial centre. It has the Visakhapatnam Steel Plant run by RINL, an HPCL refinery, one of India's major ports, the Eastern Naval Command and a large pharma cluster at Parawada. The city also runs big water supply schemes and sewage plants for a fast-growing population.",
@@ -19,7 +19,7 @@ export const visakhapatnamSeoData = cityPage({
   focus: [
     "Flow Measurement for Steel, Refinery and Pharma",
     "Steel and refinery plants circulate huge volumes of cooling water and use steam and compressed air everywhere. Insertion meters on large mains, electromagnetic meters on process lines and vortex meters on steam lines show where energy and water go. Our steel cooling case study describes such a system.",
-    "Pharma plants need accurate dosing of water and solvents, and effluent records for their ETPs. PTFE-lined electromagnetic meters suit corrosive liquids, and Mag-TER meters with telemetry send ETP outlet data to online monitoring.",
+    "Pharma plants need accurate dosing of water and solvents, and effluent records for their ETPs. PTFE-lined electromagnetic meters suit corrosive liquids, and MF-TER meters with telemetry send ETP outlet data to online monitoring.",
   ],
   areasIntro: "These are Visakhapatnam's main flow measurement users.",
   areas: [
@@ -30,12 +30,12 @@ export const visakhapatnamSeoData = cityPage({
   ],
   rules: [
     ["APPCB consent and effluent records","Industries need consent from the Andhra Pradesh Pollution Control Board (APPCB). Large plants must also connect effluent flow to online monitoring."],
-    ["Online effluent monitoring","Highly polluting units must send live outlet flow data. Mag-TER meters with telemetry support this."],
+    ["Online effluent monitoring","Highly polluting units must send live outlet flow data. MF-TER meters with telemetry support this."],
   ],
   cases: [1,3,6],
   faqs: [
     ["Which meter suits a large cooling water main?","A UF-1500 insertion ultrasonic meter, which fits large pipes without a full cut."],
-    ["Do you supply meters for pharma ETPs?","Yes. Mag-TER electromagnetic meters with telemetry suit ETP outlets and online monitoring."],
+    ["Do you supply meters for pharma ETPs?","Yes. MF-TER electromagnetic meters with telemetry suit ETP outlets and online monitoring."],
     ["Do you supply fire water meters?","Yes. Fire flow meters for hydrant testing and fire water lines."],
   ],
 });

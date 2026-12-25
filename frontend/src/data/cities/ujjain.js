@@ -1,146 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const ujjainSeoData = {
+export const ujjainSeoData = cityPage({
   city: "Ujjain",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Ujjain | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Ujjain, Industrial Instrumentation Suppliers Ujjain, Electromagnetic Flow Meter Madhya Pradesh, Ultrasonic Flowmeter Ujjain, NABL Calibration Ujjain, IOTAFLOW Textile & Agri Hub",
-  metaDescription: "Flow meter manufacturer in Ujjain: electromagnetic, ultrasonic & vortex meters for textile mills, soybean processing units & municipal water projects.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation for Textile Mills and Manufacturing in Ujjain",
-      subHeading: "",
-      text: "Providing professional flow meter installation for the historic textile and emerging manufacturing sectors of the Ujjain industrial region.",
-      alt: "Industrial Flow Meter Installation for Textile Mills and Manufacturing in Ujjain",
-      title: "IOTAFLOW Industrial Instrumentation Ujjain"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Ujjain Soybean Processing and Agri-Industrial Units",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Ujjain’s soybean processing, food production, and sustainable urban water distribution.",
-      alt: "Precision Electromagnetic Flow Meter for Ujjain Soybean Processing and Agri-Industrial Units",
-      title: "IOTAFLOW Electromagnetic Meter Ujjain"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Ujjain Industrial Quality and Research Labs",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring technical accuracy for the manufacturing and agricultural clusters of the Malwa plateau.",
-      alt: "NABL Traceable Calibration Services for Ujjain Industrial Quality and Research Labs",
-      title: "IOTAFLOW Calibration Lab Ujjain"
-    },
+  state: "Madhya Pradesh",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Ujjain | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Ujjain for Vikram Udyogpuri industries, Nagda chemical plants, Simhastha water works, STPs and hotels.",
+  metaKeywords: "flowmeter manufacturer in ujjain, flowmeter supplier in ujjain, flow meter ujjain, mahakal simhastha water meter, vikram udyogpuri flow meter, nagda viscose flow meter, kshipra river flow meter, ujjain STP flow meter",
+  tagline: "Flow meters for Ujjain's industrial township, Nagda chemicals, Kshipra works and pilgrim services.",
+  hero: [
+    ["Water and Sewage Metering for the Simhastha City","MF-PRO, insertion and area velocity meters."],
+    ["Corrosive Liquid Meters for Nagda's Chemical Plants","PTFE-lined MF-PRO with special electrodes."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description: "With over 25+ years of expertise as a Flowmeter Manufacturer in Ujjain, IOTAFLOW delivers specialized knowledge in instrumentation for the region's diverse industrial and religious infrastructure.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description: "We offer bespoke flow measurement solutions in Ujjain, tailoring our meters to handle the process water of textile units and the high-volume needs of municipal water supply.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description: "From our manufacturing hub, we ensure prompt and secure delivery of high-quality flowmeters to the industrial clusters and infrastructure projects across the Ujjain district.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description: "We are committed to serving the \"City of Temples,\" supporting local manufacturing units and public utilities with high-performance product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description: "Our expert engineers provide dedicated on-site support, installation guidance, and technical consultation for complex industrial and utility projects in Ujjain.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description: "Every flowmeter supplied in Ujjain is ISO certified and built to meet the rigorous demands of industrial processing and precision resource management.",
-    },
+  intro: [
+    "Ujjain is one of India's seven sacred cities. The Mahakaleshwar temple draws crowds every day, and the Simhastha fair, held every twelve years and next due in 2028, brings crores to the bank of the Kshipra. Industry is growing as well: Vikram Udyogpuri is a planned industrial township on the Dewas road, and Nagda, in the same district, has long made viscose fibre and chemicals.",
+    "River works, fair grounds and acid lines are very different jobs. We select meters for all three and make them in New Delhi.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Ujjain",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Ujjain, specializing in the design of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our partners in Madhya Pradesh’s cultural and industrial hub receive durable products designed to handle various media from pure water to textile process fluids.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Ujjain",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Ujjain, we provide the technical reliability that the textile, agricultural, and food sectors demand. Our inventory serves the critical needs of manufacturing plants, soybean processing units, and municipal water schemes. From the city center to the surrounding industrial zones, we act as a trusted partner, ensuring every facility is equipped with precise instrumentation.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Ujjain",
-          paragraphs: [
-            "Accuracy is a cornerstone of industrial quality and operational efficiency. We offer NABL Traceable Calibration in Ujjain, providing local industrial laboratories and quality departments with a robust verification service. Each calibration is performed by expert engineers to ensure uncompromised precision, making our services essential for maintaining high standards in Ujjain’s industrial landscape.",
-          ],
-        }
-      ],
-    },
+  users: "The page speaks to water resources and municipal contractors, chemical plant engineers at Nagda, new Vikram Udyogpuri factories and hotel owners.",
+  focus: [
+    "A River Kept Flowing",
+    "Water is now lifted into the Kshipra from the Narmada so that pilgrims can bathe in every season. Lift mains, canals and outfalls all need flow figures, and open channels call for area velocity meters rather than pipe meters.",
+    "Viscose making uses strong acid, alkali and zinc salts. The liner takes care of the pipe, but the electrode metal has to be picked for each liquid.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate measurement for conductive liquids and textile process fluids in Ujjain’s industrial units.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Non-intrusive flow measurement solutions for soybean processing and municipal water projects in Ujjain.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Precision steam and gas measurement systems for textile mills and regional manufacturing plants.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Reliable air and gas monitoring solutions designed for industrial quality and research testing labs.",
-    },
+  areasIntro: "Ujjain district mixes faith, farming and chemistry.",
+  areas: [
+    ["Kshipra & Simhastha works","Lift mains, drains, ghats","River lift, nallah flow, STP",["insertion","av","mf"]],
+    ["Nagda","Viscose fibre, chemicals","Acid, alkali, steam",["mf","vortex"]],
+    ["Vikram Udyogpuri","New factories, medical devices","Process water, air, chilled water",["mf","schmidt","btu"]],
+    ["Hotels and lodges","Pilgrim stays, kitchens","Hot and cold water",["robust"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Ujjain",
-    paragraphs: [
-      "Accurate measurement is the key to operational excellence and resource conservation. Our flowmeters in Ujjain are engineered to deliver consistent accuracy and long-term stability, even in the demanding environments of textile manufacturing or the varied pressures of municipal water distribution.",
-      "Beyond manufacturing, we are recognized as a reliable Industrial Instrumentation Supplier in Ujjain. Whether it's automated monitoring for a processing plant or systems for urban water management, we provide advanced solutions that integrate seamlessly into modern industrial processes. Our instruments help organizations across Ujjain minimize waste and maintain strict operational standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["MPPCB consent","Chemical units at Nagda and new factories at Vikram Udyogpuri need Madhya Pradesh Pollution Control Board consent, with online data for high-pollution sectors."],
+    ["Drains to the Kshipra","City drains are being diverted to treatment plants. Flow at each diversion shows whether the pumps keep up in the rains."],
+  ],
+  cases: [3,4,5],
   faqs: [
-    {
-      q: "Do you provide flow meters for the textile industry in Ujjain?",
-      a: "Yes, we offer specialized electromagnetic flow meters with chemical-resistant linings ideal for measuring process water and dyes in Ujjain’s textile manufacturing sector.",
-    },
-    {
-      q: "What is the delivery time for industrial meters in Ujjain?",
-      a: "We provide expedited shipping to Ujjain and the surrounding Malwa region, ensuring your equipment arrives within a few business days.",
-    },
-    {
-      q: "Are your flow meters suitable for soybean processing units?",
-      a: "Absolutely. We provide high-precision flow meters ideal for monitoring fluid usage and process water in the large-scale soybean and agri-processing industries prevalent in Ujjain.",
-    },
+    ["Which electrode suits spin bath acid?","Share the acid strength, salts and temperature. We then choose between options such as Hastelloy, tantalum and platinum-iridium."],
+    ["How is flow in a nallah measured?","By an AV5500 sensor on the bed, which reads depth and speed."],
+    ["Can temporary fair-ground lines be metered?","Yes, with a portable clamp-on meter that comes off again after the fair."],
   ],
-};
+});

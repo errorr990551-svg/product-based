@@ -1,153 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const bicholimSeoData = {
+export const bicholimSeoData = cityPage({
   city: "Bicholim",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Bicholim | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Bicholim, Industrial Instrumentation Suppliers Bicholim, Electromagnetic Flow Meter North Goa, Ultrasonic Flowmeter Bicholim, NABL Calibration Bicholim, IOTAFLOW Mineral & Industrial",
-  metaDescription: "Flow meter manufacturer in Bicholim: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for Bicholim’s mineral-based industries.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation in Bicholim Mineral Processing and Machinery Manufacturing Units",
-      subHeading: "",
-      text: "Providing professional flow meter installation for the robust mineral processing and industrial corridors of Bicholim.",
-      alt: "Industrial Flow Meter Installation in Bicholim Mineral Processing and Machinery Manufacturing Units",
-      title: "IOTAFLOW Industrial Instrumentation Bicholim"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Bicholim Industrial Water Distribution and Mining Effluent Monitoring",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Bicholim’s heavy-duty industrial water distribution and harsh effluent monitoring.",
-      alt: "Precision Electromagnetic Flow Meter for Bicholim Industrial Water Distribution and Mining Effluent Monitoring",
-      title: "IOTAFLOW Electromagnetic Meter Bicholim"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Bicholim Manufacturing and Mining Facilities",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring industrial accuracy across the Bicholim and Mayem industrial belts.",
-      alt: "NABL Traceable Calibration Services for Bicholim Manufacturing and Mining Facilities",
-      title: "IOTAFLOW Calibration Lab Bicholim"
-    },
+  state: "Goa",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Bicholim | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Bicholim for iron ore washing, mine dewatering, slurry lines, the local industrial estate and water supply.",
+  metaKeywords: "flowmeter manufacturer in bicholim, flowmeter supplier in bicholim, flow meter bicholim, mine water flow meter goa, iron ore washing flow meter, slurry flow meter bicholim, bicholim industrial estate flow meter, mayem flow meter",
+  tagline: "Flow meters for Bicholim's iron ore belt, industrial estate and town water supply.",
+  hero: [
+    ["Slurry and Mine Water Meters for the Bicholim Ore Belt","Rubber-lined MF-PRO and area velocity meters."],
+    ["Process Meters for Bicholim Industrial Estate","Magnetic, vortex and thermal mass meters."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description:
-        "With over 25+ years of expertise as a Flowmeter Manufacturer in Bicholim, IOTAFLOW delivers deep technical knowledge in process instrumentation for heavy manufacturing.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description:
-        "We offer bespoke flow measurement solutions in Bicholim, tailoring meter configurations to handle the abrasive and high-demand environments of mineral-based plants.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description:
-        "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international industrial clients in the Bicholim region.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description:
-        "We are committed to serving the 'Industrial Heartland' of North Goa, including major mineral players and local units, with zero-defect product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description:
-        "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Bicholim.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description:
-        "Every flowmeter supplied in Bicholim is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Bicholim is one of the historic centres of Goa's iron ore trade. Open pits at Sirigao, Mayem and Lamgao shaped the land here, and barges carried ore down the Mandovi to Mormugao port. The taluka also has an industrial estate with metal, chemical and consumer goods units, and Mayem lake draws visitors in the rains.",
+    "Our New Delhi factory supplies wear-resistant meters for ore and water duties, and standard utility meters for the estate.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Bicholim",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Bicholim, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our industrial partners in one of North Goa's primary industrial hubs receive durable, high-efficacy products tailored to the specific thermal and mechanical demands of the mineral and machinery sectors.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Bicholim",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Bicholim, we provide the technical reliability that heavy industry demands. Our extensive inventory serves the critical needs of Bicholim’s mineral-based industries, fabrication shops, and processing units. From the central town hubs to the sprawling industrial estates, we act as a trusted partner, ensuring every facility is meticulously equipped with instruments that offer uncompromising safety.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Bicholim",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Bicholim, providing local industrial laboratories and utility departments with a robust verification service designed for heavy-duty accuracy. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the Bicholim region.",
-          ],
-        }
-      ],
-    },
+  users: "Mine operators, washing plant engineers, pit dewatering contractors and production heads at the estate are the readers we have in mind.",
+  focus: [
+    "Ore Slurry and Pit Water",
+    "Ore slurry scours metal. A magnetic meter with a hard rubber liner and wear-proof electrodes lasts far longer, because the slurry touches only the lining.",
+    "Pit water leaves by pump and by open drain. Pairing a pipeline meter with an area velocity sensor accounts for both, which is what a mine water balance needs.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate solutions for Bicholim's heavy-duty industrial water distribution and harsh effluent monitoring.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Expert solutions for abrasive mineral processing and machinery manufacturing across North Goa.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Reliable thermal mass and vortex meters designed for Bicholim's mineral-based industrial and heavy production sectors.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Precision gas measurement systems for advanced plant setups in the Bicholim-Mayem region.",
-    },
+  areasIntro: "The Bicholim ore belt and town need the following meters.",
+  areas: [
+    ["Ore washing plants","Screening, washing, thickening","Slurry, wash water, thickener return",["mf","insertion"]],
+    ["Open pits","Sirigao, Mayem, Lamgao side","Pumped water, drains",["mf","av"]],
+    ["Bicholim industrial estate","Metal, chemicals, consumer goods","Steam, air, process water",["vortex","schmidt","mf"]],
+    ["Town supply","Pumping mains, reservoirs","Bulk water",["insertion","robust"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Bicholim",
-    paragraphs: [
-      "Accurate measurement is critical for industrial productivity, safety, and operational efficiency. Our flowmeters in Bicholim are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in harsh environments like mineral washing or heavy-duty cooling systems.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Bicholim. From automated plant setups in the Bicholim Industrial Area to monitoring systems in municipal water works, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern industrial processes.",
-      "Our solutions help industries across Bicholim minimize downtime, improve resource control, and maintain strict quality compliance standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["GSPCB consent","Mining leases and washing plants work under strict consent from the Goa State Pollution Control Board, and the water leaving the lease must be measured."],
+    ["Groundwater near mines","Pits that go below the water table affect village wells. Regular dewatering records protect both the operator and the village."],
+  ],
+  cases: [4,1,3],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Bicholim?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for the industrial plants and utilities located within Bicholim and its surrounding industrial belts.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Bicholim?",
-      a: "We offer expedited shipping to Bicholim, ensuring delivery within a few business days depending on the specific customization and regional logistics.",
-    },
-    {
-      q: "Can your flowmeters handle abrasive fluids found in mineral processing?",
-      a: "Absolutely. We provide specialized flowmeters with reinforced, wear-resistant linings specifically designed to maintain accuracy in Bicholim’s rigorous mineral and industrial conditions.",
-    },
+    ["Which liner is best for iron ore slurry?","Hard or soft rubber, chosen by particle size. Tell us the solids content and we will advise."],
+    ["Can you measure an open drain from a pit?","Yes. The area velocity Doppler meter is made for open channels and partly filled pipes."],
+    ["Do meters survive outdoor mine sites?","Remote displays and IP-rated housings keep the electronics away from dust and water."],
   ],
-};
+});

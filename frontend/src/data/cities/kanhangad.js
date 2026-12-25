@@ -1,146 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const kanhangadSeoData = {
+export const kanhangadSeoData = cityPage({
   city: "Kanhangad",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Kanhangad | IOTAFLOW",
-  metaKeywords: "flow meter manufacturer in Kanhangad, flow meter supplier Kanhangad, electromagnetic flow meter Kanhangad, ultrasonic flow meter Kanhangad, flow meter Kerala, NABL flow meter calibration Kanhangad",
-  metaDescription: "Flow meter manufacturer in Kanhangad, Kerala: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for the Kanhangad region.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation for Clay and Brick Manufacturing in Kanhangad",
-      subHeading: "",
-      text: "Providing professional flow meter installation for the traditional clay-based and emerging manufacturing sectors of the Kanhangad region.",
-      alt: "Industrial Flow Meter Installation for Clay and Brick Manufacturing in Kanhangad",
-      title: "IOTAFLOW Industrial Instrumentation Kanhangad"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Kanhangad Agri-Processing and Beverage Industries",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Kanhangad’s agricultural processing and sustainable urban water distribution.",
-      alt: "Precision Electromagnetic Flow Meter for Kanhangad Agri-Processing and Beverage Industries",
-      title: "IOTAFLOW Electromagnetic Meter Kanhangad"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Kanhangad Quality Testing and Industrial Labs",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring technical accuracy for the manufacturing and utility sectors of North Kerala.",
-      alt: "NABL Traceable Calibration Services for Kanhangad Quality Testing and Industrial Labs",
-      title: "IOTAFLOW Calibration Lab Kanhangad"
-    },
+  state: "Kerala",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Kanhangad | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Kanhangad for Bekal resorts, coconut and coir units, hospitals, water schemes and STPs in north Kerala.",
+  metaKeywords: "flowmeter manufacturer in kanhangad, flowmeter supplier in kanhangad, flow meter kanhangad, nileshwar flow meter, bekal resort water meter, coconut processing flow meter, kanhangad water supply meter, coir unit flow meter",
+  tagline: "Flow meters for Kanhangad's coconut units, Bekal resorts, clinics and water schemes.",
+  hero: [
+    ["Resort Water, Cooling and STP Meters near Bekal","Robust, BTU and MF-PRO meters."],
+    ["Meters for Coconut Oil and Coir Makers","Oil, steam and wash water measurement."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description: "With over 25+ years of expertise as a Flowmeter Manufacturer in Kanhangad, IOTAFLOW delivers specialized knowledge in instrumentation for the region's diverse industrial base.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description: "We offer bespoke flow measurement solutions in Kanhangad, tailoring our meters to handle the abrasive slurries of clay units and the needs of food processing.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description: "From our manufacturing hub, we ensure prompt and secure delivery of high-quality flowmeters to the industrial clusters and infrastructure projects across the Kanhangad region.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description: "We are committed to serving the major commercial hub of Kasaragod district, supporting local entrepreneurs and public utilities with high-performance product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description: "Our expert engineers provide dedicated on-site support, installation guidance, and technical consultation for complex industrial and utility projects in Kanhangad.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description: "Every flowmeter supplied in Kanhangad is ISO certified and built to meet the rigorous demands of industrial processing and resource management.",
-    },
+  intro: [
+    "Kanhangad, once Hosdurg after its old fort, is a trading town in the south of Kasaragod district. Coconut and areca groves fill the coast, Nileshwar to the south is a temple and weaving town, and Bekal, whose sea fort is on most Kerala posters, has a planned group of large beach resorts. Copra drying, oil pressing, coir and food units are the common small industries.",
+    "Even one-off orders for a single meter are welcome from this part of Kerala. They ship from New Delhi like any other.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Kanhangad",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Kanhangad, specializing in the design of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our partners in North Malabar’s commercial landscape receive durable products designed to handle various media from pure water to complex industrial slurries.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Kanhangad",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Kanhangad, we provide the technical reliability that the manufacturing and food sectors demand. Our inventory serves the critical needs of clay processing plants, food units, and municipal water schemes. From the town center to the industrial estates of Mavungal, we act as a trusted partner, ensuring every operation is equipped with precise instrumentation.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Kanhangad",
-          paragraphs: [
-            "Accuracy is a cornerstone of industrial quality and operational efficiency. We offer NABL Traceable Calibration in Kanhangad, providing local industrial laboratories and utility departments with a robust verification service. Each calibration is performed by expert engineers to ensure uncompromised precision, making our services essential for maintaining high standards in Kanhangad’s industrial landscape.",
-          ],
-        }
-      ],
-    },
+  users: "Resort engineers, oil mill and coir owners, clinic managers and panchayat water contractors can start with this page.",
+  focus: [
+    "Small Sites, Simple Meters",
+    "An oil mill with one press does not need a control room. A mechanical oval gear meter with a counter is enough to record each tank filled.",
+    "Resorts on the sand depend on treated water for lawns. A meter on the irrigation line proves the reuse claim made in the consent papers.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate measurement for conductive liquids and clay manufacturing across Kanhangad.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Non-intrusive flow measurement solutions for agri-processing and beverage industries in Kerala.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Precision steam and gas measurement systems for manufacturing plants in Kanhangad.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Reliable air and gas monitoring solutions designed for industrial labs and quality testing.",
-    },
+  areasIntro: "The coast from Nileshwar to Bekal uses meters like this.",
+  areas: [
+    ["Bekal beach resorts","Hotels, spas, pools","Cooling energy, hot water, reuse",["btu","robust","mf"]],
+    ["Coconut oil mills","Copra, oil filling","Oil transfer, boiler steam",["oval","vortex"]],
+    ["Coir and food units","Retting, washing","Wash water, effluent",["mf"]],
+    ["Panchayat water schemes","Wells, tanks, taps","Pump output, village supply",["robust","mf"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Kanhangad",
-    paragraphs: [
-      "Accurate measurement is the key to operational excellence and resource conservation. Our flowmeters in Kanhangad are engineered to deliver consistent accuracy and long-term stability, even in the demanding environments of clay manufacturing or the varied pressures of municipal water distribution.",
-      "Beyond manufacturing, we are recognized as a reliable Industrial Instrumentation Supplier in Kanhangad. Whether it's automated monitoring for a processing plant or systems for urban water management, we provide advanced solutions that integrate seamlessly into modern industrial processes. Our instruments help organizations across Kanhangad minimize waste and maintain strict operational standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["KSPCB consent","Beach resorts and coir units need Kerala State Pollution Control Board consent, and coastal zone rules add limits on sewage and wells."],
+    ["Shallow coastal wells","Fresh water floats on salt water below the sand. Gentle, metered pumping keeps the salt down."],
+  ],
+  cases: [5,3,2],
   faqs: [
-    {
-      q: "Do you provide flow meters for the clay industry in Kanhangad?",
-      a: "Yes, we offer specialized flow meters with abrasion-resistant linings designed to handle the heavy slurries and process water used in Kanhangad’s clay and brick manufacturing.",
-    },
-    {
-      q: "What is the delivery time for industrial meters in Kanhangad?",
-      a: "We provide expedited shipping to Kanhangad and the surrounding North Malabar region, ensuring your equipment arrives within a few business days.",
-    },
-    {
-      q: "Are your flow meters suitable for beverage processing plants in Kanhangad?",
-      a: "Absolutely. We provide food-grade electromagnetic flow meters with hygienic connections and stainless steel bodies, perfect for the growing beverage and juice processing sector in the region.",
-    },
+    ["Is there a meter for coconut oil that needs no power?","Basic mechanical oval gear meters work without electricity."],
+    ["Can one meter be ordered alone?","Yes. Tell us the pipe size, fluid and flow range."],
+    ["Which meter suits a pool?","A small Robust ultrasonic meter on the make-up line shows leaks early."],
   ],
-};
+});

@@ -8,7 +8,7 @@ export const suratSeoData = cityPage({
   metaKeywords: "flowmeter manufacturer in surat, flowmeter supplier in surat, flow meter surat, surat textile dyeing flow meter, hazira flow meter, sachin GIDC flow meter, diamond unit water meter, ETP flow meter surat",
   tagline: "Flow meters for Surat's textile processors, Hazira industry, diamond units and city water supply.",
   hero: [
-    ["Water, Steam and Effluent Meters for Surat Textile Processors","MF-PRO, VFM vortex and Mag-TER meters."],
+    ["Water, Steam and Effluent Meters for Surat Textile Processors","MF-PRO, VFM vortex and MF-TER meters."],
     ["Utility Meters for the Hazira Industrial Belt","Insertion, vortex and Schmidt thermal meters."],
   ],
   intro: [
@@ -18,7 +18,7 @@ export const suratSeoData = cityPage({
   users: "Our Surat users are dyeing and printing house owners, Hazira plant engineers and contractors, diamond unit facility teams, CETP operators, and municipal water and STP contractors.",
   focus: [
     "Flow Measurement for Textile Processing",
-    "Dyeing and printing use large volumes of hot water and steam per kilogram of fabric. Electromagnetic meters on water lines and vortex meters on steam lines show use per batch, and Mag-TER meters record discharge to the CETP.",
+    "Dyeing and printing use large volumes of hot water and steam per kilogram of fabric. Electromagnetic meters on water lines and vortex meters on steam lines show use per batch, and MF-TER meters record discharge to the CETP.",
     "Hazira's steel and petrochemical plants circulate huge volumes of cooling water and use steam and compressed gases. Insertion meters on large mains and vortex and Schmidt thermal meters on utility lines cover these needs. Our steel cooling case study describes a similar system.",
   ],
   areasIntro: "Surat's flow measurement needs fall into these groups.",

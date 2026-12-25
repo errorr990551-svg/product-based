@@ -18,7 +18,7 @@ export const nahanSeoData = cityPage({
   users: "In Nahan and Kala Amb we supply paper and steel unit engineers, chemical and engineering units, the town's water supply agencies, and hospitals and colleges.",
   focus: [
     "Flow Measurement for Kala Amb Industry",
-    "Paper units use large amounts of water and steam, and steel and foundry units need cooling water for furnaces. Electromagnetic and insertion meters measure water, vortex meters measure steam, and Mag-TER meters record effluent.",
+    "Paper units use large amounts of water and steam, and steel and foundry units need cooling water for furnaces. Electromagnetic and insertion meters measure water, vortex meters measure steam, and MF-TER meters record effluent.",
     "Lifting water up to a hill town costs a lot of power. Meters on lift mains and tanks show how much water reaches the town and where it is lost.",
   ],
   areasIntro: "These are Nahan's main flow measurement users.",
@@ -34,7 +34,7 @@ export const nahanSeoData = cityPage({
   ],
   cases: [1,3,6],
   faqs: [
-    ["Which meter suits paper mill effluent?","A Mag-TER or MF-PRO electromagnetic meter, which handles fibres and solids."],
+    ["Which meter suits paper mill effluent?","A MF-TER or MF-PRO electromagnetic meter, which handles fibres and solids."],
     ["Can you measure an existing lift main?","Yes. The UF-1500 clamp-on meter fits outside the pipe."],
     ["Do you deliver to Nahan?","Yes. Meters are dispatched from our New Delhi factory and our engineers travel for commissioning."],
   ],

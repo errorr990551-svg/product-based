@@ -1,153 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const pondaSeoData = {
+export const pondaSeoData = cityPage({
   city: "Ponda",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Ponda | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Ponda, Industrial Instrumentation Suppliers Ponda, Electromagnetic Flow Meter South Goa, Ultrasonic Flowmeter Ponda, NABL Calibration Ponda, IOTAFLOW Cultural & Industrial Hub",
-  metaDescription: "Flow meter manufacturer in Ponda: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for Ponda’s heavy industrial estates.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation in Ponda Industrial Estates and Manufacturing Facilities",
-      subHeading: "",
-      text: "Providing professional flow meter installation for the intensive industrial production corridors of Ponda.",
-      alt: "Industrial Flow Meter Installation in Ponda Industrial Estates and Manufacturing Facilities",
-      title: "IOTAFLOW Industrial Instrumentation Ponda"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Ponda Municipal Water Systems and Industrial Effluent Monitoring",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Ponda’s industrial water distribution and heavy-duty monitoring.",
-      alt: "Precision Electromagnetic Flow Meter for Ponda Municipal Water Systems and Industrial Effluent Monitoring",
-      title: "IOTAFLOW Electromagnetic Meter Ponda"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Ponda Manufacturing and Energy Units",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring industrial accuracy across the Ponda and Kundaim industrial zones.",
-      alt: "NABL Traceable Calibration Services for Ponda Manufacturing and Energy Units",
-      title: "IOTAFLOW Calibration Lab Ponda"
-    },
+  state: "Goa",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Ponda | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Ponda for Kundaim, Madkaim and Bethora industrial estates, food and pharma units and the Opa water works.",
+  metaKeywords: "flowmeter manufacturer in ponda, flowmeter supplier in ponda, flow meter ponda, kundaim industrial estate flow meter, madkaim flow meter, bethora flow meter, opa water works flow meter, steel rolling flow meter goa",
+  tagline: "Flow meters for Ponda's industrial estates at Kundaim, Madkaim and Bethora and for bulk water supply.",
+  hero: [
+    ["Meters for Kundaim, Madkaim and Bethora Estates","Electromagnetic, vortex and thermal mass meters for process and utilities."],
+    ["Raw and Clear Water Metering near Opa","Insertion ultrasonic and full-bore magnetic meters."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description:
-        "With over 25+ years of expertise as a Flowmeter Manufacturer in Ponda, IOTAFLOW delivers deep technical knowledge in process instrumentation for heavy manufacturing.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description:
-        "We offer bespoke flow measurement solutions in Ponda, tailoring meter configurations to handle the high-vibration and high-temperature environments of local plants.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description:
-        "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international clients in the Ponda region.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description:
-        "We are committed to serving the 'Cultural and Industrial Hub' of Goa, including major industrial players and local units, with zero-defect product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description:
-        "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Ponda.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description:
-        "Every flowmeter supplied in Ponda is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Ponda taluka has more industrial estates than any other part of central Goa. Kundaim, Madkaim and Bethora hold metal, chemical, food, pharma and packaging units, while the town itself is a transport hub ringed by well-known temples. The Opa water works on the Khandepar river, one of the oldest in Goa, sends drinking water to Ponda and to Panaji.",
+    "Our New Delhi factory makes meters for estate units, boiler houses and water contractors in the taluka.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Ponda",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Ponda, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our industrial partners in one of Goa's primary industrial hearts receive durable, high-efficacy products tailored to the specific mechanical demands of the manufacturing sector.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Ponda",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Ponda, we provide the technical reliability that heavy industry demands. Our extensive inventory serves the critical needs of Ponda’s captive power units, chemical plants, and fabrication shops. From the central town hubs to the sprawling industrial estates in Kundaim and Marcaim, we act as a trusted partner, ensuring every facility is meticulously equipped with instruments that offer uncompromising safety.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Ponda",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Ponda, providing local industrial laboratories and utility departments with a robust verification service designed for heavy-duty accuracy. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the Ponda region.",
-          ],
-        }
-      ],
-    },
+  users: "Furnace and rolling shop engineers, dairy and food plant managers, chemical unit owners and pumping station contractors will find their lines covered here.",
+  focus: [
+    "Furnace Cooling, Boilers and Process Lines",
+    "Metal units in Kundaim depend on steady cooling water. A magnetic meter on each furnace circuit, linked to the PLC or IOT Sense, lets the system warn the operator before the flow gets dangerously low.",
+    "Food and pharma units care more about steam per batch. A vortex meter with temperature and pressure compensation gives the true mass of steam used, not just volume.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate solutions for Ponda's industrial water distribution and heavy-duty monitoring.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Expert solutions for high-vibration and rigorous industrial environments across South Goa.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Reliable thermal mass and vortex meters designed for Ponda's heavy manufacturing and energy sectors.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Precision gas measurement systems for advanced industrial processing in the Ponda-Kundaim region.",
-    },
+  areasIntro: "Each estate around Ponda has its own mix of duties.",
+  areas: [
+    ["Kundaim estate","Metal, chemicals, coatings","Furnace cooling water, acids",["mf","insertion"]],
+    ["Madkaim estate","Food, packaging, engineering","Boiler steam, wash water",["vortex","mf"]],
+    ["Bethora estate","Pharma, plastics","Chilled water, compressed air",["btu","schmidt"]],
+    ["Opa water works & pumping","Public water supply","Raw water intake, clear water mains",["insertion","mf"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Ponda",
-    paragraphs: [
-      "Accurate measurement is critical for industrial productivity, safety, and operational efficiency. Our flowmeters in Ponda are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in harsh environments like cooling systems or chemical handling.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Ponda. From automated plant setups in the Ponda Industrial Area to monitoring systems in municipal water works, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern industrial processes.",
-      "Our solutions help industries across Ponda minimize downtime, improve resource control, and maintain strict quality compliance standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["GSPCB consent","Chemical, metal and food units in the three estates need consent from the Goa State Pollution Control Board, with effluent volume recorded at the outlet."],
+    ["River water intake","Drawing from the Khandepar or Mandovi system needs permission from the water resources department, and the intake is billed on metered volume."],
+  ],
+  cases: [1,6,3],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Ponda?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for the industrial plants and utilities located within Ponda and its surrounding industrial belts.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Ponda?",
-      a: "We offer expedited shipping to Ponda, ensuring delivery within a few business days depending on the specific customization and regional logistics.",
-    },
-    {
-      q: "Can your flowmeters handle the high-vibration environments of industrial machinery?",
-      a: "Absolutely. We provide specialized flowmeters with ruggedized housings and vibration-resistant components specifically designed to maintain accuracy in Ponda’s rigorous industrial conditions.",
-    },
+    ["Can the meter warn us of low cooling water?","Yes. MF-PRO sends its reading to your PLC or to IOT Sense, which can be set to alert the operator when flow drops."],
+    ["Which meter gives steam in kg per hour?","A VFM vortex meter with pressure and temperature compensation."],
+    ["Do you supply meters for acid lines?","Yes, PTFE-lined magnetic meters with matching electrodes."],
   ],
-};
+});

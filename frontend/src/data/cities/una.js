@@ -9,7 +9,7 @@ export const unaSeoData = cityPage({
   tagline: "Flow meters for Una's industrial areas, the bulk drug park area, borewells and water supply.",
   hero: [
     ["Process and Utility Meters for Una's Industrial Areas","MF-PRO, VFM vortex and Schmidt thermal meters."],
-    ["Borewell and ETP Meters with Telemetry","CGWA-compliant MF-PRO and Mag-TER meters."],
+    ["Borewell and ETP Meters with Telemetry","CGWA-compliant MF-PRO and MF-TER meters."],
   ],
   intro: [
     "Una, in the lower hills next to Punjab, is one of Himachal's main industrial districts. Units in Mehatpur, Gagret, Tahliwal and Amb make pharma products, food, textiles, steel and plastics, and a bulk drug park has been planned at Haroli. The Swan river runs through the district, and industry relies heavily on borewells.",

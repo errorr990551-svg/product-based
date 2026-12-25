@@ -8,7 +8,7 @@ export const ahmedabadSeoData = cityPage({
   metaKeywords: "flowmeter manufacturer in ahmedabad, flowmeter supplier in ahmedabad, flow meter ahmedabad, vatva GIDC flow meter, naroda flow meter, textile dyeing flow meter ahmedabad, sanand auto plant flow meter, ETP flow meter ahmedabad",
   tagline: "Flow meters for Ahmedabad's GIDC estates, textile and chemical units, Sanand auto belt and city water.",
   hero: [
-    ["Process and ETP Meters for Vatva, Naroda and Odhav","MF-PRO, Mag-TER and PTFE-lined meters for chemicals, dyes and effluent."],
+    ["Process and ETP Meters for Vatva, Naroda and Odhav","MF-PRO, MF-TER and PTFE-lined meters for chemicals, dyes and effluent."],
     ["Utility Meters for Sanand Auto Plants and Pharma Units","Schmidt thermal, VFM vortex and BTU meters."],
   ],
   intro: [
@@ -18,7 +18,7 @@ export const ahmedabadSeoData = cityPage({
   users: "In Ahmedabad we work with chemical and dye makers in the GIDC estates, textile processors, auto plant and supplier engineering teams, pharma units, CETP operators, and municipal STP contractors.",
   focus: [
     "Flow Measurement for Chemicals, Dyes and Textiles",
-    "Chemical and dye units handle acids, alkalis and solvents. PTFE-lined electromagnetic meters resist corrosion, and Mag-TER meters with telemetry send ETP outlet flow to online monitoring and CETP billing.",
+    "Chemical and dye units handle acids, alkalis and solvents. PTFE-lined electromagnetic meters resist corrosion, and MF-TER meters with telemetry send ETP outlet flow to online monitoring and CETP billing.",
     "Auto plants use compressed air, paint shop water and chilled water in large amounts. Schmidt thermal meters show air leaks, and BTU meters show cooling energy by shop.",
   ],
   areasIntro: "These are Ahmedabad's main flow measurement users.",
@@ -35,7 +35,7 @@ export const ahmedabadSeoData = cityPage({
   cases: [6,1,3],
   faqs: [
     ["Which meter suits acids and dyes?","A PTFE-lined MF-PRO electromagnetic meter with corrosion-resistant electrodes."],
-    ["Do you supply meters for CETP billing?","Yes. Mag-TER meters with telemetry record each member unit's discharge."],
+    ["Do you supply meters for CETP billing?","Yes. MF-TER meters with telemetry record each member unit's discharge."],
     ["Which meter suits compressed air in an auto plant?","A Schmidt thermal mass flow meter, which also helps find leaks."],
   ],
 });

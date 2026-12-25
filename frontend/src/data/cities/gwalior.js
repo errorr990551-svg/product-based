@@ -1,146 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const gwaliorSeoData = {
+export const gwaliorSeoData = cityPage({
   city: "Gwalior",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Gwalior | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Gwalior, Industrial Instrumentation Suppliers Gwalior, Electromagnetic Flow Meter Madhya Pradesh, Ultrasonic Flowmeter Gwalior, NABL Calibration Gwalior, IOTAFLOW Manufacturing & Engineering Hub",
-  metaDescription: "Flow meter manufacturer in Gwalior: electromagnetic, ultrasonic & vortex meters for textile mills, food processing units & heavy engineering industries.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation for Textile and Manufacturing Plants in Gwalior",
-      subHeading: "",
-      text: "Providing professional flow meter installation for the historic textile and diverse manufacturing sectors of the Gwalior industrial region.",
-      alt: "Industrial Flow Meter Installation for Textile and Manufacturing Plants in Gwalior",
-      title: "IOTAFLOW Industrial Instrumentation Gwalior"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Gwalior Food Processing and Beverage Industries",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Gwalior’s food processing, dairy units, and sustainable urban water distribution.",
-      alt: "Precision Electromagnetic Flow Meter for Gwalior Food Processing and Beverage Industries",
-      title: "IOTAFLOW Electromagnetic Meter Gwalior"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Gwalior Industrial Testing and Quality Control Labs",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring technical accuracy for the manufacturing and industrial clusters of Northern Madhya Pradesh.",
-      alt: "NABL Traceable Calibration Services for Gwalior Industrial Testing and Quality Control Labs",
-      title: "IOTAFLOW Calibration Lab Gwalior"
-    },
+  state: "Madhya Pradesh",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Gwalior | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Gwalior for Malanpur and Banmore plants, food and tyre makers, hospitals and Tigra water supply.",
+  metaKeywords: "flowmeter manufacturer in gwalior, flowmeter supplier in gwalior, flow meter gwalior, malanpur flow meter, banmore flow meter, tigra dam water meter, confectionery plant flow meter, nylon plant flow meter malanpur",
+  tagline: "Flow meters for Gwalior's Malanpur and Banmore factories, hospitals and Tigra water supply.",
+  hero: [
+    ["Food, Yarn and Tyre Plant Meters for Malanpur and Banmore","Oval gear, steam and thermal mass meters."],
+    ["Reservoir-to-City Water Metering","UF-1500 insertion and MF-PRO meters."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description: "With over 25+ years of expertise as a Flowmeter Manufacturer in Gwalior, IOTAFLOW delivers specialized knowledge in instrumentation for the region's established industrial base.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description: "We offer bespoke flow measurement solutions in Gwalior, tailoring our meters to handle the process fluids of textile units and the high-volume needs of municipal water supply.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description: "From our manufacturing hub, we ensure prompt and secure delivery of high-quality flowmeters to the industrial clusters and infrastructure projects across the Gwalior district.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description: "We are committed to serving the \"City of the Kings,\" supporting local manufacturing units and public utilities with high-performance product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description: "Our expert engineers provide dedicated on-site support, installation guidance, and technical consultation for complex industrial and utility projects in Gwalior.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description: "Every flowmeter supplied in Gwalior is ISO certified and built to meet the rigorous demands of industrial processing and precision resource management.",
-    },
+  intro: [
+    "Gwalior's fort looks over a city of music, stone carving and old textile mills. Its modern factories lie outside: Malanpur in Bhind district makes chocolate, dairy goods, industrial yarn and electricals, while Banmore in Morena district has a tyre plant and engineering units. The Tigra dam is the main source of drinking water, and hot, dry summers make every litre matter.",
+    "Our New Delhi factory is only about 320 km away, so Gwalior is among the easier cities for our engineers to visit.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Gwalior",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Gwalior, specializing in the design of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our partners in Madhya Pradesh’s northern industrial hub receive durable products designed to handle various media from pure water to textile process fluids.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Gwalior",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Gwalior, we provide the technical reliability that the textile, food processing, and engineering sectors demand. Our inventory serves the critical needs of manufacturing plants, dairy units, and municipal water schemes. From the city center to the surrounding industrial zones like Banmore, we act as a trusted partner, ensuring every facility is equipped with precise instrumentation.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Gwalior",
-          paragraphs: [
-            "Accuracy is a cornerstone of industrial quality and operational efficiency. We offer NABL Traceable Calibration in Gwalior, providing local industrial laboratories and quality departments with a robust verification service. Each calibration is performed by expert engineers to ensure uncompromised precision, making our services essential for maintaining high standards in Gwalior’s industrial landscape.",
-          ],
-        }
-      ],
-    },
+  users: "We can supply Malanpur food and yarn plants, Banmore factories, hospital contractors and city water engineers.",
+  focus: [
+    "Chocolate, Yarn and Tyres",
+    "Chocolate, glucose and fat are thick and must stay warm. Oval gear meters are made for thick liquids like these, where a water meter would fail.",
+    "Yarn plants live on cooling: chilled water for quench air and compressed air for winding. Metering both, line by line, shows which machine is the costly one.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate measurement for textile process fluids and conductive liquids in Gwalior’s industrial units.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Non-intrusive flow measurement solutions for food processing and municipal water projects in Gwalior.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Precision steam and gas measurement systems for textile mills and heavy engineering plants.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Reliable air and gas monitoring solutions designed for industrial quality and research testing labs.",
-    },
+  areasIntro: "Gwalior's industry sits in clusters.",
+  areas: [
+    ["Malanpur food plants","Chocolate, dairy, snacks","Syrup, fats, chilled water",["oval","btu"]],
+    ["Malanpur yarn & electricals","Nylon, cables","Compressed air, chilled water",["schmidt","btu"]],
+    ["Banmore","Tyres, engineering","Press steam, cooling water",["vortex","mf"]],
+    ["Tigra & city network","Drinking water","Reservoir main, zone supply",["insertion","mf"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Gwalior",
-    paragraphs: [
-      "Accurate measurement is the key to operational excellence and resource conservation. Our flowmeters in Gwalior are engineered to deliver consistent accuracy and long-term stability, even in the demanding environments of textile manufacturing or the varied pressures of municipal water distribution.",
-      "Beyond manufacturing, we are recognized as a reliable Industrial Instrumentation Supplier in Gwalior. Whether it's automated monitoring for a processing plant or systems for urban water management, we provide advanced solutions that integrate seamlessly into modern industrial processes. Our instruments help organizations across Gwalior minimize waste and maintain strict operational standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["MPPCB consent","Units at Malanpur and Banmore need consent from the Madhya Pradesh Pollution Control Board, and dairy and yarn plants must meter their effluent."],
+    ["Summer rationing","When supply is cut to alternate days, zone meters show whether each area really got its turn."],
+  ],
+  cases: [5,6,3],
   faqs: [
-    {
-      q: "Do you provide flow meters for the textile industry in Gwalior?",
-      a: "Yes, we offer specialized electromagnetic flow meters with chemical-resistant linings ideal for measuring process water and dyes in Gwalior’s textile manufacturing sector.",
-    },
-    {
-      q: "What is the delivery time for industrial meters in Gwalior?",
-      a: "We provide expedited shipping to Gwalior and the surrounding Chambal region, ensuring your equipment arrives within a few business days.",
-    },
-    {
-      q: "Are your flow meters suitable for dairy processing units?",
-      a: "Absolutely. We provide food-grade electromagnetic flow meters with hygienic connections, perfect for the dairy and beverage industries prevalent in the Gwalior region.",
-    },
+    ["Which meter suits glucose syrup or fat?","An oval gear meter, sized for the thickness at working temperature."],
+    ["Can your team visit Malanpur?","Yes. Our engineers travel for commissioning, and Gwalior is close to our New Delhi factory."],
+    ["What measures steam to a tyre press?","A VFM vortex meter on the press header."],
   ],
-};
+});

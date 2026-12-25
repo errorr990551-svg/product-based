@@ -9,7 +9,7 @@ export const baddiSeoData = cityPage({
   tagline: "Flow meters for Baddi-Barotiwala-Nalagarh's pharma plants, FMCG units and ETPs.",
   hero: [
     ["Process and Utility Meters for Baddi Pharma Plants","MF-PRO, VFM vortex and Schmidt thermal meters for water, steam and gases."],
-    ["ETP and Borewell Meters for the BBN Industrial Belt","Mag-TER and CGWA-compliant meters with telemetry."],
+    ["ETP and Borewell Meters for the BBN Industrial Belt","MF-TER and CGWA-compliant meters with telemetry."],
   ],
   intro: [
     "Baddi, with Barotiwala and Nalagarh (the BBN belt) in Solan district, is one of Asia's largest pharma manufacturing hubs. Hundreds of formulation plants sit alongside FMCG, packaging and textile units. Plants rely on borewells and treat effluent in their own ETPs or at the common effluent treatment plant, and many supply regulated export markets.",
@@ -19,7 +19,7 @@ export const baddiSeoData = cityPage({
   focus: [
     "Flow Measurement for Pharma Plants",
     "Formulation plants use purified water, steam and compressed air and nitrogen throughout production. Electromagnetic meters measure water, vortex meters measure steam, and Schmidt thermal meters measure air and nitrogen, giving data for energy audits and batch records.",
-    "Effluent and groundwater are closely watched in BBN. Mag-TER meters with telemetry on ETP outlets support online monitoring, and CGWA-compliant MF-PRO meters on borewells support groundwater permission.",
+    "Effluent and groundwater are closely watched in BBN. MF-TER meters with telemetry on ETP outlets support online monitoring, and CGWA-compliant MF-PRO meters on borewells support groundwater permission.",
   ],
   areasIntro: "These are BBN's main flow measurement users.",
   areas: [
@@ -35,7 +35,7 @@ export const baddiSeoData = cityPage({
   cases: [6,3,1],
   faqs: [
     ["Do you supply meters for pharma plants in Baddi?","Yes. We supply electromagnetic meters for water, vortex meters for steam and Schmidt thermal meters for air and nitrogen."],
-    ["Which meter suits an ETP outlet with online monitoring?","A Mag-TER electromagnetic meter with telemetry."],
+    ["Which meter suits an ETP outlet with online monitoring?","A MF-TER electromagnetic meter with telemetry."],
     ["Do you deliver to Baddi?","Yes. Meters are dispatched from our New Delhi factory and our engineers travel for commissioning."],
   ],
 });

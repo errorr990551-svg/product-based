@@ -1,153 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const curchoremSeoData = {
+export const curchoremSeoData = cityPage({
   city: "Curchorem",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Curchorem | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Curchorem, Industrial Instrumentation Suppliers Curchorem, Electromagnetic Flow Meter South Goa, Ultrasonic Flowmeter Curchorem, NABL Calibration Curchorem, IOTAFLOW Mining & Steel",
-  metaDescription: "Flow meter manufacturer in Curchorem: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for Curchorem’s heavy industrial sector.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation in Curchorem Mining Operations and Steel Processing Units",
-      subHeading: "",
-      text: "Providing professional flow meter installation for the heavy-duty mining and production corridors of Curchorem.",
-      alt: "Industrial Flow Meter Installation in Curchorem Mining Operations and Steel Processing Units",
-      title: "IOTAFLOW Industrial Instrumentation Curchorem"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Curchorem Industrial Water Distribution and Effluent Monitoring",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Curchorem’s industrial water distribution and harsh effluent monitoring.",
-      alt: "Precision Electromagnetic Flow Meter for Curchorem Industrial Water Distribution and Effluent Monitoring",
-      title: "IOTAFLOW Electromagnetic Meter Curchorem"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Curchorem Manufacturing and Extraction Units",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring technical accuracy across the Curchorem and Quepem industrial zones.",
-      alt: "NABL Traceable Calibration Services for Curchorem Manufacturing and Extraction Units",
-      title: "IOTAFLOW Calibration Lab Curchorem"
-    },
+  state: "Goa",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Curchorem | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Curchorem for Kakoda industrial estate, Salaulim-fed water schemes, farm irrigation and mine dewatering.",
+  metaKeywords: "flowmeter manufacturer in curchorem, flowmeter supplier in curchorem, flow meter curchorem, kakoda industrial estate flow meter, sanguem flow meter, quepem water meter, salaulim water flow meter, mine dewatering meter goa",
+  tagline: "Flow meters for Curchorem's Kakoda estate, rural water schemes, irrigation and mines.",
+  hero: [
+    ["Irrigation and Rural Water Meters for South-East Goa","MF-PRO and area velocity meters for pumps, mains and canals."],
+    ["Meters for Kakoda Industrial Estate","Electromagnetic and thermal mass meters for small industry."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description:
-        "With over 25+ years of expertise as a Flowmeter Manufacturer in Curchorem, IOTAFLOW delivers deep technical knowledge in process instrumentation for extraction and heavy manufacturing.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description:
-        "We offer bespoke flow measurement solutions in Curchorem, tailoring meter configurations to handle the high-vibration and abrasive environments of mining and steel mills.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description:
-        "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international heavy industry clients in the Curchorem region.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description:
-        "We are committed to serving the 'Mining Heart' of South Goa, including major industrial players and local units, with zero-defect product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description:
-        "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Curchorem.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description:
-        "Every flowmeter supplied in Curchorem is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Curchorem and its twin Cacora form the main town of inland South Goa, on the railway line that climbs to Karnataka. The Kakoda industrial estate has small food, rubber, metal and packaging units. Around it are the coconut, areca and cane farms of Quepem and Sanguem, irrigated by the Salaulim project, and ore yards that once kept the railway sidings busy.",
+    "We supply contractors, farm groups and estate units from New Delhi with meters that need little care.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Curchorem",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Curchorem, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our industrial partners in one of Goa's primary extraction and manufacturing hubs receive durable, high-efficacy products tailored to the specific thermal and mechanical demands of the steel and mining sectors.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Curchorem",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Curchorem, we provide the technical reliability that heavy industry demands. Our extensive inventory serves the critical needs of Curchorem’s ore processing plants, steel melting shops, and railway logistics hubs. From the central town hubs to the sprawling industrial estates nearby, we act as a trusted partner, ensuring every facility is meticulously equipped with instruments that offer uncompromising safety.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Curchorem",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Curchorem, providing local industrial laboratories and utility departments with a robust verification service designed for heavy-duty accuracy. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any high-standard facility in the Curchorem region.",
-          ],
-        }
-      ],
-    },
+  users: "We can help irrigation contractors, rural water scheme engineers, small factory owners and firms that handle mine water.",
+  focus: [
+    "Water for Farms, Villages and Mines",
+    "Canal and pump water often carries silt and leaves. A magnetic meter has a clear bore with nothing to clog, so it keeps working through the monsoon.",
+    "Pumping out a mine pit needs records of volume lifted. A magnetic meter on the pump line and an area velocity sensor in the open drain together give the daily total.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate solutions for Curchorem's industrial water distribution and harsh effluent monitoring.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Expert solutions for high-vibration and abrasive environments across mining and steel areas.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Reliable thermal mass and vortex meters designed for Curchorem's heavy manufacturing and extraction units.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Precision gas measurement systems for advanced plant setups in the Curchorem-Quepem region.",
-    },
+  areasIntro: "Most measurement work near Curchorem is linked to water.",
+  areas: [
+    ["Salaulim command area","Canals, lift irrigation","Pump discharge, open channel flow",["mf","av"]],
+    ["Kakoda industrial estate","Food, rubber, metal","Process water, compressed air",["mf","schmidt"]],
+    ["Village water schemes","Tanks, pumping mains","Bulk supply, night flow",["mf","insertion"]],
+    ["Mine pits and ore yards","Dewatering, dust control","Pumped water, drains",["av","mf"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Curchorem",
-    paragraphs: [
-      "Accurate measurement is critical for industrial productivity, safety, and operational efficiency. Our flowmeters in Curchorem are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in harsh environments like ore washing systems or high-temperature furnace cooling.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Curchorem. From automated plant setups in the Curchorem Industrial Area to monitoring systems in municipal water works, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern industrial processes.",
-      "Our solutions help industries across Curchorem minimize downtime, improve resource control, and maintain strict quality compliance standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["GSPCB consent","Estate factories and mines around Curchorem need consent from the Goa State Pollution Control Board. For mines, the volume pumped from the pit is part of the record."],
+    ["Irrigation accounting","Water user groups share canal supply. A meter at each outlet keeps the sharing fair and ends arguments."],
+  ],
+  cases: [4,3,6],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Curchorem?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for the mining units and industrial utilities located within Curchorem and its surrounding belts.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Curchorem?",
-      a: "We offer expedited shipping to Curchorem, ensuring delivery within a few business days depending on the specific customization and regional logistics.",
-    },
-    {
-      q: "Can your flowmeters handle abrasive fluids found in mining?",
-      a: "Absolutely. We provide specialized flowmeters with reinforced linings and hardened sensors specifically designed to maintain accuracy while resisting wear in Curchorem’s rigorous extraction conditions.",
-    },
+    ["Will silt in canal water damage the meter?","No. MF-PRO has no moving parts and an open bore, so silt passes through."],
+    ["Can flow be read where there is no electricity?","Yes. Robust ultrasonic water meters run on their own battery and keep the total on the display."],
+    ["How is flow in an open drain measured?","An area velocity Doppler sensor on the bed measures depth and speed together."],
   ],
-};
+});

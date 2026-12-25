@@ -1,146 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const satnaSeoData = {
+export const satnaSeoData = cityPage({
   city: "Satna",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Satna | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Satna, Industrial Instrumentation Suppliers Satna, Electromagnetic Flow Meter Madhya Pradesh, Ultrasonic Flowmeter Satna, NABL Calibration Satna, IOTAFLOW Cement Capital Hub",
-  metaDescription: "Flow meter manufacturer in Satna: electromagnetic, ultrasonic & vortex meters for cement plants, limestone mining & agricultural industries.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation for Cement Manufacturing and Limestone Mining in Satna",
-      subHeading: "",
-      text: "Providing professional flow meter installation for the world-class cement production and heavy industrial sectors of the Satna region.",
-      alt: "Industrial Flow Meter Installation for Cement Manufacturing and Limestone Mining in Satna",
-      title: "IOTAFLOW Industrial Instrumentation Satna"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Satna Agri-Industrial Units and Municipal Water Projects",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Satna’s agricultural processing, grain handling, and sustainable water distribution.",
-      alt: "Precision Electromagnetic Flow Meter for Satna Agri-Industrial Units and Municipal Water Projects",
-      title: "IOTAFLOW Electromagnetic Meter Satna"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Satna Industrial Quality and Testing Labs",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring technical accuracy for the manufacturing and industrial clusters of the Vindhya region.",
-      alt: "NABL Traceable Calibration Services for Satna Industrial Quality and Testing Labs",
-      title: "IOTAFLOW Calibration Lab Satna"
-    },
+  state: "Madhya Pradesh",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Satna | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Satna for cement plants, waste heat power, limestone mines, cable units, Chitrakoot and Maihar water works.",
+  metaKeywords: "flowmeter manufacturer in satna, flowmeter supplier in satna, flow meter satna, satna cement plant flow meter, maihar cement flow meter, chitrakoot water supply meter, limestone mine dewatering meter, waste heat boiler steam meter satna",
+  tagline: "Flow meters for Satna's cement plants, waste heat boilers, mines and pilgrim towns.",
+  hero: [
+    ["Waste Heat Boiler and Turbine Meters for Cement Plants","VFM and IVF vortex with clamp-on ultrasonic meters."],
+    ["Mine Pumping and Town Water Meters","MF-PRO full-bore meters."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description: "With over 25+ years of expertise as a Flowmeter Manufacturer in Satna, IOTAFLOW delivers specialized knowledge in instrumentation for one of India's largest cement hubs.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description: "We offer bespoke flow measurement solutions in Satna, tailoring our meters to handle the highly abrasive slurries of cement plants and the precision needs of food processing.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description: "From our manufacturing hub, we ensure prompt and secure delivery of high-quality flowmeters to the industrial clusters and infrastructure projects across the Satna district.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description: "We are committed to serving the \"Cement City of India,\" supporting major industrial players and local enterprises with high-performance product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description: "Our expert engineers provide dedicated on-site support, installation guidance, and technical consultation for complex industrial and utility projects in Satna.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description: "Every flowmeter supplied in Satna is ISO certified and built to withstand the extreme mechanical stress and dusty environments of heavy industrial processing.",
-    },
+  intro: [
+    "Satna sits on one of the richest limestone belts in India, and the plants around it, up to Maihar and Rewa, make it a true cement city. Several run on part of their own waste heat. The town is also a rail and trading point for Baghelkhand, with a well-known cable factory. Pilgrims pass through on the way to Chitrakoot and to the Sharda temple at Maihar.",
+    "Dust, heat and drift decide which meter lasts in a cement plant. We settle those points before we build at our works in New Delhi.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Satna",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Satna, specializing in the design of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our partners in Madhya Pradesh’s primary industrial hub receive durable products designed to handle various media from pure water to heavy industrial slurries.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Satna",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Satna, we provide the technical reliability that the cement, mining, and food sectors demand. Our inventory serves the critical needs of massive cement factories, limestone mining operations, and municipal water schemes. From the city center to the surrounding industrial zones, we act as a trusted partner, ensuring every facility is equipped with precise instrumentation.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Satna",
-          paragraphs: [
-            "Accuracy is a cornerstone of industrial quality and operational efficiency. We offer NABL Traceable Calibration in Satna, providing local industrial laboratories and quality departments with a robust verification service. Each calibration is performed by expert engineers to ensure uncompromised precision, making our services essential for maintaining high standards in Satna’s industrial landscape.",
-          ],
-        }
-      ],
-    },
+  users: "Plant instrumentation heads, waste heat power operators, mine managers, cable makers and temple town water contractors can use this as a selection guide.",
+  focus: [
+    "Turning Hot Gas into Units of Power",
+    "A waste heat boiler has no fuel bill, so steam output is the only way to judge it. Steam meters on each boiler show when dust on the tubes is choking heat transfer.",
+    "Condensate and feed water lines are hot and often short of straight pipe. Clamp-on sensors rated for the pipe temperature can be moved until a good spot is found.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate measurement for conductive liquids and heavy cement slurries in Satna’s industrial plants.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Non-intrusive flow measurement solutions for limestone mining dewatering and agri-industrial utilities.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Precision steam and gas measurement systems for cement manufacturing and large-scale manufacturing units.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Reliable air and gas monitoring solutions designed for industrial quality and mining research labs.",
-    },
+  areasIntro: "The cement belt and its towns use meters like these.",
+  areas: [
+    ["Cement plants","Kilns, mills, coolers","Cooling water, compressed air",["mf","schmidt"]],
+    ["Waste heat power","Boilers, turbines","Main steam, feed water",["vortex","ivf","clamp"]],
+    ["Limestone mines","Pits, crushers","Pumped water, sprays",["mf"]],
+    ["Maihar & Chitrakoot","Pilgrim towns","River intake, tanks, STP",["insertion","mf","robust"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Satna",
-    paragraphs: [
-      "Accurate measurement is the key to operational excellence and resource conservation. Our flowmeters in Satna are engineered to deliver consistent accuracy and long-term stability, even in the demanding environments of cement production or the varied pressures of municipal water distribution.",
-      "Beyond manufacturing, we are recognized as a reliable Industrial Instrumentation Supplier in Satna. Whether it's automated monitoring for an agri-processing unit or systems for urban water management, we provide advanced solutions that integrate seamlessly into modern industrial processes. Our instruments help organizations across Satna minimize waste and maintain strict operational standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["MPPCB consent","Cement plants send emission and effluent data online under their Madhya Pradesh Pollution Control Board consent. Many must also show zero discharge."],
+    ["Mandakini at Chitrakoot","The river is the soul of the town. Treated sewage flow is measured to show that raw sewage is kept out."],
+  ],
+  cases: [6,1,3],
   faqs: [
-    {
-      q: "Do you provide flow meters for the cement industry in Satna?",
-      a: "Yes, we offer specialized electromagnetic and vortex flow meters with reinforced abrasion-resistant linings designed specifically for the heavy process water and slurry measurement needs of Satna’s cement plants.",
-    },
-    {
-      q: "What is the delivery time for industrial meters in Satna?",
-      a: "We provide expedited shipping to Satna and the surrounding Vindhya region, ensuring your equipment arrives within a few business days.",
-    },
-    {
-      q: "Are your flow meters suitable for limestone mining operations?",
-      a: "Absolutely. We provide robust flow meters designed to withstand high-vibration and dusty environments, making them ideal for the dewatering and fluid management processes in Satna’s mining sector.",
-    },
+    ["How do I know when a waste heat boiler needs cleaning?","Follow its steam output at a steady kiln load. A slow fall points to dusty tubes."],
+    ["Can feed water be measured on hot pipe?","Yes, by clamp-on ultrasonic sensors chosen for that temperature."],
+    ["Is IVF better than VFM for big steam pipes?","For large headers, yes. IVF is an insertion vortex meter and costs less than a full-bore type."],
   ],
-};
+});

@@ -1,146 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const chhindwaraSeoData = {
+export const chhindwaraSeoData = cityPage({
   city: "Chhindwara",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Chhindwara | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Chhindwara, Industrial Instrumentation Suppliers Chhindwara, Electromagnetic Flow Meter Madhya Pradesh, Ultrasonic Flowmeter Chhindwara, NABL Calibration Chhindwara, IOTAFLOW Mining & Agri Hub",
-  metaDescription: "Flow meter manufacturer in Chhindwara: electromagnetic, ultrasonic & vortex meters for coal mining operations, textile mills & food processing industries.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation for Coal Mining and Mineral Processing in Chhindwara",
-      subHeading: "",
-      text: "Providing professional flow meter installation for the critical mining and mineral processing sectors of the Chhindwara industrial belt.",
-      alt: "Industrial Flow Meter Installation for Coal Mining and Mineral Processing in Chhindwara",
-      title: "IOTAFLOW Industrial Instrumentation Chhindwara"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Chhindwara Textile Mills and Agri-Industrial Units",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Chhindwara’s textile manufacturing, agri-processing, and sustainable water distribution.",
-      alt: "Precision Electromagnetic Flow Meter for Chhindwara Textile Mills and Agri-Industrial Units",
-      title: "IOTAFLOW Electromagnetic Meter Chhindwara"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Chhindwara Industrial Quality and Testing Labs",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring technical accuracy for the manufacturing and industrial clusters of the Satpura region.",
-      alt: "NABL Traceable Calibration Services for Chhindwara Industrial Quality and Testing Labs",
-      title: "IOTAFLOW Calibration Lab Chhindwara"
-    },
+  state: "Madhya Pradesh",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Chhindwara | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Chhindwara for Pench coal mines, Borgaon and Saunsar factories, orange and maize processing and irrigation.",
+  metaKeywords: "flowmeter manufacturer in chhindwara, flowmeter supplier in chhindwara, flow meter chhindwara, pench coalfield flow meter, borgaon industrial area flow meter, saunsar flow meter, machagora dam irrigation meter, maize starch plant flow meter",
+  tagline: "Flow meters for Chhindwara's coalfields, Saunsar and Borgaon factories, farms and dams.",
+  hero: [
+    ["Mine Water Meters for the Pench and Kanhan Coalfields","MF-PRO and AV5500 for pumps and drains."],
+    ["Factory Meters for Saunsar and Borgaon","Steam, air, water and syrup."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description: "With over 25+ years of expertise as a Flowmeter Manufacturer in Chhindwara, IOTAFLOW delivers specialized knowledge in instrumentation for the region's diverse industrial and mining base.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description: "We offer bespoke flow measurement solutions in Chhindwara, tailoring our meters to handle abrasive mine water, textile dyes, and the hygienic needs of food processing.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description: "From our manufacturing hub, we ensure prompt and secure delivery of high-quality flowmeters to the industrial units and infrastructure projects across the Chhindwara district.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description: "We are committed to serving the \"Corn City of India,\" supporting local manufacturing units and public utilities with high-performance product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description: "Our expert engineers provide dedicated on-site support, installation guidance, and technical consultation for complex industrial and utility projects in Chhindwara.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description: "Every flowmeter supplied in Chhindwara is ISO certified and built to meet the rigorous demands of heavy industrial processing and resource management.",
-    },
+  intro: [
+    "Chhindwara lies on the Satpura plateau in the south of Madhya Pradesh. Coal is mined in the Pench and Kanhan valleys around Parasia and Junnardeo. Towards Nagpur, Saunsar and Borgaon have textile, consumer goods and food factories, and Pandhurna, now a district of its own, is known for oranges. Chhindwara is a leading maize grower, and the Machagora dam on the Pench feeds new irrigation.",
+    "Coal, corn and oranges make an unusual mix, and it takes a wide range of meters. Our New Delhi factory provides it.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Chhindwara",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Chhindwara, specializing in the design of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our partners in Madhya Pradesh’s mining and industrial hub receive durable products designed to handle various media from pure water to complex industrial slurries.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Chhindwara",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Chhindwara, we provide the technical reliability that the mining, textile, and food sectors demand. Our inventory serves the critical needs of coal mines, manufacturing plants, and municipal water schemes. From the city center to the surrounding industrial zones, we act as a trusted partner, ensuring every facility is equipped with precise instrumentation.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Chhindwara",
-          paragraphs: [
-            "Accuracy is a cornerstone of industrial quality and operational efficiency. We offer NABL Traceable Calibration in Chhindwara, providing local industrial laboratories and quality departments with a robust verification service. Each calibration is performed by expert engineers to ensure uncompromised precision, making our services essential for maintaining high standards in Chhindwara’s industrial landscape.",
-          ],
-        }
-      ],
-    },
+  users: "Mine pump teams, Borgaon and Saunsar plant engineers, juice and starch makers, and dam and canal contractors are covered on this page.",
+  focus: [
+    "Coal Valleys and Food Plants",
+    "Old underground workings hold large pools of water. Surface meters on the pump mains track how fast they fill, which matters for safety as much as for cost.",
+    "Juice and starch lines are washed several times a day. Metering wash water by line shows which cleaning cycle is longer than it needs to be.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate measurement for abrasive mining slurries and chemical dyes in Chhindwara’s industrial belt.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Non-intrusive flow measurement solutions for mining dewatering and agri-industrial water management.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Precision steam and gas measurement systems for textile mills and coal mining operations.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Reliable air and gas monitoring solutions designed for mining ventilation and industrial testing labs.",
-    },
+  areasIntro: "The coal valleys and the Nagpur side need different meters.",
+  areas: [
+    ["Parasia & Junnardeo","Coal mines","Pump mains at surface, drains",["mf","av"]],
+    ["Saunsar & Borgaon","Textiles, consumer goods","Steam, compressed air",["vortex","schmidt"]],
+    ["Maize and orange units","Starch, juice, packing","Process water, syrup",["mf","oval"]],
+    ["Machagora project","Dam, canals, pipelines","Bulk irrigation water",["insertion","av"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Chhindwara",
-    paragraphs: [
-      "Accurate measurement is the key to operational excellence and resource conservation. Our flowmeters in Chhindwara are engineered to deliver consistent accuracy and long-term stability, even in the demanding environments of mineral processing or the varied pressures of municipal water distribution.",
-      "Beyond manufacturing, we are recognized as a reliable Industrial Instrumentation Supplier in Chhindwara. Whether it's automated monitoring for a textile unit or systems for urban water management, we provide advanced solutions that integrate seamlessly into modern industrial processes. Our instruments help organizations across Chhindwara minimize waste and maintain strict operational standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["MPPCB consent","Coal, textile and food units operate with Madhya Pradesh Pollution Control Board consent. Starch effluent is strong and must be metered."],
+    ["Pumped mine water","Clean mine water can serve villages and fields. A meter at the outlet shows how much is shared."],
+  ],
+  cases: [4,6,3],
   faqs: [
-    {
-      q: "Do you provide flow meters for the mining industry in Chhindwara?",
-      a: "Yes, we offer specialized electromagnetic and vortex flow meters with robust linings designed to handle the abrasive slurries and dewatering processes common in Chhindwara’s coal mines.",
-    },
-    {
-      q: "What is the delivery time for industrial meters in Chhindwara?",
-      a: "We provide expedited shipping to Chhindwara and the surrounding Satpura region, ensuring your equipment arrives within a few business days.",
-    },
-    {
-      q: "Are your flow meters suitable for the textile industry in Chhindwara?",
-      a: "Absolutely. We provide high-precision flow meters with chemical-resistant materials (like SS316 and PTFE) ideal for measuring dyes and process water used in the region’s textile mills.",
-    },
+    ["Are your meters allowed inside underground mines?","We suggest metering at the surface, on the pump main. For use underground, ask us first, as special approvals apply."],
+    ["Which meter suits orange juice?","A magnetic meter works because juice conducts electricity. Thick concentrate suits an oval gear type."],
+    ["What is best for large irrigation pipes?","UF-1500 insertion meters."],
   ],
-};
+});

@@ -1,153 +1,41 @@
-import { Award, Settings, Globe, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
-import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
-import ultrasonicProductImg from "../../images/d1a.webp";
+import { cityPage } from "./_kit";
 
-export const sanquelimSeoData = {
+export const sanquelimSeoData = cityPage({
   city: "Sanquelim",
-  metaTitle: "Flow Meter Manufacturer & Suppliers in Sanquelim | IOTAFLOW",
-  metaKeywords: "Flow Meter Manufacturer in Sanquelim, Industrial Instrumentation Suppliers Sanquelim, Electromagnetic Flow Meter North Goa, Ultrasonic Flowmeter Sanquelim, NABL Calibration Sanquelim, IOTAFLOW Education & Industry",
-  metaDescription: "Flow meter manufacturer in Sanquelim: electromagnetic, ultrasonic & vortex meters, NABL calibrated, for Sanquelim’s educational institutions.",
-
-  // 🔹 HERO SLIDER
-  slides: [
-    {
-      img: slide1,
-      heading: "Industrial Flow Meter Installation in Sanquelim Technical Institutes and Manufacturing Facilities",
-      subHeading: "",
-      text: "Providing professional flow meter installation for the growing technical and industrial corridors of Sanquelim.",
-      alt: "Industrial Flow Meter Installation in Sanquelim Technical Institutes and Manufacturing Facilities",
-      title: "IOTAFLOW Industrial Instrumentation Sanquelim"
-    },
-    {
-      img: slide2,
-      heading: "Precision Electromagnetic Flow Meter for Sanquelim Municipal Water Systems and Industrial Waste Monitoring",
-      subHeading: "",
-      text: "High precision electromagnetic flow meters optimized for Sanquelim’s municipal water distribution and heavy-duty industrial monitoring.",
-      alt: "Precision Electromagnetic Flow Meter for Sanquelim Municipal Water Systems and Industrial Waste Monitoring",
-      title: "IOTAFLOW Electromagnetic Meter Sanquelim"
-    },
-    {
-      img: slide3,
-      heading: "NABL Traceable Calibration Services for Sanquelim Research and Production Units",
-      subHeading: "",
-      text: "Expert NABL traceable calibration services ensuring industrial accuracy across the Sanquelim and Bicholim manufacturing belts.",
-      alt: "NABL Traceable Calibration Services for Sanquelim Research and Production Units",
-      title: "IOTAFLOW Calibration Lab Sanquelim"
-    },
+  state: "Goa",
+  metaTitle: "Flowmeter Manufacturer & Supplier in Sanquelim | IOTAFLOW",
+  metaDescription: "Flowmeter manufacturer & supplier in Sanquelim (Sankhali) for the Podocem water plant, Honda and Pissurlem estates, and Sattari farms.",
+  metaKeywords: "flowmeter manufacturer in sanquelim, flowmeter supplier in sanquelim, flow meter sanquelim, sankhali flow meter, podocem water treatment flow meter, honda industrial estate flow meter, pissurlem flow meter, sattari water meter",
+  tagline: "Flow meters for Sanquelim's water treatment works, nearby estates and Sattari farms.",
+  hero: [
+    ["Treatment Plant Metering for Sanquelim","MF-PRO and multi-channel insertion meters for raw, clear and backwash water."],
+    ["Meters for Honda and Pissurlem Industrial Estates","Steam, air and effluent measurement."],
   ],
-
-  // 🔹 WHY RIGHT CHOICE (WITH ICONS)
-  featuresData: [
-    {
-      icon: Award,
-      title: "Years Of Experience",
-      description:
-        "With over 25+ years of expertise as a Flowmeter Manufacturer in Sanquelim, IOTAFLOW delivers deep technical knowledge in process instrumentation for industrial and educational sectors.",
-    },
-    {
-      icon: Settings,
-      title: "Customized Solutions",
-      description:
-        "We offer bespoke flow measurement solutions in Sanquelim, tailoring meter configurations to meet the specific requirements of both experimental labs and heavy machinery plants.",
-    },
-    {
-      icon: Globe,
-      title: "Worldwide Shipment",
-      description:
-        "From our specialized manufacturing hub, we ensure prompt and secure dispatch of high-quality flowmeters to both domestic and international clients in the Sanquelim region.",
-    },
-    {
-      icon: ThumbsUp,
-      title: "Client Satisfaction",
-      description:
-        "We are committed to serving the 'Educational and Industrial Center' of North Goa, including top technical institutes and local units, with zero-defect product delivery.",
-    },
-    {
-      icon: Users,
-      title: "Team Of Experts",
-      description:
-        "Our expert calibration engineers provide reliable on-site support, installation guidance, and technical consultation throughout the project lifecycle in Sanquelim.",
-    },
-    {
-      icon: ShieldCheck,
-      title: "Premium Quality Products",
-      description:
-        "Every flowmeter supplied in Sanquelim is ISO certified and undergoes strict quality checks to ensure precision, durability, and long-term operational stability.",
-    },
+  intro: [
+    "Sanquelim, locally Sankhali, sits on the Valvanti river where the plains meet the foothills of the Western Ghats. The Podocem treatment plant near the town supplies Bicholim and Sattari. The Honda and Pissurlem estates to the east have metal, chemical and packaging units, and cashew, areca and fruit farms cover the slopes beyond.",
+    "Orders for this side of Goa are packed at our New Delhi works and come with wiring and site notes in plain language.",
   ],
-
-  // 🔹 MAIN SEO CONTENT
-  seoContent: [
-    {
-      image: ultrasonicProductImg,
-      sections: [
-        {
-          title: "Flowmeter Manufacturer in Sanquelim",
-          paragraphs: [
-            "Iotaflow is a premier Flowmeter Manufacturer in Sanquelim, specializing in the design and production of high-precision measurement systems. Our facility engineers electromagnetic, ultrasonic, and vortex flowmeters that adhere to strict international quality standards. We ensure our partners in North Goa’s academic and industrial heart receive durable, high-efficacy products tailored to the specific thermal and mechanical demands of the manufacturing sector.",
-          ],
-        },
-        {
-          title: "Industrial Flowmeter Supplier in Sanquelim",
-          paragraphs: [
-            "As a leading Industrial Flowmeter Supplier in Sanquelim, we provide the technical reliability that modern industry demands. Our extensive inventory serves the critical needs of Sanquelim’s technical workshops, mineral-based factories, and local utility setups. From the academic hubs to the surrounding industrial estates, we act as a trusted partner, ensuring every facility is meticulously equipped with instruments that offer uncompromising safety.",
-          ],
-        },
-        {
-          title: "NABL Traceable Calibration in Sanquelim",
-          paragraphs: [
-            "Precision and regulatory compliance are at the core of our operations. We offer NABL Traceable Calibration in Sanquelim, providing local laboratories and engineering departments with a robust verification service designed for high-standard accuracy. Each calibration is performed by expert engineers to ensure uncompromised precision in measurement, making our services a perfect addition to any technical or industrial facility in the Sanquelim region.",
-          ],
-        }
-      ],
-    },
+  users: "The advice here is for treatment plant contractors, estate factories, farm owners with lift irrigation and local fabricators.",
+  focus: [
+    "Inside a Water Treatment Plant",
+    "A plant needs four numbers: raw water in, clear water out, backwash used and sludge drained. The gap between them is the plant loss, and it is often larger than people think.",
+    "Rivers here rise quickly in the monsoon. Magnetic meters keep their accuracy when raw water turns brown, while mechanical meters choke.",
   ],
-
-  // 🔹 PRODUCT CATEGORIES
-  categoriesData: [
-    {
-      title: "Electromagnetic Flowmeters",
-      desc: "Highly accurate solutions for Sanquelim's municipal water distribution and heavy-duty industrial monitoring.",
-    },
-    {
-      title: "Ultrasonic Flowmeters",
-      desc: "Expert solutions for technical workshops and experimental labs across North Goa.",
-    },
-    {
-      title: "Vortex & Turbine Flowmeters",
-      desc: "Reliable thermal mass and vortex meters designed for Sanquelim's mineral-based industrial and machinery production.",
-    },
-    {
-      title: "Thermal Mass Flowmeters",
-      desc: "Precision gas measurement systems for advanced research setups in the Sanquelim region.",
-    },
+  areasIntro: "These sites near Sanquelim use flow meters most.",
+  areas: [
+    ["Podocem treatment works","Drinking water for two talukas","Raw, clear and backwash water",["mf","insertion"]],
+    ["Honda estate","Metal, engineering","Cooling water, compressed air",["mf","schmidt"]],
+    ["Pissurlem estate","Chemicals, packaging","Steam, effluent",["vortex","mf"]],
+    ["Sattari farms","Cashew, areca, fruit","Lift irrigation, pond filling",["mf","robust"]],
   ],
-
-  // 🔹 INSTRUMENTATION
-  instrumentation: {
-    heading: "Industrial Instrumentation Suppliers in Sanquelim",
-    paragraphs: [
-      "Accurate measurement is critical for industrial productivity, safety, and operational efficiency. Our flowmeters in Sanquelim are engineered to deliver consistent accuracy, long-term stability, and dependable performance even in demanding environments like mining machinery or university research labs.",
-      "Beyond manufacturing, we are recognized as one of the most reliable Industrial Instrumentation Suppliers in Sanquelim. From automated lab setups to monitoring systems in municipal water works, we provide technically advanced and durable instrumentation solutions that seamlessly integrate into modern industrial processes.",
-      "Our solutions help organizations across Sanquelim minimize downtime, improve resource control, and maintain strict quality compliance standards."
-    ],
-  },
-
-  // 🔹 FAQs
+  rules: [
+    ["GSPCB consent","Factories at Honda and Pissurlem discharge close to rivers used for drinking water, so the Goa State Pollution Control Board watches effluent volume and quality closely."],
+    ["Flood-season readings","Keep the display above flood level. A remote-mounted transmitter allows this while the sensor stays in the pit."],
+  ],
+  cases: [3,1,4],
   faqs: [
-    {
-      q: "Do you provide on-site calibration in Sanquelim?",
-      a: "Yes, our expert engineers provide NABL-traceable on-site calibration services for the industrial units and technical labs located within Sanquelim and its surrounding areas.",
-    },
-    {
-      q: "What is the delivery time for flowmeters in Sanquelim?",
-      a: "We offer expedited shipping to Sanquelim, ensuring delivery within a few business days depending on the specific customization and regional logistics.",
-    },
-    {
-      q: "Can your flowmeters be used for high-precision laboratory testing?",
-      a: "Absolutely. We provide specialized flowmeters with enhanced sensitivity and low-flow measurement capabilities specifically designed for Sanquelim’s technical and research institutions.",
-    },
+    ["Can the display be away from a flooded pit?","Yes. The remote version puts the display on a wall and the sensor in the chamber."],
+    ["Which meter is right for filter backwash?","A full-bore MF-PRO, since backwash is short, fast and dirty."],
+    ["Do you supply meters for lift irrigation?","Yes. MF-PRO and Robust ultrasonic meters suit pump delivery lines."],
   ],
-};
+});
