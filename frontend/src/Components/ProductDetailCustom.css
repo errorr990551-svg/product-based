@@ -28,3 +28,8 @@ div.main-image-wrapper img {
   border: none !important;
   box-shadow: none !important;
 }
+
+/* Icons next to long texts kept getting squashed on phones */
+.product-detail-right .Icon {
+  max-width: none;
+}

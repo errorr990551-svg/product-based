@@ -1,285 +1,76 @@
-// import React, { useEffect, useState } from "react";
-// import api from "../../services/api";
-
-// const HomePopupForm = () => {
-//   // 1. Internal State for visibility
-//   const [isOpen, setIsOpen] = useState(false);
-  
-//   // 2. Form State
-//   const [formData, setFormData] = useState({
-//     name: "",
-//     email: "",
-//     phone: "",
-//     company: "",
-//     message: "",
-//   });
-//   const [loading, setLoading] = useState(false);
-//   const [success, setSuccess] = useState("");
-//   const [error, setError] = useState("");
-
-//   // 3. Effect to open popup automatically on load (Once per session/refresh)
-//   useEffect(() => {
-//     // Check if we have already shown it this session if you wanted to persist across reloads, 
-//     // but per your request "till website is reload", simple state is sufficient.
-//     const timer = setTimeout(() => {
-//       setIsOpen(true);
-//     }, 1500);
-
-//     return () => clearTimeout(timer);
-//   }, []);
-
-//   // 4. Lock body scroll when popup is open
-//   useEffect(() => {
-//     if (isOpen) {
-//       document.body.style.overflow = "hidden";
-//     } else {
-//       document.body.style.overflow = "auto";
-//     }
-//     return () => (document.body.style.overflow = "auto");
-//   }, [isOpen]);
-
-//   // Handler to close the popup
-//   const onClose = () => {
-//     setIsOpen(false);
-//   };
-
-//   // If closed, return null so it doesn't affect the DOM/Layout at all
-//   if (!isOpen) return null;
-
-//   const handleChange = (e) => {
-//     setFormData({ ...formData, [e.target.name]: e.target.value });
-//   };
-
-//   const handleSubmit = async (e) => {
-//     e.preventDefault();
-//     setLoading(true);
-//     setError("");
-//     setSuccess("");
-
-//     try {
-//       await api.post("/contact", formData);
-//       setSuccess("Message sent successfully!");
-//       setFormData({ name: "", email: "", phone: "", company: "", message: "" });
-      
-//       // Close automatically after success
-//       setTimeout(() => {
-//         onClose();
-//         setSuccess("");
-//       }, 1500);
-//     } catch (err) {
-//       console.error(err);
-//       setError("Failed to send message. Please try again.");
-//     } finally {
-//       setLoading(false);
-//     }
-//   };
-
-//   const inputClasses = "tw-w-full tw-rounded-lg tw-border tw-border-gray-300 tw-bg-white tw-px-4 tw-py-3 tw-text-black tw-outline-none focus:tw-border-[#ffd700] focus:tw-ring-1 focus:tw-ring-[#ffd700] tw-transition-all placeholder:tw-text-gray-400";
-
-//   return (
-//     <div
-//       className="tw-fixed tw-inset-0 tw-z-[9999] tw-flex tw-items-center tw-justify-center tw-bg-black/60 tw-backdrop-blur-sm tw-p-4"
-//       onClick={onClose}
-//     >
-//       <div
-//         className="tw-relative tw-w-full tw-max-w-3xl tw-bg-white tw-rounded-xl tw-p-8 md:tw-p-12 tw-shadow-2xl tw-animate-fade-in-up"
-//         onClick={(e) => e.stopPropagation()}
-//       >
-//         {/* Close Button */}
-//         <button
-//           onClick={onClose}
-//           className="tw-absolute tw-right-4 tw-top-4 tw-text-gray-400 hover:tw-text-black tw-transition-colors tw-text-3xl tw-leading-none"
-//           aria-label="Close"
-//         >
-//           &times;
-//         </button>
-
-//         {/* Header */}
-//         <div className="tw-mb-8">
-//           <h2 className="tw-text-3xl md:tw-text-4xl tw-font-bold tw-text-black tw-mb-2">
-//             Drop in your details below
-//           </h2>
-//           <p className="tw-text-gray-600 tw-text-lg">
-//             Let our experts take over from here!
-//           </p>
-//         </div>
-
-//         {/* Status Messages */}
-//         {success && (
-//           <div className="tw-mb-6 tw-p-4 tw-bg-green-50 tw-border tw-border-green-200 tw-text-green-700 tw-rounded-lg tw-font-medium tw-text-center">
-//             {success}
-//           </div>
-//         )}
-//         {error && (
-//           <div className="tw-mb-6 tw-p-4 tw-bg-red-50 tw-border tw-border-red-200 tw-text-red-600 tw-rounded-lg tw-font-medium tw-text-center">
-//             {error}
-//           </div>
-//         )}
-
-//         {/* Form */}
-//         <form className="tw-space-y-6" onSubmit={handleSubmit}>
-//           <div className="tw-grid tw-grid-cols-1 md:tw-grid-cols-2 tw-gap-6">
-//             <input
-//               name="name"
-//               value={formData.name}
-//               onChange={handleChange}
-//               placeholder="Name"
-//               required
-//               className={inputClasses}
-//             />
-//             <input
-//               name="email"
-//               type="email"
-//               value={formData.email}
-//               onChange={handleChange}
-//               placeholder="Email"
-//               required
-//               className={inputClasses}
-//             />
-//             <input
-//               name="phone"
-//               type="tel"
-//               value={formData.phone}
-//               onChange={handleChange}
-//               placeholder="Phone Number"
-//               required
-//               className={inputClasses}
-//             />
-//             <input
-//               name="company"
-//               value={formData.company}
-//               onChange={handleChange}
-//               placeholder="Company"
-//               className={inputClasses}
-//             />
-//           </div>
-
-//           <textarea
-//             name="message"
-//             value={formData.message}
-//             onChange={handleChange}
-//             placeholder="Message"
-//             rows="4"
-//             className={`${inputClasses} tw-resize-none`}
-//             required
-//           />
-
-//           <button
-//             type="submit"
-//             disabled={loading}
-//             className="tw-w-full tw-rounded-lg tw-bg-[#ffd700] tw-py-4 tw-font-bold tw-text-black tw-uppercase tw-tracking-wider tw-shadow-md hover:tw-bg-yellow-400 hover:tw-shadow-lg tw-transition-all tw-transform active:tw-scale-[0.99] disabled:tw-opacity-60 disabled:tw-cursor-not-allowed"
-//           >
-//             {loading ? "Sending..." : "SEND MESSAGE"}
-//           </button>
-//         </form>
-//       </div>
-//     </div>
-//   );
-// };
-
-// export default HomePopupForm;
-
-
-
-import React, { useEffect } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import ReactDOM from "react-dom";
 import api from "../../services/api";
-import { useState } from "react";
-import { usePopup } from "../../context/PopupContext";
+import { isTyping, usePopup } from "../../context/PopupContext";
 import trackEvent from "../../utils/trackEvent";
+import { cleanPhone, isValidPhone, PHONE_ERROR } from "../../utils/phone";
+import { formErrorText } from "../../utils/formError";
+import useScrollLock from "../../utils/useScrollLock";
+import ThankYou from "../common/ThankYou";
+
+const EMPTY_FORM = { name: "", email: "", phone: "", location: "", company: "", message: "" };
+
+const inputClass = "tw-w-full tw-rounded-lg tw-border tw-px-4 tw-py-2.5 md:tw-py-3";
+// On phones Location and Company share a row, so the whole form fits on the screen
+const wideClass = `${inputClass} tw-col-span-2 md:tw-col-span-1`;
 
 const HomePopupForm = ({ isOpen, onClose, purpose }) => {
-  const { revealContactDetails } = usePopup();
-  const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    phone: "",
-    location: "",
-    company: "",
-    message: "",
-  });
+  const { revealContactDetails, markSubmitted } = usePopup();
+  const [formData, setFormData] = useState(EMPTY_FORM);
   const [loading, setLoading] = useState(false);
-  const [success, setSuccess] = useState("");
+  const [sentName, setSentName] = useState(null); // null until the form was sent
   const [error, setError] = useState("");
+  const wasTyping = useRef(false);
+  const isReveal = purpose === "reveal_contact";
 
-  // Lock scroll ONLY when popup is open
+  useScrollLock(isOpen);
+
+  const close = () => {
+    onClose();
+    setSentName(null);
+    setError("");
+  };
+
+  const closeRef = useRef(close);
+  closeRef.current = close;
   useEffect(() => {
-    if (isOpen) {
-      document.body.style.overflow = "hidden";
-    }
-    return () => {
-      document.body.style.overflow = "auto";
-    };
+    if (!isOpen) return undefined;
+    const onKeyDown = (e) => e.key === "Escape" && closeRef.current();
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
   }, [isOpen]);
 
   if (!isOpen) return null;
 
   const handleChange = (e) => {
-    let { name, value } = e.target;
-    // Accept autofilled or pasted numbers like "+91 99106 93866" or "099106 93866"
-    if (name === "phone") {
-      value = value.replace(/\D/g, "");
-      if (value.length > 10 && /^(91|0)/.test(value)) value = value.slice(-10);
-      value = value.slice(0, 10);
-    }
-    setFormData({ ...formData, [name]: value });
+    const { name, value } = e.target;
+    setFormData({ ...formData, [name]: name === "phone" ? cleanPhone(value) : value });
   };
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    setLoading(true);
     setError("");
-    setSuccess("");
 
-    if (formData.phone.length !== 10) {
-      setError("Please enter a valid 10-digit phone number.");
-      setLoading(false);
+    if (!isValidPhone(formData.phone)) {
+      setError(PHONE_ERROR);
       return;
     }
 
+    setLoading(true);
     try {
-      const response = await api.post("/contact", formData);
-      
-      if (response.data && response.data.success) {
-        setSuccess(response.data.message || "Message sent successfully!");
-        trackEvent("generate_lead", { form_name: "popup", popup_purpose: purpose });
-        if (purpose === "reveal_contact") {
-          revealContactDetails();
-        }
-        setFormData({
-          name: "",
-          email: "",
-          phone: "",
-          location: "",
-          company: "",
-          message: "",
-        });
-
-        setTimeout(() => {
-          onClose();
-          setSuccess("");
-        }, 500);
-      } else {
-        setError(
-          (response.data && response.data.message) ||
-          "Failed to send message. Please try again."
-        );
+      const { data } = await api.post("/contact", formData);
+      if (!data?.success) {
+        setError(data?.message || "Failed to send message. Please try again.");
+        return;
       }
+      trackEvent("generate_lead", { form_name: "popup", popup_purpose: purpose });
+      markSubmitted();
+      if (isReveal) revealContactDetails();
+      setSentName(formData.name);
+      setFormData(EMPTY_FORM);
     } catch (err) {
       console.error("Submission error:", err);
-      
-      // Handle specific error types
-      if (err.code === "ECONNABORTED") {
-        setError("Request timed out. Please check your connection and try again.");
-      } else if (err.response?.data?.message) {
-        setError(err.response.data.message);
-      } else if (err.message?.includes("timeout")) {
-        setError("Request timed out. Please check your connection and try again.");
-      } else if (!err.response) {
-        setError("Network error. Please check your internet connection.");
-      } else {
-        setError("Failed to send message. Please try again.");
-      }
+      setError(formErrorText(err));
     } finally {
       setLoading(false);
     }
@@ -287,112 +78,135 @@ const HomePopupForm = ({ isOpen, onClose, purpose }) => {
 
   const popupContent = (
     <div
-      className="tw-fixed tw-inset-0 tw-z-[9999] tw-flex tw-items-start md:tw-items-center tw-justify-center tw-bg-black/60 tw-backdrop-blur-sm tw-p-4 tw-overflow-y-auto"
-      onClick={onClose}
+      role="dialog"
+      aria-modal="true"
+      aria-label="Enquiry form"
+      className="tw-fixed tw-inset-0 tw-z-[9999] tw-flex tw-bg-black/70 tw-p-3 md:tw-p-4 tw-overflow-y-auto tw-overscroll-contain"
+      // A tap outside closes the popup, unless it only puts the phone keyboard away
+      onPointerDown={() => {
+        wasTyping.current = isTyping();
+      }}
+      onClick={(e) => {
+        if (e.target === e.currentTarget && !wasTyping.current) close();
+      }}
     >
-      <div
-        className="tw-relative tw-w-full tw-max-w-3xl tw-bg-white tw-rounded-xl tw-p-6 md:tw-p-12 tw-shadow-2xl tw-my-8 md:tw-my-0"
-        onClick={(e) => e.stopPropagation()}
-      >
+      {/* m-auto centres the card, but keeps its top reachable when it is taller than the screen */}
+      <div className="tw-relative tw-m-auto tw-w-full tw-max-w-3xl tw-bg-white tw-rounded-xl tw-p-4 md:tw-p-12 tw-shadow-2xl">
         <button
-          onClick={onClose}
-          className="tw-absolute tw-right-4 tw-top-4 tw-text-gray-400 hover:tw-text-black tw-text-3xl"
+          type="button"
+          onClick={close}
+          aria-label="Close"
+          className="tw-absolute tw-right-1 tw-top-1 md:tw-right-3 md:tw-top-3 tw-flex tw-h-11 tw-w-11 tw-items-center tw-justify-center tw-border-0 tw-bg-transparent tw-p-0 tw-leading-none tw-text-gray-500 hover:tw-text-black tw-text-3xl"
         >
           &times;
         </button>
 
-        <div className="tw-mb-6 md:tw-mb-8">
-          <h2 className="tw-text-2xl md:tw-text-4xl tw-font-bold tw-text-black tw-mb-2">
-            {purpose === "reveal_contact" ? "Fill details to get email & phone number" : "Drop in your details below"}
-          </h2>
-          <p className="tw-text-gray-600 tw-text-base md:tw-text-lg">
-            {purpose === "reveal_contact" ? "Please fill the form to reveal our contact details." : "Let our experts take over from here!"}
-          </p>
-        </div>
-
-        {success && (
-          <div className="tw-mb-6 tw-p-4 tw-bg-green-50 tw-text-green-700 tw-rounded-lg tw-text-center">
-            {success}
-          </div>
-        )}
-        {error && (
-          <div className="tw-mb-6 tw-p-4 tw-bg-red-50 tw-text-red-600 tw-rounded-lg tw-text-center">
-            {error}
-          </div>
-        )}
-
-        <form className="tw-space-y-4 md:tw-space-y-6" onSubmit={handleSubmit}>
-          <div className="tw-grid tw-grid-cols-1 md:tw-grid-cols-2 tw-gap-4 md:tw-gap-6">
-            <input
-              name="name"
-              value={formData.name}
-              onChange={handleChange}
-              placeholder="Name"
-              required
-              className="tw-w-full tw-rounded-lg tw-border tw-px-4 tw-py-3"
-            />
-            <input
-              name="email"
-              type="email"
-              value={formData.email}
-              onChange={handleChange}
-              placeholder="Email"
-              required
-              className="tw-w-full tw-rounded-lg tw-border tw-px-4 tw-py-3"
-            />
-            <input
-              name="phone"
-              type="tel"
-              value={formData.phone}
-              onChange={handleChange}
-              placeholder="Phone Number"
-              required
-              minLength="10"
-              inputMode="numeric"
-              autoComplete="tel-national"
-              pattern="[0-9]{10}"
-              title="Please enter a 10-digit phone number"
-              className="tw-w-full tw-rounded-lg tw-border tw-px-4 tw-py-3"
-            />
-            <input
-              name="location"
-              value={formData.location}
-              onChange={handleChange}
-              placeholder="Location"
-              className="tw-w-full tw-rounded-lg tw-border tw-px-4 tw-py-3"
-            />
-            <input
-              name="company"
-              value={formData.company}
-              onChange={handleChange}
-              placeholder="Company"
-              className="tw-w-full tw-rounded-lg tw-border tw-px-4 tw-py-3"
-            />
-          </div>
-
-          <textarea
-            name="message"
-            value={formData.message}
-            onChange={handleChange}
-            placeholder="Message"
-            rows="4"
-            required
-            className="tw-w-full tw-rounded-lg tw-border tw-px-4 tw-py-3"
+        {sentName !== null ? (
+          <ThankYou
+            name={sentName}
+            text={
+              isReveal
+                ? "Our team will get back to you shortly. Our contact details are now shown on the website."
+                : undefined
+            }
+            onClose={close}
           />
+        ) : (
+          <>
+            <div className="tw-mb-3 md:tw-mb-8 tw-pr-10">
+              <h2 className="tw-text-xl md:tw-text-4xl tw-font-bold tw-text-black tw-mb-1 md:tw-mb-2">
+                {isReveal ? "Fill details to get email & phone number" : "Drop in your details below"}
+              </h2>
+              <p className="tw-text-gray-600 tw-text-sm md:tw-text-lg tw-mb-0">
+                {isReveal ? "Please fill the form to reveal our contact details." : "Let our experts take over from here!"}
+              </p>
+            </div>
 
-          <button
-            type="submit"
-            disabled={loading}
-            className="tw-w-full tw-rounded-lg tw-bg-[#ffd700] tw-py-4 tw-font-bold"
-          >
-            {loading ? "Sending..." : "SEND MESSAGE"}
-          </button>
-        </form>
+            <form className="tw-space-y-2.5 md:tw-space-y-6" onSubmit={handleSubmit}>
+              <div className="tw-grid tw-grid-cols-2 tw-gap-2.5 md:tw-gap-6">
+                <input
+                  name="name"
+                  value={formData.name}
+                  onChange={handleChange}
+                  placeholder="Name"
+                  aria-label="Name"
+                  autoComplete="name"
+                  required
+                  className={wideClass}
+                />
+                <input
+                  name="email"
+                  type="email"
+                  value={formData.email}
+                  onChange={handleChange}
+                  placeholder="Email"
+                  aria-label="Email"
+                  autoComplete="email"
+                  required
+                  className={wideClass}
+                />
+                <input
+                  name="phone"
+                  type="tel"
+                  value={formData.phone}
+                  onChange={handleChange}
+                  placeholder="Phone Number"
+                  aria-label="Phone Number"
+                  autoComplete="tel"
+                  required
+                  className={wideClass}
+                />
+                <input
+                  name="location"
+                  value={formData.location}
+                  onChange={handleChange}
+                  placeholder="Location"
+                  aria-label="Location"
+                  autoComplete="address-level2"
+                  className={inputClass}
+                />
+                <input
+                  name="company"
+                  value={formData.company}
+                  onChange={handleChange}
+                  placeholder="Company"
+                  aria-label="Company"
+                  autoComplete="organization"
+                  className={inputClass}
+                />
+              </div>
+
+              <textarea
+                name="message"
+                value={formData.message}
+                onChange={handleChange}
+                placeholder="Message"
+                aria-label="Message"
+                required
+                className={`${inputClass} tw-block tw-h-20 md:tw-h-32`}
+              />
+
+              {/* Next to the button, so it is seen where the visitor just tapped */}
+              {error && (
+                <div role="alert" className="tw-p-3 tw-bg-red-50 tw-text-red-600 tw-rounded-lg tw-text-center">
+                  {error}
+                </div>
+              )}
+
+              <button
+                type="submit"
+                disabled={loading}
+                className="tw-w-full tw-rounded-lg tw-border-0 tw-bg-[#ffd700] tw-py-3 md:tw-py-4 tw-font-bold tw-text-black"
+              >
+                {loading ? "Sending..." : "SEND MESSAGE"}
+              </button>
+            </form>
+          </>
+        )}
       </div>
     </div>
   );
 
-  // 🔥 PORTAL (KEY FIX)
   return ReactDOM.createPortal(popupContent, document.body);
 };
 

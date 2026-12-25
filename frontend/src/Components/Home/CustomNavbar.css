@@ -53,8 +53,14 @@
 }
 
 /* Logo */
+.nav-logo {
+  flex-shrink: 0; /* never squash the logo */
+}
+
 .nav-logo img {
   height: 50px;
+  width: auto;
+  max-width: none;
   cursor: pointer;
 }
 
@@ -64,7 +70,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 70px;
+  gap: clamp(14px, 18vw - 166px, 70px); /* 14px on a 1000px screen, 70px (as before) from 1311px */
   padding: 0 20px;
   
   /* FIX: Ensure the menu itself doesn't have borders */
@@ -147,7 +153,7 @@
 }
 
 /* Desktop-only hover for all dropdowns */
-@media (min-width: 769px) {
+@media (min-width: 993px) {
   .mobile-arrow {
     display: none !important;
   }
@@ -411,6 +417,7 @@
   height: 45px;
   cursor: pointer;
   border-radius: 4px;
+  white-space: nowrap;
   transition: all 0.3s ease;
 }
 
@@ -467,9 +474,23 @@
 .hamburger {
   display: none;
   flex-direction: column;
+  justify-content: center;
   gap: 5px;
+  /* 45x45 px to tap; the negative margin keeps the lines where they were */
+  padding: 10px;
+  margin-right: -10px;
+  height: 45px;
+  background: none;
+  border: none;
   cursor: pointer;
   z-index: 10000;
+}
+
+.nav-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 9998;
 }
 
 .hamburger span {
@@ -496,27 +517,8 @@
    4. MOBILE & RESPONSIVE STYLES
    ========================================= */
 
-/* --- TABLET (768px - 992px) --- */
-@media (max-width: 992px) and (min-width: 769px) {
-  .nav-menu {
-    gap: 20px;
-  }
-  
-  .nav-item {
-    font-size: 14px;
-  }
-  
-  .products-grid {
-    grid-template-columns: 250px 1fr;
-  }
-  
-  .product-items {
-    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-  }
-}
-
-/* --- MOBILE (< 768px) --- */
-@media (max-width: 768px) {
+/* --- PHONES AND TABLETS: the full menu needs more than 992px next to the logo --- */
+@media (max-width: 992px) {
   .top-bar {
     padding: 8px 15px;
     font-size: 12px;
@@ -561,23 +563,37 @@
     position: fixed;
     top: 0;
     right: -100%;
+    visibility: hidden; /* closed: not reachable with the keyboard */
     height: 100vh;
+    height: 100dvh; /* without the part behind the phone's address bar */
     width: 85%;
     max-width: 350px;
     background: white;
     flex-direction: column;
     align-items: stretch;
-    padding: 80px 0 20px 0;
+    padding: 0 0 20px 0;
     gap: 0;
     box-shadow: -4px 0 10px rgba(0, 0, 0, 0.1);
-    transition: right 0.3s ease;
+    transition: right 0.3s ease, visibility 0.3s;
     overflow-y: auto;
+    overscroll-behavior: contain;
     z-index: 9999;
     border: none !important;
   }
 
+  /* white strip behind the X, so the list does not scroll through it */
+  .nav-menu::before {
+    content: "";
+    position: sticky;
+    top: 0;
+    flex: 0 0 70px;
+    background: white;
+    z-index: 1;
+  }
+
   .nav-menu.open {
     right: 0;
+    visibility: visible;
   }
 
   .nav-menu > .nav-item,
@@ -598,6 +614,11 @@
     user-select: none;
   }
   
+  /* the label inside has the padding already */
+  .nav-menu > .dropdown {
+    padding: 0;
+  }
+
   .nav-menu .dropdown > .nav-link {
     width: 100%;
     display: block;
@@ -741,20 +762,19 @@
     display: none;
   }
 
-  .product-card {
-    padding: 15px 20px !important;
-    border-radius: 0 !important;
-    border: none !important;
-    border-bottom: 1px solid #e0e0e0 !important;
-    background: white !important;
-    margin: 0 !important;
-    height: auto !important;
-    align-items: center; 
+  .nav-menu .product-card {
+    width: 100%; /* ProductCard.css gives this class name 500px */
+    padding: 15px 20px;
+    border: none;
+    border-bottom: 1px solid #e0e0e0;
+    border-radius: 0;
+    background: white;
+    align-items: center;
   }
 
-  .product-card:hover {
+  .nav-menu .product-card:hover {
     transform: none;
-    background: #f5f5f5 !important;
+    background: #f5f5f5;
   }
 
   .product-icon {
@@ -771,6 +791,25 @@
   .product-info h5 {
     font-size: 13px !important;
     line-height: 1.4;
+  }
+}
+
+/* The home page cards ("Leave your UTILITIES...") share this class name */
+@media (max-width: 768px) {
+  .product-card {
+    padding: 15px 20px !important;
+    border-radius: 0 !important;
+    border: none !important;
+    border-bottom: 1px solid #e0e0e0 !important;
+    background: white !important;
+    margin: 0 !important;
+    height: auto !important;
+    align-items: center; 
+  }
+
+  .product-card:hover {
+    transform: none;
+    background: #f5f5f5 !important;
   }
 }
 
@@ -808,7 +847,9 @@ body {
   cursor: pointer;
   font-size: 14px;
   font-weight: 600;
-  padding: 0;
+  /* taller to tap; the negative margin keeps the bar as high as before */
+  padding: 12px 10px;
+  margin: -12px -10px;
   transition: color 0.2s ease, text-decoration 0.2s ease;
   font-family: inherit;
   display: inline-flex;

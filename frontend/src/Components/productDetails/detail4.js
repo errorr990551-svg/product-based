@@ -247,7 +247,7 @@ Clamp‑on Ultrasonic Flow Meter available in 1‑Track, 2‑Track & 4‑Track m
                 </span>
 Easy install, no pipe cutting.</li>
 
-              <li className="tw-flex tw-items-center tw-gap-2 tw-mt-2"> 
+              <li className="tw-flex tw-flex-wrap tw-items-center tw-gap-2 tw-mt-2"> 
                 <span>
                   <img
                     src={iot}

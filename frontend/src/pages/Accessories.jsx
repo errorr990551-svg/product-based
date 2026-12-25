@@ -80,7 +80,7 @@ const accessoriesData = [
     description: (
       <>
         <div className="tw-mb-6">
-          <h4 className="tw-font-bold tw-text-black-800 tw-mb-2">Model: FI-106 Series – Flow Indicator Totalizers</h4>
+          <h3 className="h4 fw-bold tw-text-black-800 tw-mb-2">Model: FI-106 Series – Flow Indicator Totalizers</h3>
           <p className="tw-mb-2">
             Remote Display Units are designed for clear, panel-mounted indication of flow rate and total flow for field-installed flow meters, making them ideal for Indian industrial sites where the meter is installed at a height, in a hazardous zone, or in difficult-to-access locations. Compatible with RPD, Turbine, Electromagnetic, Ultrasonic, and other inline meters, these units accept 0–20 mA, 4–20 mA, and voltage (1–5 V / 0–5 V) signals with linear or square-root extraction.
           </p>
@@ -92,7 +92,7 @@ const accessoriesData = [
           </p>
         </div>
         <div>
-          <h4 className="tw-font-bold tw-text-black-800 tw-mb-2">Model: FI-108 Series (Data Logger Models)</h4>
+          <h3 className="h4 fw-bold tw-text-black-800 tw-mb-2">Model: FI-108 Series (Data Logger Models)</h3>
           <p className="tw-mb-2">
             IOTAFLOW FI-108 Series Remote Display Data Loggers provide local indication and long-term data storage for flow meters installed in industrial pipelines. Available in 1/2/3/4/8-channel configurations, the FI-108 accepts universal input signals and logs up to 180 days of data at one-minute intervals, making it suitable for utilities, oil lines, water networks, and process plants requiring dependable historical records.
           </p>
@@ -192,9 +192,9 @@ const AccessoryItem = ({ item, isReversed }) => {
 
       {/* Content Side */}
       <div className="tw-w-full md:tw-w-1/2 tw-text-left">
-        <h3 className="tw-text-xl md:tw-text-2xl lg:tw-text-3xl tw-font-bold tw-text-gray-900 tw-mb-4 md:tw-mb-6">
+        <h2 className="tw-text-xl md:tw-text-2xl lg:tw-text-3xl tw-font-bold tw-text-gray-900 tw-mb-4 md:tw-mb-6">
           {item.title}
-        </h3>
+        </h2>
         
         <div className="tw-text-sm md:tw-text-base tw-text-gray-600 tw-leading-relaxed tw-mb-6 md:tw-mb-8">
           {item.description}
@@ -238,9 +238,9 @@ function Accessories() {
             Flow Meter Accessories – The Complete Ecosystem for Reliable Flow Measurement
           </h1>
           <div className="tw-mt-4 md:tw-mt-6 tw-space-y-4">
-            <h3 className="tw-text-lg md:tw-text-xl tw-font-bold tw-text-[#ffd700] tw-tracking-wide">
+            <h2 className="tw-text-lg md:tw-text-xl tw-font-bold tw-text-[#ffd700] tw-tracking-wide">
               Beyond Flow Meters — Building a Complete Measurement System
-            </h3>
+            </h2>
             <p className="tw-text-base md:tw-text-lg tw-text-gray-600 tw-leading-relaxed">
               Flow meters perform best when installed with the right accessories. IOTAFLOW ensures that every meter you deploy runs at peak efficiency, stays protected, and remains compliant. From filtration to telemetry, every accessory in our catalog is built to keep your operations precise, compliant, and maintenance-free.
             </p>

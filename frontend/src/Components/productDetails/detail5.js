@@ -244,7 +244,7 @@ Micronics PF333 portable ultrasonic flow meter with clamp-on sensors, ±0.5% acc
                 </span>
 Non-invasive, data-logging, and available in India via IOTAFLOW.</li>
 
-              <li className="tw-flex tw-items-center tw-gap-2 tw-mt-2"> 
+              <li className="tw-flex tw-flex-wrap tw-items-center tw-gap-2 tw-mt-2"> 
                 <span>
                   <img
                     src={ce}

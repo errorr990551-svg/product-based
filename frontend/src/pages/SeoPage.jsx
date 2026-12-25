@@ -610,6 +610,7 @@ function IndustrialAreasSeo({ areas, intro, cityName }) {
     <section className="tw-py-16 tw-bg-gray-50">
       <Container>
         <SectionHeading sub={intro}>Industrial Areas We Supply Flow Meters to in {cityName}</SectionHeading>
+        <SwipeHint />
         <div className="tw-overflow-x-auto">
           <table className="tw-w-full tw-bg-white tw-border tw-border-gray-200 tw-text-left tw-text-sm md:tw-text-base">
             <thead className="tw-bg-black tw-text-white">
@@ -653,6 +654,11 @@ function guideRows(areas) {
   return rows.length >= 4 ? rows : FLUID_GUIDE;
 }
 
+// The last column of the wide tables is off the screen on phones
+const SwipeHint = () => (
+  <p className="tw-mb-2 tw-text-right tw-text-sm tw-text-gray-500 sm:tw-hidden">Swipe to see more →</p>
+);
+
 const GUIDE_INTRO = [
   (c) => `Not sure which flowmeter your ${c} plant needs? Start from the fluid you want to measure. Every model below is in the IOTAFLOW range, and each link opens its full specifications.`,
   (c) => `The fluids below are the ones ${c} users most often ask us to measure. Pick your fluid to see the meter type and model that suits it.`,
@@ -667,6 +673,7 @@ function FluidGuideSeo({ cityName, areas }) {
         <SectionHeading sub={GUIDE_INTRO[cityHash(cityName) % GUIDE_INTRO.length](cityName)}>
           Flow Meter Selection Guide for {cityName} Plants
         </SectionHeading>
+        <SwipeHint />
         <div className="tw-overflow-x-auto">
           <table className="tw-w-full tw-border tw-border-gray-200 tw-text-left tw-text-sm md:tw-text-base">
             <thead className="tw-bg-[#ffcc00] tw-text-black">

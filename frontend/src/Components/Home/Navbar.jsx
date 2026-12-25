@@ -1,10 +1,11 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { NavLink, Link } from "react-router-dom";
 import "./CustomNavbar.css";
 import Logo from "../../images/Iotaf logo full.webp";
 import icon from "../../images/greater.webp";
 import GaugeIcon from "../../images/clockIconn.webp";
 import { usePopup } from "../../context/PopupContext";
+import useScrollLock from "../../utils/useScrollLock";
 
 function CustomNavbar() {
   const { contactDetailsRevealed, openPopup } = usePopup();
@@ -13,6 +14,17 @@ function CustomNavbar() {
   const [productDropdownOpen, setProductDropdownOpen] = useState(false);
   const [aboutDropdownOpen, setAboutDropdownOpen] = useState(false);
   const [resourcesDropdownOpen, setResourcesDropdownOpen] = useState(false);
+
+  useScrollLock(menuOpen);
+
+  // Turning a tablet sideways switches to the desktop menu: release the page then
+  useEffect(() => {
+    if (!menuOpen) return undefined;
+    const desktop = window.matchMedia("(min-width: 993px)");
+    const onChange = () => desktop.matches && setMenuOpen(false);
+    desktop.addEventListener("change", onChange);
+    return () => desktop.removeEventListener("change", onChange);
+  }, [menuOpen]);
 
   const toggleMenu = () => {
     setMenuOpen(!menuOpen);
@@ -149,14 +161,20 @@ function CustomNavbar() {
           </div>
 
           {/* Hamburger */}
-          <div
+          <button
+            type="button"
             className={`hamburger ${menuOpen ? "active" : ""}`}
             onClick={toggleMenu}
+            aria-label={menuOpen ? "Close menu" : "Open menu"}
+            aria-expanded={menuOpen}
           >
             <span></span>
             <span></span>
             <span></span>
-          </div>
+          </button>
+
+          {/* Tap outside the phone menu to close it */}
+          {menuOpen && <div className="nav-backdrop" onClick={closeMenu}></div>}
 
           {/* Menu Items */}
           <div className={`nav-menu ${menuOpen ? "open" : ""}`}>

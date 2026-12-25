@@ -283,7 +283,7 @@ Ideal for power plants, chemical industries, and utility management.</li>
 Handles harsh conditions with stable signal output and wide media compatibility.</li>
 
 
-              <li className="tw-flex tw-items-center tw-gap-2 tw-mt-2"> 
+              <li className="tw-flex tw-flex-wrap tw-items-center tw-gap-2 tw-mt-2"> 
                 <span>
                   <img
                     src={IBRimg}

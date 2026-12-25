@@ -286,7 +286,7 @@ function ProductDetail() {
             </ul>
 
             <div className="tw-mt-4">
-              <EnquiryButton />
+              <EnquiryButton className="tw-bg-[#ffcc00] tw-text-black tw-border-0 tw-px-5 tw-py-2" />
             </div>
           </div>
         </div>
@@ -512,9 +512,9 @@ function ProductDetail() {
 
           <div hidden={activeTab !== "Technical data"}><div className="tw-space-y-8">
               <div>
-                <h4 className="tw-text-lg tw-font-bold tw-text-gray-900 tw-mb-3">
+                <h3 className="tw-text-lg tw-font-bold tw-text-gray-900 tw-mb-3">
                   Technical Specification
-                </h4>
+                </h3>
                 <table className="tech-specs-table">
                   <thead>
                     <tr>
@@ -623,9 +623,9 @@ function ProductDetail() {
               </div>
 
               <div>
-                <h4 className="tw-text-lg tw-font-bold tw-text-gray-900 tw-mb-3">
+                <h3 className="tw-text-lg tw-font-bold tw-text-gray-900 tw-mb-3">
                   DN Size vs. Flow Rate
-                </h4>
+                </h3>
                 <div className="tw-overflow-x-auto">
                   <table className="tech-specs-table">
                     <thead>

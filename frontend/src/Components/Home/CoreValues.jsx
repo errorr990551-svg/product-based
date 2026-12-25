@@ -38,28 +38,28 @@ function CoreValues() {
 
           <div className="row mt-4">
             <div className="col-sm-6 mb-4">
-              <h5><span className="text-warning me-2"><img src={icon} alt="icon" className='Icon' loading="lazy" /></span>Empowering Ownership</h5>
+              <h3 className="h5"><span className="text-warning me-2"><img src={icon} alt="icon" className='Icon' loading="lazy" /></span>Empowering Ownership</h3>
               <p className="text-light">
                 A culture where our team takes full responsibility and pride in their work, driving excellence in every flow measuring sensor we create.
               </p>
             </div>
 
             <div className="col-sm-6 mb-4">
-              <h5><span className="text-warning me-2"><img src={icon} alt="icon" className='Icon' loading="lazy" /></span>Thrust for Learning</h5>
+              <h3 className="h5"><span className="text-warning me-2"><img src={icon} alt="icon" className='Icon' loading="lazy" /></span>Thrust for Learning</h3>
               <p className="text-light">
                 Continuously expanding our expertise and skills, we harness the power of learning to innovate and lead.
               </p>
             </div>
 
             <div className="col-sm-6 mb-4">
-              <h5><span className="text-warning me-2"><img src={icon} alt="icon" className='Icon' loading="lazy" /></span>Innovating Solutions</h5>
+              <h3 className="h5"><span className="text-warning me-2"><img src={icon} alt="icon" className='Icon' loading="lazy" /></span>Innovating Solutions</h3>
               <p className="text-light">
                     Embracing every challenge with creativity and resourcefulness.
               </p>
             </div>
 
             <div className="col-sm-6 mb-4">
-              <h5><span className="text-warning me-2"><img src={icon} alt="icon" className='Icon' loading="lazy" /></span>Team of Problem Solvers</h5>
+              <h3 className="h5"><span className="text-warning me-2"><img src={icon} alt="icon" className='Icon' loading="lazy" /></span>Team of Problem Solvers</h3>
               <p className="text-light">
                 Fostering a collaborative environment, we thrive as a united team.
               </p>
@@ -156,7 +156,7 @@ function CoreValues() {
           .left-section p {
             font-size: 0.95rem;
           }
-          .left-section h5 {
+          .left-section h3 {
             font-size: 1rem;
           }
         }

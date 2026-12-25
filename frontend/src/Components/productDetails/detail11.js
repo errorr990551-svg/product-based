@@ -286,7 +286,7 @@ For Boilers, Generators, and Engine Test Benches.</li>
                   /> 
                 </span>
 High Accuracy Volumetric Flow Meters.</li>
-<li className="tw-flex tw-items-center tw-gap-2 tw-mt-2"> 
+<li className="tw-flex tw-flex-wrap tw-items-center tw-gap-2 tw-mt-2"> 
                 <span>
                   <img
                     src={tempsens}

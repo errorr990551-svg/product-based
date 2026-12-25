@@ -254,7 +254,7 @@ Open channel & sewer flow meter for Indian drainage systems.</li>
                 </span>
  CE/CSA certified ultrasonic meter with Modbus & USB. Ideal for STP, ETP, canals & effluent line.</li>
 
-              <li className="tw-flex tw-items-center tw-gap-2 tw-mt-2"> 
+              <li className="tw-flex tw-flex-wrap tw-items-center tw-gap-2 tw-mt-2"> 
                 <span>
                   <img
                     src={ce}

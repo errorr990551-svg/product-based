@@ -7,6 +7,10 @@ const baseURL =
 
 const api = axios.create({
   baseURL,
+  timeout: 30000,
 });
+
+// Resumes and photos can take a while on a slow phone connection
+export const UPLOAD_TIMEOUT = { timeout: 120000 };
 
 export default api;

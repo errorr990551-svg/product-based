@@ -278,7 +278,7 @@ Seamlessly integrates with smart metering, telemetry, and EPC infrastructure pro
                   /> 
                 </span>
 Designed for Indian conditions with minimal pressure loss and long-term reliability.</li>
-<li className="tw-flex tw-items-center tw-gap-2 tw-mt-2"> 
+<li className="tw-flex tw-flex-wrap tw-items-center tw-gap-2 tw-mt-2"> 
                 <span>
                   <img
                     src={Exproofimg}

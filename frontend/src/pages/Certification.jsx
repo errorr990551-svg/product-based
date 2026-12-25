@@ -91,9 +91,9 @@ function Certification() {
                   </div>
                   
                   {/* Caption */}
-                  <h3 className="tw-mt-6 tw-text-xl tw-font-bold tw-text-black group-hover:tw-text-[#d4af37] tw-transition-colors tw-text-center">
+                  <h2 className="tw-mt-6 tw-text-xl tw-font-bold tw-text-black group-hover:tw-text-[#d4af37] tw-transition-colors tw-text-center">
                     {cert.title}
-                  </h3>
+                  </h2>
                   <p className="tw-mt-2 tw-text-gray-600 tw-text-center tw-text-sm md:tw-text-base">
                     {cert.desc}
                   </p>

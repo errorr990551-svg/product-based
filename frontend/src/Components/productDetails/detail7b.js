@@ -245,7 +245,7 @@ Flameproof, Ex-Proof Flow Meter for Hazardous Areas.</li>
                 </span>
 High Accuracy | Oil & Gas.</li>
 
-              <li className="tw-flex tw-items-center tw-gap-2 tw-mt-2"> 
+              <li className="tw-flex tw-flex-wrap tw-items-center tw-gap-2 tw-mt-2"> 
                  <span>
                   <img
                     src={Exproofimg}

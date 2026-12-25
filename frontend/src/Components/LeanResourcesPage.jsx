@@ -70,7 +70,7 @@ function LeanResourcesPage() {
         {/* What is Lean Section */}
         <section className="py-5 text-center">
           <div className="container">
-            <h1 className="mb-4 tw-text-5xl tw-font-extrabold tw-text-[#ffd200]">
+            <h1 className="mb-4 tw-text-[clamp(2.25rem,12vw,3rem)] tw-leading-none tw-font-extrabold tw-text-[#ffd200]">
               Lean Manufacturing Culture & 2 Second Lean at IOTAFLOW
             </h1>
 
@@ -79,29 +79,29 @@ function LeanResourcesPage() {
               <br />
               <br />
               At IOTAFLOW, Lean is more than a process, it’s a journey we’ve
-              lived together since October 2021,
-              <br />
+              lived together since October 2021,{" "}
+              <br className="d-none d-lg-inline" />
               and a Godsend opportunity to make a real difference in people’s
-              lives. We once worked like machines,
-              <br />
+              lives. We once worked like machines,{" "}
+              <br className="d-none d-lg-inline" />
               focused only on output, but Lean has transformed us, putting the
-              training, growth, and well-being of
-              <br />
+              training, growth, and well-being of{" "}
+              <br className="d-none d-lg-inline" />
               our people at the heart of everything we do. What began with
-              learning the 8 Wastes, 2 Second Lean,
-              <br />
+              learning the 8 Wastes, 2 Second Lean,{" "}
+              <br className="d-none d-lg-inline" />
               Kanban Cards, the Supermarket Concept, and One-Piece Flow soon
-              became a shared belief that Lean is
-              <br />
+              became a shared belief that Lean is{" "}
+              <br className="d-none d-lg-inline" />
               for people, and people only. It’s about lifting stress from the
-              shop floor, creating smoother
-              <br />
+              shop floor, creating smoother{" "}
+              <br className="d-none d-lg-inline" />
               flows of work, and finding joy in solving problems side by side.
-              Lean hasn’t just improved quality
-              <br />
+              Lean hasn’t just improved quality{" "}
+              <br className="d-none d-lg-inline" />
               and on-time delivery, it’s turned our workplace into a community
-              where everyone feels valued,
-              <br />
+              where everyone feels valued,{" "}
+              <br className="d-none d-lg-inline" />
               challenges are faced together, and every small improvement is a
               step toward a better day for us all.
             </p>
@@ -196,7 +196,7 @@ function LeanResourcesPage() {
                     />
                   </div>
                   <div className="video-info">
-                    <h5>{video.title}</h5>
+                    <h3 className="h5">{video.title}</h3>
                     <p>{video.caption}</p>
                   </div>
                 </div>

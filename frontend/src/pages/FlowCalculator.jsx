@@ -475,7 +475,7 @@ Link: ${window.location.href}
               
               {/* CARD 1: PIPE GEOMETRY & CROSS SECTION */}
               <div className="tw-bg-white tw-rounded-2xl tw-p-6 tw-shadow-md tw-border tw-border-gray-200">
-                <div className="tw-flex tw-items-center tw-justify-between tw-mb-5 tw-border-b tw-border-gray-100 tw-pb-3">
+                <div className="tw-flex tw-items-center tw-justify-between tw-flex-wrap tw-gap-3 sm:tw-flex-nowrap sm:tw-gap-0 tw-mb-5 tw-border-b tw-border-gray-100 tw-pb-3">
                   <div className="tw-flex tw-items-center tw-gap-2.5">
                     <div className="tw-w-8 tw-h-8 tw-rounded-lg tw-bg-amber-100 tw-text-amber-800 tw-flex tw-items-center tw-justify-center">
                       <CircleDot className="tw-w-5 tw-h-5" />
@@ -643,7 +643,7 @@ Link: ${window.location.href}
 
               {/* CARD 2: FLOW RATE (Q) OR VELOCITY INPUT */}
               <div className="tw-bg-white tw-rounded-2xl tw-p-6 tw-shadow-md tw-border tw-border-gray-200">
-                <div className="tw-flex tw-items-center tw-justify-between tw-mb-5 tw-border-b tw-border-gray-100 tw-pb-3">
+                <div className="tw-flex tw-items-center tw-justify-between tw-flex-wrap tw-gap-3 sm:tw-flex-nowrap sm:tw-gap-0 tw-mb-5 tw-border-b tw-border-gray-100 tw-pb-3">
                   <div className="tw-flex tw-items-center tw-gap-2.5">
                     <div className="tw-w-8 tw-h-8 tw-rounded-lg tw-bg-amber-100 tw-text-amber-800 tw-flex tw-items-center tw-justify-center">
                       <Wind className="tw-w-5 tw-h-5" />
@@ -930,7 +930,7 @@ Link: ${window.location.href}
               {/* PRIMARY RESULTS CARD */}
               <div className="tw-bg-gradient-to-br tw-from-[#1a1a1a] tw-to-[#2b2b2b] tw-text-white tw-rounded-2xl tw-p-6 tw-shadow-2xl tw-border tw-border-neutral-700 tw-sticky tw-top-24">
                 
-                <div className="tw-flex tw-items-center tw-justify-between tw-border-b tw-border-neutral-700 tw-pb-4 tw-mb-5">
+                <div className="tw-flex tw-items-center tw-justify-between tw-flex-wrap tw-gap-2 tw-border-b tw-border-neutral-700 tw-pb-4 tw-mb-5">
                   <div className="tw-flex tw-items-center tw-gap-2">
                     <Activity className="tw-w-5 tw-h-5 tw-text-[#ffd700]" />
                     <span className="tw-text-sm tw-font-bold tw-tracking-wider tw-uppercase tw-text-gray-300">
@@ -1285,7 +1285,7 @@ Link: ${window.location.href}
                 Explore IOTAFLOW’s range of Electromagnetic, Vortex, Ultrasonic, and Thermal Mass flow meters engineered for high accuracy and 7-day fast delivery.
               </p>
             </div>
-            <div className="tw-flex tw-gap-3">
+            <div className="tw-flex tw-flex-wrap tw-gap-3">
               <Link
                 to="/product"
                 className="tw-bg-[#ffd700] hover:tw-bg-amber-400 tw-text-black tw-font-bold tw-px-6 tw-py-3 tw-rounded-xl tw-text-sm tw-transition-all tw-whitespace-nowrap"

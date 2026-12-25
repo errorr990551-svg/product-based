@@ -27,50 +27,60 @@ import bt10010Img from '../../images/BT-10-010-564x686.webp';
 import model23400Img from '../../images/SS_23.400.webp';
 import model30300Img from '../../images/SS_30.300.webp';
 import LiteYouTube from "../LiteYouTube";
+import ThankYou from "../common/ThankYou";
+import { cleanPhone, isValidPhone, PHONE_ERROR } from "../../utils/phone";
+import { formErrorText } from "../../utils/formError";
+
+const EMPTY_FORM = { name: "", email: "", phone: "", company: "", message: "" };
 
 
-// --- Placeholder Links ---
 const calculatorLink = "https://apps.schmidttechnology.de/stroemungsrechner/en/volumenstrom-geschwindigkeit.html";
-const productLinkPlaceholder = "#"; 
 
 
 // --- Application Data ---
 const applicationsData = [
-  { title: "Compressed air flow measurement", image: "https://placehold.co/600x400/1a202c/ffd700?text=Compressed+Air" },
-  { title: "Industrial gas distribution lines", image: "https://placehold.co/600x400/1a202c/ffd700?text=Gas+Distribution" },
-  { title: "Energy audits and consumption tracking", image: "https://placehold.co/600x400/1a202c/ffd700?text=Energy+Audits" },
-  { title: "Ventilation and HVAC air balancing", image: "https://placehold.co/600x400/1a202c/ffd700?text=HVAC+Balancing" },
-  { title: "Cleanrooms & Pharmaceuticals", image: "https://placehold.co/600x400/1a202c/ffd700?text=Cleanrooms" },
-  { title: "Hazardous gas area monitoring (ATEX zones)", image: "https://placehold.co/600x400/1a202c/ffd700?text=Hazardous+Areas" },
-  { title: "Burners, Furnaces & Combustion Control", image: "https://placehold.co/600x400/1a202c/ffd700?text=Combustion+Control" },
-  { title: "Sewage Treatment & Biogas", image: "https://placehold.co/600x400/1a202c/ffd700?text=Sewage+%26+Biogas" },
-  { title: "Heavy‑Duty Industrial Applications", image: "https://placehold.co/600x400/1a202c/ffd700?text=Heavy+Industry" },
+  { title: "Compressed air flow measurement" },
+  { title: "Industrial gas distribution lines" },
+  { title: "Energy audits and consumption tracking" },
+  { title: "Ventilation and HVAC air balancing" },
+  { title: "Cleanrooms & Pharmaceuticals" },
+  { title: "Hazardous gas area monitoring (ATEX zones)" },
+  { title: "Burners, Furnaces & Combustion Control" },
+  { title: "Sewage Treatment & Biogas" },
+  { title: "Heavy‑Duty Industrial Applications" },
 ];
 
 // --- Component for individual Model Row (Compact Version) ---
-const ModelRow = ({ title, description, imagePlaceholder, link }) => (
+const ModelRow = ({ title, description, imagePlaceholder, link }) => {
+  const { openPopup } = usePopup();
+  const image = (
+    // Aspect ratio container
+    <div className="tw-aspect-[4/3] tw-w-full tw-bg-gray-100">
+      <img
+        src={imagePlaceholder || "https://placehold.co/600x400/f3f4f6/1a202c?text=View+Product"}
+        alt={`View ${title}`}
+        loading="lazy"
+        decoding="async"
+        className="tw-w-full tw-h-full tw-object-contain tw-transition-transform tw-duration-700 group-hover:tw-scale-110"
+      />
+    </div>
+  );
+  const imageClass = "tw-block tw-relative tw-rounded-xl tw-overflow-hidden tw-shadow-sm hover:tw-shadow-lg tw-transition-all tw-duration-500";
+  const linkClass = "tw-inline-flex tw-items-center tw-text-[#ffd700] hover:tw-text-[#e6c200] tw-font-bold tw-text-xs md:tw-text-sm tw-transition-colors tw-no-underline";
+
+  return (
   // Reduced vertical padding (py-4) and gap
   <div className="tw-group tw-flex tw-flex-col md:tw-flex-row tw-items-start tw-gap-4 lg:tw-gap-8 tw-py-4 tw-border-b tw-border-gray-200 last:tw-border-0">
     
     {/* Left: Clickable Image - Made narrower (1/4 instead of 1/3) */}
     <div className="tw-w-full md:tw-w-1/4 lg:tw-w-1/5 tw-flex-shrink-0">
-      <a 
-        href={link || productLinkPlaceholder} 
-        target="_blank" 
-        rel="noopener noreferrer"
-        className="tw-block tw-relative tw-rounded-xl tw-overflow-hidden tw-shadow-sm hover:tw-shadow-lg tw-transition-all tw-duration-500 tw-cursor-pointer"
-      >
-        {/* Aspect ratio container */}
-        <div className="tw-aspect-[4/3] tw-w-full tw-bg-gray-100">
-          <img 
-            src={imagePlaceholder || "https://placehold.co/600x400/f3f4f6/1a202c?text=View+Product"} 
-            alt={`View ${title}`} 
-            loading="lazy"
-            decoding="async"
-            className="tw-w-full tw-h-full tw-object-contain tw-transition-transform tw-duration-700 group-hover:tw-scale-110" 
-          />
-        </div>
-      </a>
+      {link ? (
+        <a href={link} target="_blank" rel="noopener noreferrer" className={`${imageClass} tw-cursor-pointer`}>
+          {image}
+        </a>
+      ) : (
+        <div className={imageClass}>{image}</div>
+      )}
     </div>
 
     {/* Right: Text Content */}
@@ -84,18 +94,20 @@ const ModelRow = ({ title, description, imagePlaceholder, link }) => (
       </p>
 
       {/* Added Arrow Link */}
-      <a 
-        href={link || productLinkPlaceholder}
-        target="_blank" 
-        rel="noopener noreferrer"
-        className="tw-inline-flex tw-items-center tw-text-[#ffd700] hover:tw-text-[#e6c200] tw-font-bold tw-text-xs md:tw-text-sm tw-transition-colors tw-no-underline"
-      >
-        View product <span className="tw-ml-1">→</span>
-      </a>
+      {link ? (
+        <a href={link} target="_blank" rel="noopener noreferrer" className={linkClass}>
+          View product <span className="tw-ml-1">→</span>
+        </a>
+      ) : (
+        <button type="button" onClick={() => openPopup()} className={`${linkClass} tw-border-0 tw-bg-transparent tw-p-0`}>
+          Enquire now <span className="tw-ml-1">→</span>
+        </button>
+      )}
     </div>
     
   </div>
-);
+  );
+};
 
 // --- Component for Section Header (Compact) ---
 const SectionHeader = ({ number, title, idealFor, industries }) => (
@@ -116,23 +128,19 @@ const SectionHeader = ({ number, title, idealFor, industries }) => (
 );
 
 // --- Component for Application Card (Compact) ---
-const ApplicationCard = ({ title, image }) => (
+const ApplicationCard = ({ title }) => (
   // Reduced height to h-24 / h-32
   <div className="tw-group tw-relative tw-h-24 md:tw-h-32 tw-rounded-lg tw-overflow-hidden tw-shadow-sm hover:tw-shadow-md tw-transition-all tw-duration-300">
-    {/* Background Image */}
-    <div 
-      className="tw-absolute tw-inset-0 tw-bg-cover tw-bg-center tw-transition-transform tw-duration-700 group-hover:tw-scale-110"
-      style={{ backgroundImage: `url(${image})` }}
-    ></div>
+    <div className="tw-absolute tw-inset-0 tw-bg-[#1a202c]"></div>
     
     {/* Overlay */}
     <div className="tw-absolute tw-inset-0 tw-bg-black/60 group-hover:tw-bg-black/70 tw-transition-colors tw-duration-300"></div>
 
     {/* Content */}
     <div className="tw-relative tw-z-10 tw-h-full tw-flex tw-items-center tw-justify-center tw-p-2 tw-text-center">
-      <h4 className="tw-text-xs md:tw-text-sm tw-font-bold tw-text-white group-hover:tw-text-[#ffd700] tw-transition-colors tw-leading-tight">
+      <h3 className="tw-text-xs md:tw-text-sm tw-font-bold tw-text-white group-hover:tw-text-[#ffd700] tw-transition-colors tw-leading-tight">
         {title}
-      </h4>
+      </h3>
     </div>
     
     {/* Bottom Border Accent */}
@@ -142,53 +150,50 @@ const ApplicationCard = ({ title, image }) => (
 
 
 const Detail15 = () => {
-  const { contactDetailsRevealed, openPopup } = usePopup();
+  const { contactDetailsRevealed, openPopup, markSubmitted } = usePopup();
 
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
 
 
-  const [formData, setFormData] = useState({
-  name: "",
-  email: "",
-  phone: "",
-  company: "",
-  message: "",
-});
-const [loading, setLoading] = useState(false);
-const [success, setSuccess] = useState("");
-const [error, setError] = useState("");
+  const [formData, setFormData] = useState(EMPTY_FORM);
+  const [loading, setLoading] = useState(false);
+  const [sentName, setSentName] = useState(null); // null until the form was sent
+  const [error, setError] = useState("");
 
-const handleChange = (e) => {
-  setFormData({ ...formData, [e.target.name]: e.target.value });
-};
+  const handleChange = (e) => {
+    const { name, value } = e.target;
+    setFormData({ ...formData, [name]: name === "phone" ? cleanPhone(value) : value });
+  };
 
-const handleSubmit = async (e) => {
-  e.preventDefault();
-  setLoading(true);
-  setError("");
-  setSuccess("");
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    setError("");
 
-  try {
-    await api.post("/contact", formData);
-    setSuccess("Message sent successfully!");
-    trackEvent("generate_lead", { form_name: "product_page_detail15" });
-    setFormData({
-      name: "",
-      email: "",
-      phone: "",
-      company: "",
-      message: "",
-    });
-  } catch (err) {
-    console.error(err);
-    setError("Failed to send message. Please try again.");
-  } finally {
-    setLoading(false);
-  }
-};
+    if (!isValidPhone(formData.phone)) {
+      setError(PHONE_ERROR);
+      return;
+    }
 
+    setLoading(true);
+    try {
+      const { data } = await api.post("/contact", formData);
+      if (!data?.success) {
+        setError(data?.message || "Failed to send message. Please try again.");
+        return;
+      }
+      trackEvent("generate_lead", { form_name: "product_page_detail15" });
+      markSubmitted();
+      setSentName(formData.name);
+      setFormData(EMPTY_FORM);
+    } catch (err) {
+      console.error("Submission error:", err);
+      setError(formErrorText(err));
+    } finally {
+      setLoading(false);
+    }
+  };
 
   return (
     <div className="tw-bg-gray-50 tw-min-h-screen tw-font-sans">
@@ -207,9 +212,9 @@ const handleSubmit = async (e) => {
 
         {/* Centered Text */}
         <div className="tw-relative tw-z-10 tw-flex tw-flex-col tw-items-center tw-justify-center tw-text-center tw-p-4">
-          <h5 className="tw-text-white tw-font-extrabold tw-uppercase tw-tracking-widest tw-mb-2 tw-text-xl md:tw-text-3xl tw-drop-shadow-md">
+          <p className="tw-text-white tw-font-extrabold tw-uppercase tw-tracking-widest tw-mb-2 tw-text-xl md:tw-text-3xl tw-drop-shadow-md">
             SCHMIDT
-          </h5>
+          </p>
           
           <h1 className="tw-text-2xl md:tw-text-4xl tw-font-extrabold tw-text-white tw-leading-tight tw-drop-shadow-lg">
             THERMAL MASS <br/> GAS FLOW SENSORS
@@ -277,7 +282,7 @@ const handleSubmit = async (e) => {
               title="SS 20.600 / SS 20.600 Ex"
               description="Chamber head sensors with wide measuring range (0.2–220 m/s), withstand up to 40 bar, ideal for compressed air and industrial gas systems."
               imagePlaceholder={model20600Img}
-              link="https://www.schmidttechnology.de/en/produkt/schmidt-flow-sensor-ss-20-600/?utm_source=chatgpt.com"
+              link="https://www.schmidttechnology.de/en/produkt/schmidt-flow-sensor-ss-20-600/"
             />
             <ModelRow 
               title="SS 20.651"
@@ -301,13 +306,11 @@ const handleSubmit = async (e) => {
               title="S 20.500"
               description="Dumb-bell head flow sensor for high-speed air and gas measurement up to 50 m/s, ATEX-certified for ventilation and industrial environments. "
               imagePlaceholder={model30300Img}
-              link="#"
             />
             <ModelRow 
               title="SS 20.261"
               description="Chamber-head sensor for precise compressed air flow monitoring up to 90 m/s, ideal for energy audits and leakage detection."
               imagePlaceholder={model30300Img}
-              link="#"
             />
           </div>
 
@@ -352,7 +355,6 @@ const handleSubmit = async (e) => {
               title="SS 20.420"
               description=" Ultra‑compact stainless‑steel thermopile flow sensor for unidirectional or bidirectional clean‑air measurement (0–10 m/s)."
               imagePlaceholder="https://placehold.co/600x400/f3f4f6/1a202c?text=SS+20.420"
-              link="#"
             />
           </div>
 
@@ -403,13 +405,11 @@ const handleSubmit = async (e) => {
               title="SS 20.225"
               description="Compact dumb-bell head flow sensor (0–20 m/s) with robust stainless steel probe and coated option."
               imagePlaceholder={model20225Img}
-              link="#"
             />
             <ModelRow 
               title="SS 20.420"
               description="Ultra‑compact stainless‑steel thermopile flow sensor (±0–10 m/s) with fast 0.2 s response."
               imagePlaceholder={model20420Img}
-              link="#"
             />
           </div>
 
@@ -507,9 +507,9 @@ const handleSubmit = async (e) => {
     {/* Left: Contact Form & Info */}
     <div className="tw-p-3 md:tw-p-0">
       <div className="tw-mb-4">
-        <h4 className="tw-text-[#e6c200] tw-font-bold tw-uppercase tw-tracking-widest tw-mb-1 tw-text-xs">
+        <p className="tw-text-[#e6c200] tw-font-bold tw-uppercase tw-tracking-widest tw-mb-1 tw-text-xs">
           Ready to Collaborate?
-        </h4>
+        </p>
         <h2 className="tw-text-xl md:tw-text-2xl tw-font-bold tw-text-black tw-mb-2 tw-leading-tight">
           Contact IOTAFLOW for Schmidt Flow Sensor Solutions in India
         </h2>
@@ -517,28 +517,21 @@ const handleSubmit = async (e) => {
       </div>
 
       <div className="tw-bg-white tw-p-4 tw-rounded-xl tw-shadow-sm tw-border-t-4 tw-border-[#ffd700]">
+        {sentName !== null ? (
+          <ThankYou name={sentName} buttonText="Send another enquiry" onClose={() => setSentName(null)} />
+        ) : (
         <form className="tw-space-y-3" onSubmit={handleSubmit}>
-  {/* Success & Error Messages */}
-  {success && (
-    <div className="tw-p-2 tw-bg-green-50 tw-text-green-700 tw-rounded-lg tw-text-xs">
-      {success}
-    </div>
-  )}
-  {error && (
-    <div className="tw-p-2 tw-bg-red-50 tw-text-red-600 tw-rounded-lg tw-text-xs">
-      {error}
-    </div>
-  )}
-
-  <div className="tw-grid grid-cols-2 tw-gap-3">
+  <div className="tw-grid tw-grid-cols-1 sm:tw-grid-cols-2 tw-gap-3">
     <input
       type="text"
       name="name"
       value={formData.name}
       onChange={handleChange}
       placeholder="Name"
+      aria-label="Name"
+      autoComplete="name"
       required
-      className="tw-w-full tw-p-2 tw-bg-gray-50 tw-border tw-border-gray-200 tw-rounded-lg focus:tw-outline-none focus:tw-border-[#ffd700] focus:tw-ring-1 focus:tw-ring-[#ffd700] tw-text-sm"
+      className="tw-w-full tw-p-2 tw-bg-gray-50 tw-border tw-border-gray-200 tw-rounded-lg focus:tw-outline-none focus:tw-border-[#ffd700] focus:tw-ring-1 focus:tw-ring-[#ffd700] tw-text-base"
     />
     <input
       type="email"
@@ -546,8 +539,10 @@ const handleSubmit = async (e) => {
       value={formData.email}
       onChange={handleChange}
       placeholder="Email"
+      aria-label="Email"
+      autoComplete="email"
       required
-      className="tw-w-full tw-p-2 tw-bg-gray-50 tw-border tw-border-gray-200 tw-rounded-lg focus:tw-outline-none focus:tw-border-[#ffd700] focus:tw-ring-1 focus:tw-ring-[#ffd700] tw-text-sm"
+      className="tw-w-full tw-p-2 tw-bg-gray-50 tw-border tw-border-gray-200 tw-rounded-lg focus:tw-outline-none focus:tw-border-[#ffd700] focus:tw-ring-1 focus:tw-ring-[#ffd700] tw-text-base"
     />
   </div>
 
@@ -558,8 +553,10 @@ const handleSubmit = async (e) => {
     value={formData.phone}
     onChange={handleChange}
     placeholder="Phone Number"
+    aria-label="Phone Number"
+    autoComplete="tel"
     required
-    className="tw-w-full tw-p-2 tw-bg-gray-50 tw-border tw-border-gray-200 tw-rounded-lg focus:tw-outline-none focus:tw-border-[#ffd700] focus:tw-ring-1 focus:tw-ring-[#ffd700] tw-text-sm"
+    className="tw-w-full tw-p-2 tw-bg-gray-50 tw-border tw-border-gray-200 tw-rounded-lg focus:tw-outline-none focus:tw-border-[#ffd700] focus:tw-ring-1 focus:tw-ring-[#ffd700] tw-text-base"
   />
 
   <input
@@ -568,7 +565,9 @@ const handleSubmit = async (e) => {
     value={formData.company}
     onChange={handleChange}
     placeholder="Company"
-    className="tw-w-full tw-p-2 tw-bg-gray-50 tw-border tw-border-gray-200 tw-rounded-lg focus:tw-outline-none focus:tw-border-[#ffd700] focus:tw-ring-1 focus:tw-ring-[#ffd700] tw-text-sm"
+    aria-label="Company"
+    autoComplete="organization"
+    className="tw-w-full tw-p-2 tw-bg-gray-50 tw-border tw-border-gray-200 tw-rounded-lg focus:tw-outline-none focus:tw-border-[#ffd700] focus:tw-ring-1 focus:tw-ring-[#ffd700] tw-text-base"
   />
 
   <textarea
@@ -577,9 +576,16 @@ const handleSubmit = async (e) => {
     value={formData.message}
     onChange={handleChange}
     placeholder="Inquiry"
+    aria-label="Inquiry"
     required
-    className="tw-w-full tw-p-2 tw-bg-gray-50 tw-border tw-border-gray-200 tw-rounded-lg focus:tw-outline-none focus:tw-border-[#ffd700] focus:tw-ring-1 focus:tw-ring-[#ffd700] tw-text-sm"
+    className="tw-w-full tw-p-2 tw-bg-gray-50 tw-border tw-border-gray-200 tw-rounded-lg focus:tw-outline-none focus:tw-border-[#ffd700] focus:tw-ring-1 focus:tw-ring-[#ffd700] tw-text-base"
   ></textarea>
+
+  {error && (
+    <div role="alert" className="tw-p-2 tw-bg-red-50 tw-text-red-600 tw-rounded-lg tw-text-sm">
+      {error}
+    </div>
+  )}
 
   <button
     type="submit"
@@ -589,6 +595,7 @@ const handleSubmit = async (e) => {
     {loading ? "Sending..." : "Send Request"}
   </button>
 </form>
+        )}
 
 
         <div className="tw-mt-4 tw-border-t tw-border-gray-100 tw-pt-3">

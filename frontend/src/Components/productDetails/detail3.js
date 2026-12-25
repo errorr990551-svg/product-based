@@ -247,7 +247,7 @@ Discover the UF-1500 Insertion Ultrasonic Flow Meter by IOTAFLOW – ideal for a
                 </span>
 Supports DN15 to DN6000 mm.         </li>
 
-              <li className="tw-flex tw-items-center tw-gap-2 tw-mt-2"> 
+              <li className="tw-flex tw-flex-wrap tw-items-center tw-gap-2 tw-mt-2"> 
                 <span>
                   <img
                     src={iot}

@@ -262,7 +262,7 @@ High-accuracy single-jet water meter DN15/DN20 for residential, commercial & mun
                 </span>
 AMR-ready, durable brass body, low start flow.</li>
 
-              <li className="tw-flex tw-items-center tw-gap-2 tw-mt-2"> 
+              <li className="tw-flex tw-flex-wrap tw-items-center tw-gap-2 tw-mt-2"> 
                 <span>
                   <img
                     src={AMR}

@@ -6,76 +6,47 @@ import api from "../../services/api";
 import trackEvent from "../../utils/trackEvent";
 import { usePopup } from "../../context/PopupContext";
 import LazyIframe from "../LazyIframe";
+import ThankYou from "../common/ThankYou";
+import { cleanPhone, isValidPhone, PHONE_ERROR } from "../../utils/phone";
+import { formErrorText } from "../../utils/formError";
+
+const EMPTY_FORM = { name: "", email: "", phone: "", location: "", company: "", message: "" };
 
 const Contact = () => {
-  const { contactDetailsRevealed, openPopup } = usePopup();
-  const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    phone: "",
-    location: "",
-    company: "",
-    message: "",
-  });
-
+  const { contactDetailsRevealed, openPopup, markSubmitted } = usePopup();
+  const [formData, setFormData] = useState(EMPTY_FORM);
   const [loading, setLoading] = useState(false);
-  const [success, setSuccess] = useState("");
+  const [sentName, setSentName] = useState(null); // null until the form was sent
   const [error, setError] = useState("");
 
   const handleChange = (e) => {
-    setFormData({
-      ...formData,
-      [e.target.name]: e.target.value,
-    });
+    const { name, value } = e.target;
+    setFormData({ ...formData, [name]: name === "phone" ? cleanPhone(value) : value });
   };
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    setLoading(true);
-    setSuccess("");
     setError("");
 
-    if (formData.phone.length !== 10) {
-      setError("Please enter a valid 10-digit phone number.");
-      setLoading(false);
+    if (!isValidPhone(formData.phone)) {
+      setError(PHONE_ERROR);
       return;
     }
 
+    setLoading(true);
     try {
-      const response = await api.post("/contact", formData);
-      
-      if (response.data && response.data.success) {
-        setSuccess(response.data.message || "Your message has been sent successfully!");
-        trackEvent("generate_lead", { form_name: "contact_page" });
-        setFormData({
-          name: "",
-          email: "",
-          phone: "",
-          location: "",
-          company: "",
-          message: "",
-        });
-      } else {
-        setError(
-          (response.data && response.data.message) ||
-          "Failed to send message. Please try again."
-        );
+      const { data } = await api.post("/contact", formData);
+      if (!data?.success) {
+        setError(data?.message || "Failed to send message. Please try again.");
+        return;
       }
+      trackEvent("generate_lead", { form_name: "contact_page" });
+      markSubmitted();
+      setSentName(formData.name);
+      setFormData(EMPTY_FORM);
     } catch (err) {
       console.error("Submission error:", err);
-      
-      // Handle specific error types
-      if (err.code === "ECONNABORTED") {
-        setError("Request timed out. Please check your connection and try again.");
-      } else if (err.response?.data?.message) {
-        setError(err.response.data.message);
-      } else if (err.message?.includes("timeout")) {
-        setError("Request timed out. Please check your connection and try again.");
-      } else if (!err.response) {
-        setError("Network error. Please check your internet connection.");
-      } else {
-        setError("Failed to send message. Please try again.");
-      }
+      setError(formErrorText(err));
     } finally {
       setLoading(false);
     }
@@ -139,7 +110,7 @@ const Contact = () => {
               </button>
             )}
 
-            <div className="social-icons mt-3">
+            <div className="social-icons mt-3 mb-5 mb-md-0">
               <a href="https://www.linkedin.com/company/iota-flow-systems-private-limited/" target="_blank" rel="noopener noreferrer" aria-label="IOTAFLOW on LinkedIn"><i className="bi bi-linkedin"></i></a>
               <a href="https://www.instagram.com/iotaflow_systems/" target="_blank" rel="noopener noreferrer" aria-label="IOTAFLOW on Instagram"><i className="bi bi-instagram"></i></a>
               <a href="https://x.com/iotaflowsystem" target="_blank" rel="noopener noreferrer" aria-label="IOTAFLOW on X (Twitter)"><i className="bi bi-twitter-x"></i></a>
@@ -148,93 +119,106 @@ const Contact = () => {
 
           {/* Right Form Section */}
           <Col md={6}>
-            <h2 className="mb-3">Drop in your details below</h2>
-            <p>Let our experts take over from here!</p>
+            {sentName !== null ? (
+              <ThankYou name={sentName} buttonText="Send another enquiry" onClose={() => setSentName(null)} />
+            ) : (
+              <>
+                <h2 className="mb-3">Drop in your details below</h2>
+                <p>Let our experts take over from here!</p>
 
-            <Form onSubmit={handleSubmit}>
-              <Row className="mb-3">
-                <Col>
-                  <Form.Control
-                    type="text"
-                    placeholder="Name"
-                    name="name"
-                    value={formData.name}
-                    onChange={handleChange}
-                    required
-                  />
-                </Col>
-                <Col>
-                  <Form.Control
-                    type="email"
-                    placeholder="Email"
-                    name="email"
-                    value={formData.email}
-                    onChange={handleChange}
-                    required
-                  />
-                </Col>
-              </Row>
+                <Form onSubmit={handleSubmit}>
+                  <Row className="g-3 mb-3">
+                    <Col xs={12} sm>
+                      <Form.Control
+                        type="text"
+                        placeholder="Name"
+                        aria-label="Name"
+                        autoComplete="name"
+                        name="name"
+                        value={formData.name}
+                        onChange={handleChange}
+                        required
+                      />
+                    </Col>
+                    <Col xs={12} sm>
+                      <Form.Control
+                        type="email"
+                        placeholder="Email"
+                        aria-label="Email"
+                        autoComplete="email"
+                        name="email"
+                        value={formData.email}
+                        onChange={handleChange}
+                        required
+                      />
+                    </Col>
+                  </Row>
 
-              <Row className="mb-3">
-                <Col>
-                  <Form.Control
-                    type="tel"
-                    placeholder="Phone Number"
-                    name="phone"
-                    value={formData.phone}
-                    onChange={handleChange}
-                    required
-                    minLength="10"
-                    maxLength="10"
-                    pattern="[0-9]{10}"
-                  />
-                </Col>
-                <Col>
-                  <Form.Control
-                    type="text"
-                    placeholder="Company"
-                    name="company"
-                    value={formData.company}
-                    onChange={handleChange}
-                  />
-                </Col>
-              </Row>
+                  <Row className="g-3 mb-3">
+                    <Col xs={12} sm>
+                      <Form.Control
+                        type="tel"
+                        placeholder="Phone Number"
+                        aria-label="Phone Number"
+                        autoComplete="tel"
+                        name="phone"
+                        value={formData.phone}
+                        onChange={handleChange}
+                        required
+                      />
+                    </Col>
+                    <Col xs={12} sm>
+                      <Form.Control
+                        type="text"
+                        placeholder="Company"
+                        aria-label="Company"
+                        autoComplete="organization"
+                        name="company"
+                        value={formData.company}
+                        onChange={handleChange}
+                      />
+                    </Col>
+                  </Row>
 
-              <Row className="mb-3">
-                <Col>
-                  <Form.Control
-                    type="text"
-                    placeholder="Location"
-                    name="location"
-                    value={formData.location}
-                    onChange={handleChange}
-                  />
-                </Col>
-              </Row>
+                  <Row className="g-3 mb-3">
+                    <Col xs={12} sm>
+                      <Form.Control
+                        type="text"
+                        placeholder="Location"
+                        aria-label="Location"
+                        autoComplete="address-level2"
+                        name="location"
+                        value={formData.location}
+                        onChange={handleChange}
+                      />
+                    </Col>
+                  </Row>
 
-              <Form.Group className="mb-3">
-                <Form.Control
-                  as="textarea"
-                  rows={3}
-                  placeholder="Message"
-                  name="message"
-                  value={formData.message}
-                  onChange={handleChange}
-                  required
-                />
-              </Form.Group>
+                  <Form.Group className="mb-3">
+                    <Form.Control
+                      as="textarea"
+                      rows={3}
+                      placeholder="Message"
+                      aria-label="Message"
+                      name="message"
+                      value={formData.message}
+                      onChange={handleChange}
+                      required
+                    />
+                  </Form.Group>
 
-              {success && <Alert variant="success">{success}</Alert>}
-              {error && <Alert variant="danger">{error}</Alert>}
+                  {error && <Alert variant="danger">{error}</Alert>}
 
-              <Button
-                className="send-btn w-100"
-                type="submit"
-                disabled={loading}
-              >
-                {loading ? "Sending..." : "SEND MESSAGE"}
-              </Button>
-            </Form>
+                  <Button
+                    className="send-btn w-100"
+                    type="submit"
+                    disabled={loading}
+                  >
+                    {loading ? "Sending..." : "SEND MESSAGE"}
+                  </Button>
+                </Form>
+              </>
+            )}
           </Col>
         </Row>
       </Container>

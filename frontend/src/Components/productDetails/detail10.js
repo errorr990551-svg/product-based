@@ -285,7 +285,7 @@ Apator Woltmann Flow Meters for bulk water metering with IP68 protection, wide f
                 </span>
 AMR compatibility & precision for industrial and municipal use.</li>
 
-<li className="tw-flex tw-items-center tw-gap-2 tw-mt-2"> 
+<li className="tw-flex tw-flex-wrap tw-items-center tw-gap-2 tw-mt-2"> 
                 <span>
                   <img
                     src={wireless}

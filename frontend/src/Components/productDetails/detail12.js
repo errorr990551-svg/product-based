@@ -270,7 +270,7 @@ Oval Gear Flow Meter – For Oil, Solvents, Alcohols, Chemicals & Viscous Liquid
                   /> 
                 </span>
 Built for tough environments with multiple material and output options.</li>
-<li className="tw-flex tw-items-center tw-gap-2 tw-mt-2"> 
+<li className="tw-flex tw-flex-wrap tw-items-center tw-gap-2 tw-mt-2"> 
                 <span>
                   <img
                     src={tempsens}

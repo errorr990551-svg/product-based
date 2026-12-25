@@ -109,9 +109,9 @@ const ServicesPage = () => {
             <div className="lg:tw-col-span-7 tw-flex tw-flex-col">
               {/* Section Heading */}
               <div className="tw-mb-10">
-                <h5 className="tw-text-[#ffd700] tw-font-bold tw-uppercase tw-tracking-widest tw-mb-2">
+                <p className="tw-text-[#ffd700] tw-font-bold tw-uppercase tw-tracking-widest tw-mb-2 tw-text-xl tw-leading-[1.2]">
                   Our Expertise
-                </h5>
+                </p>
                 <h1 className="tw-text-2xl md:tw-text-4xl lg:tw-text-5xl tw-font-bold tw-text-black">
                   Industrial Flow Meter Calibration & On-Site Engineering Services
                 </h1>

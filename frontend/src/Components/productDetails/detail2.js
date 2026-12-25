@@ -243,7 +243,7 @@ Smart ultrasonic water meter for residential & industrial use.             </li>
                 </span>
 IP67, 10-year battery, NFC app, LoRa/GSM communication & built-in data logger.
             </li>
-              <li className="tw-flex tw-items-center tw-gap-2 tw-mt-2"> 
+              <li className="tw-flex tw-flex-wrap tw-items-center tw-gap-2 tw-mt-2"> 
                 <span>
                   <img
                     src={NFCsymbol}

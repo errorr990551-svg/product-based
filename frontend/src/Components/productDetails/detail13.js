@@ -276,7 +276,7 @@ AdBlue & oil flow sensor for Indian OEMs. Aichi OF-Z sensor by IOTAFLOW.</li>
                   /> 
                 </span>
 0.5–200 L/h range, ±0.5% accuracy, compact, easy to install.</li>
-<li className="tw-flex tw-items-center tw-gap-2 tw-mt-2"> 
+<li className="tw-flex tw-flex-wrap tw-items-center tw-gap-2 tw-mt-2"> 
                 <span>
                   <img
                     src={tempsens}

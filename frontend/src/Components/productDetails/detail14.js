@@ -291,7 +291,7 @@ Ideal for compressed air audits and leakage detection.</li>
                   /> 
                 </span>
 Maintenance-free design with high resistance to oil, moisture, and dust.</li>
-<li className="tw-flex tw-items-center tw-gap-2 tw-mt-2"> 
+<li className="tw-flex tw-flex-wrap tw-items-center tw-gap-2 tw-mt-2"> 
                 <span>
                   <img
                     src={ce}

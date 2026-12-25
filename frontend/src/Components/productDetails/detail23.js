@@ -335,7 +335,7 @@ Whether you're measuring corrosive gases, hot steam, or low-pressure flows, the 
       <td style={{ border: "1px solid #333", padding: "8px" }}>Maintains measurement accuracy even in air with particulates; ideal for ventilation, exhaust, and mining systems.</td>
     </tr>
     <tr>
-      <td style={{ border: "1px solid #333", padding: "8px" }}><b>Steam (Saturated/Superheated)</b></td>
+      <td style={{ border: "1px solid #333", padding: "8px" }}><b>Steam (Saturated/<wbr />Superheated)</b></td>
       <td style={{ border: "1px solid #333", padding: "8px" }}>Reduces noise and head loss in both high- and low-pressure steam lines; ideal for power plants and boiler monitoring.</td>
     </tr>
   </tbody>

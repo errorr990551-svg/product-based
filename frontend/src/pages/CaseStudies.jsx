@@ -96,9 +96,9 @@ const CaseStudyCard = ({ data }) => (
 
       {/* Content */}
       <div className="tw-p-6 tw-flex tw-flex-col tw-flex-grow">
-        <h3 className="tw-text-xl tw-font-bold tw-text-black tw-mb-3 tw-line-clamp-2" title={data.title}>
+        <h2 className="tw-text-xl tw-font-bold tw-text-black tw-mb-3 tw-line-clamp-2" title={data.title}>
           {data.title}
-        </h3>
+        </h2>
         <p className="tw-text-sm tw-text-gray-600 tw-leading-relaxed tw-mb-6 tw-line-clamp-4 tw-flex-grow">
           {data.description}
         </p>
@@ -134,9 +134,9 @@ function CaseStudies() {
         
         {/* --- Sidebar Filter --- */}
         <div className="tw-w-full lg:tw-w-80 tw-bg-black tw-text-white tw-p-4 md:tw-p-6 lg:tw-min-h-screen lg:tw-sticky lg:tw-top-0 tw-flex-shrink-0">
-          <h2 className="tw-text-2xl tw-font-bold tw-text-[#ffd700] tw-mb-6">
+          <p className="tw-text-2xl tw-font-bold tw-text-[#ffd700] tw-mb-6">
             Filter by Industry
-          </h2>
+          </p>
           
           {/* Filter List (Scrollable on mobile, vertical list on desktop) */}
           <div className="tw-flex lg:tw-flex-col tw-gap-2 tw-overflow-x-auto lg:tw-overflow-visible tw-pb-4 lg:tw-pb-0 scrollbar-hide">
@@ -207,7 +207,7 @@ function CaseStudies() {
               // Empty State
               <div className="tw-flex tw-flex-col tw-items-center tw-justify-center tw-py-20 tw-text-center tw-bg-white tw-rounded-xl tw-border tw-border-dashed tw-border-gray-300">
                 <div className="tw-text-6xl tw-mb-4">📂</div>
-                <h3 className="tw-text-xl tw-font-bold tw-text-gray-900">No Case Studies Found</h3>
+                <h2 className="tw-text-xl tw-font-bold tw-text-gray-900">No Case Studies Found</h2>
                 <p className="tw-text-gray-500 tw-mt-2">
                   We haven't added case studies for <span className="tw-font-semibold text-black">{activeFilter}</span> yet.
                 </p>

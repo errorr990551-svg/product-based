@@ -1,20 +1,20 @@
 import React, { useState } from "react";
 
-import api from "../services/api";
+import api, { UPLOAD_TIMEOUT } from "../services/api";
 import trackEvent from "../utils/trackEvent";
+import { usePopup } from "../context/PopupContext";
+import { cleanPhone, isValidPhone, PHONE_ERROR } from "../utils/phone";
+import { formErrorText } from "../utils/formError";
+import ThankYou from "../Components/common/ThankYou";
+
+const EMPTY_FORM = { fullName: "", email: "", mobile: "", location: "", role: "", resume: null };
 
 const ApplicationForm = () => {
-  const [formData, setFormData] = useState({
-    fullName: "",
-    email: "",
-    mobile: "",
-    location: "",
-    role: "",
-    resume: null,
-  });
-
+  const { markSubmitted } = usePopup();
+  const [formData, setFormData] = useState(EMPTY_FORM);
   const [loading, setLoading] = useState(false);
-  const [message, setMessage] = useState({ text: "", type: "" });
+  const [sentName, setSentName] = useState(null); // null until the form was sent
+  const [error, setError] = useState("");
 
   const roles = [
     "Sales & Application Engineer",
@@ -30,57 +30,42 @@ const ApplicationForm = () => {
     if (name === "resume") {
       setFormData({ ...formData, resume: files[0] });
     } else {
-      setFormData({ ...formData, [name]: value });
+      setFormData({ ...formData, [name]: name === "mobile" ? cleanPhone(value) : value });
     }
   };
 
   const handleSubmit = async (e) => {
-  e.preventDefault();
-  setLoading(true);
-  setMessage({ text: "", type: "" });
+    e.preventDefault();
+    setError("");
 
-  try {
-    const data = new FormData();
-
-    Object.entries(formData).forEach(([key, value]) => {
-      data.append(key, value);
-    });
-
-    
-    const response = await api.post("/apply", data);
-
-    if (response.data && response.data.success) {
-      trackEvent("job_application", { form_name: "careers" });
-      setMessage({
-        text: response.data.message || "Application submitted successfully!",
-        type: "success",
-      });
-
-      setFormData({
-        fullName: "",
-        email: "",
-        mobile: "",
-        location: "",
-        role: "",
-        resume: null,
-      });
-    } else {
-      setMessage({
-        text: (response.data && response.data.message) || "Failed to submit application. Please try again.",
-        type: "error",
-      });
+    if (!isValidPhone(formData.mobile)) {
+      setError(PHONE_ERROR);
+      return;
     }
-  } catch (err) {
-    console.error(err);
-    setMessage({
-      text: err.response?.data?.message || "Failed to submit application. Please try again.",
-      type: "error",
-    });
-  } finally {
-    setLoading(false);
-  }
-};
 
+    setLoading(true);
+    try {
+      const body = new FormData();
+      Object.entries(formData).forEach(([key, value]) => {
+        body.append(key, value);
+      });
+
+      const { data } = await api.post("/apply", body, UPLOAD_TIMEOUT);
+      if (!data?.success) {
+        setError(data?.message || "Failed to submit application. Please try again.");
+        return;
+      }
+      trackEvent("job_application", { form_name: "careers" });
+      markSubmitted();
+      setSentName(formData.fullName);
+      setFormData(EMPTY_FORM);
+    } catch (err) {
+      console.error("Submission error:", err);
+      setError(formErrorText(err));
+    } finally {
+      setLoading(false);
+    }
+  };
 
   return (
     <div className="tw-min-h-screen tw-bg-gradient-to-br tw-from-black tw-to-yellow-600 tw-py-6 md:tw-py-12">
@@ -101,26 +86,25 @@ const ApplicationForm = () => {
           </p>
         </div>
 
-        {message.text && (
-          <div
-            className={`tw-mb-6 tw-text-center tw-font-medium ${
-              message.type === "success"
-                ? "tw-text-green-400"
-                : "tw-text-red-400"
-            }`}
-          >
-            {message.text}
-          </div>
-        )}
-
+        {sentName !== null ? (
+          <ThankYou
+            dark
+            name={sentName}
+            text="We have received your application. Our HR team will review it and contact shortlisted candidates."
+            buttonText="Send another application"
+            onClose={() => setSentName(null)}
+          />
+        ) : (
         <form onSubmit={handleSubmit} className="tw-space-y-6">
           <div>
-            <label className="tw-block tw-text-yellow-400 tw-font-medium">
+            <label htmlFor="fullName" className="tw-block tw-text-yellow-400 tw-font-medium">
               Full Name *
             </label>
             <input
               type="text"
+              id="fullName"
               name="fullName"
+              autoComplete="name"
               value={formData.fullName}
               onChange={handleChange}
               required
@@ -130,12 +114,14 @@ const ApplicationForm = () => {
 
           <div className="tw-grid tw-grid-cols-1 md:tw-grid-cols-2 tw-gap-6">
             <div>
-              <label className="tw-block tw-text-yellow-400 tw-font-medium">
+              <label htmlFor="email" className="tw-block tw-text-yellow-400 tw-font-medium">
                 Email ID *
               </label>
               <input
                 type="email"
-                name="email"
+                id="email"
+              name="email"
+              autoComplete="email"
                 value={formData.email}
                 onChange={handleChange}
                 required
@@ -144,12 +130,14 @@ const ApplicationForm = () => {
             </div>
 
             <div>
-              <label className="tw-block tw-text-yellow-400 tw-font-medium">
+              <label htmlFor="mobile" className="tw-block tw-text-yellow-400 tw-font-medium">
                 Mobile Number *
               </label>
               <input
                 type="tel"
-                name="mobile"
+                id="mobile"
+              name="mobile"
+              autoComplete="tel"
                 value={formData.mobile}
                 onChange={handleChange}
                 required
@@ -159,12 +147,14 @@ const ApplicationForm = () => {
           </div>
 
           <div>
-            <label className="tw-block tw-text-yellow-400 tw-font-medium">
+            <label htmlFor="location" className="tw-block tw-text-yellow-400 tw-font-medium">
               Current City / Location *
             </label>
             <input
               type="text"
+              id="location"
               name="location"
+              autoComplete="address-level2"
               value={formData.location}
               onChange={handleChange}
               required
@@ -173,10 +163,11 @@ const ApplicationForm = () => {
           </div>
 
           <div>
-            <label className="tw-block tw-text-yellow-400 tw-font-medium">
+            <label htmlFor="role" className="tw-block tw-text-yellow-400 tw-font-medium">
               Applying For *
             </label>
             <select
+              id="role"
               name="role"
               value={formData.role}
               onChange={handleChange}
@@ -193,11 +184,12 @@ const ApplicationForm = () => {
           </div>
 
           <div>
-            <label className="tw-block tw-text-yellow-400 tw-font-medium">
+            <label htmlFor="resume" className="tw-block tw-text-yellow-400 tw-font-medium">
               Upload Resume (PDF / DOC / DOCX) *
             </label>
             <input
               type="file"
+              id="resume"
               name="resume"
               accept=".pdf,.doc,.docx"
               onChange={handleChange}
@@ -205,6 +197,13 @@ const ApplicationForm = () => {
               className="tw-mt-2 tw-block tw-w-full tw-text-gray-300 file:tw-mr-4 file:tw-py-2 file:tw-px-4 file:tw-rounded-md file:tw-border-0 file:tw-font-semibold file:tw-bg-yellow-400 file:tw-text-black hover:file:tw-bg-yellow-500"
             />
           </div>
+
+          {/* Next to the button, so it is seen where the visitor just tapped */}
+          {error && (
+            <p role="alert" className="tw-text-center tw-font-medium tw-text-red-400">
+              {error}
+            </p>
+          )}
 
           <button
             type="submit"
@@ -214,6 +213,7 @@ const ApplicationForm = () => {
             {loading ? "Submitting..." : "Submit Application"}
           </button>
         </form>
+        )}
       </div>
     </div>
   );

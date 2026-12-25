@@ -3,7 +3,7 @@ import { cityPage } from "./_kit";
 export const northLakhimpurSeoData = cityPage({
   city: "North Lakhimpur",
   state: "Assam",
-  metaTitle: "Flowmeter Manufacturer & Supplier in North Lakhimpur | IOTAFLOW",
+  metaTitle: "Flow Meter Manufacturer in North Lakhimpur | IOTAFLOW",
   metaDescription: "Flowmeter manufacturer & supplier in North Lakhimpur for the Subansiri hydro area, tea factories, rice mills, hospitals and town water supply.",
   metaKeywords: "flowmeter manufacturer in north lakhimpur, flowmeter supplier in north lakhimpur, flow meter north lakhimpur, north lakhimpur flow meter, subansiri hydro flow meter, tea factory flow meter lakhimpur, flood area water supply meter, diesel flow meter lakhimpur",
   tagline: "Flow meters for North Lakhimpur's hydro project area, tea factories, mills and water supply.",
