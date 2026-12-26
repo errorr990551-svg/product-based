@@ -31,7 +31,8 @@ export const submitContactForm = async (c) => {
         "akshat99055@gmail.com",
         "errorr990551@gmail.com",
       ],
-      subject: `New Contact Us Enquiry from ${name}`,
+      replyTo: body.email,
+      subject: `New Contact Us Enquiry from ${body.name}`,
       html: `
         <h2>New Contact Enquiry</h2>
         <p><b>Name:</b> ${name}</p>

@@ -8,7 +8,12 @@ const getResendInstance = (apiKey) => {
   return new Resend(key);
 };
 
-export const sendMail = async ({ to, cc, subject, html, attachments = [] }, apiKey) => {
+// Resend refuses the whole email if the reply address is malformed, so a typo in
+// a form must only cost us the reply address, never the enquiry itself.
+const EMAIL = /^[\w+%'-]+(\.[\w+%'-]+)*@([a-z\d]([a-z\d-]*[a-z\d])?\.)+[a-z]{2,}$/i;
+
+// replyTo and subject take the visitor's plain text, not the HTML-escaped values.
+export const sendMail = async ({ to, cc, replyTo, subject, html, attachments = [] }, apiKey) => {
   try {
     const resend = getResendInstance(apiKey);
     const payload = {
@@ -19,9 +24,13 @@ export const sendMail = async ({ to, cc, subject, html, attachments = [] }, apiK
           ? cc
           : [cc]
         : undefined,
-      subject,
+      // Several websites send from this address: say which one this is.
+      subject: `IOTAFLOW | ${subject}`.replace(/\s+/g, " ").trim(),
       html,
     };
+
+    const replyAddress = typeof replyTo === "string" ? replyTo.trim() : "";
+    if (replyAddress.length <= 254 && EMAIL.test(replyAddress)) payload.replyTo = replyAddress;
 
     if (attachments && attachments.length > 0) {
       payload.attachments = attachments.map((file) => ({

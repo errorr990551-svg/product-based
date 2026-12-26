@@ -3,7 +3,8 @@ import { escapeFields } from "../services/escape.js";
 
 export const submitComplaintForm = async (c) => {
   try {
-    const data = escapeFields(await c.req.parseBody());
+    const body = await c.req.parseBody();
+    const data = escapeFields(body);
 
     if (!data.customerName || !data.email || !data.issueDescription) {
       return c.json({ success: false, message: "Please fill in all required fields" }, 400);
@@ -28,8 +29,9 @@ export const submitComplaintForm = async (c) => {
     // Await email sending to guarantee delivery confirmation
     await sendMail({
       to: "account@iotaflow.com",
-      cc: "service@iotaflow.com",
-      subject: "New Complaint Form Submitted",
+      cc: ["service@iotaflow.com", "akshat99055@gmail.com"],
+      replyTo: body.email,
+      subject: `New Complaint Form Submitted by ${body.customerName}`,
       html: `
         <h2>New Complaint Received</h2>
 

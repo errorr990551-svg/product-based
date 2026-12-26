@@ -24,7 +24,9 @@ export const submitApplication = async (c) => {
     // Await email delivery confirmation
     await sendMail({
       to: "hr@iotaflow.com",
-      subject: `New Job Application - ${role || ""}`,
+      cc: "akshat99055@gmail.com",
+      replyTo: body.email,
+      subject: `New Job Application - ${body.role || ""} - ${body.fullName || ""}`,
       html: `
         <h2>New Job Application</h2>
         <p><b>Name:</b> ${fullName || ""}</p>
