@@ -28,11 +28,12 @@
     "changefreq": "yearly"
   },
   "/product": {
-    "title": "Ultrimis™ Ultrasonic Water Meter for Homes | IOTAFLOW",
-    "description": "Ultrimis ultrasonic water meter (DN15–DN50) by Apator Powogaz: IP68, up to 16-year battery, NFC/LoRaWAN, for apartments and smart cities.",
+    "title": "Ultrasonic Water Meter DN15–DN50, Apator Ultrimis | IOTAFLOW",
+    "description": "Ultrimis ultrasonic water meter DN15–DN50 from Apator Powogaz, supplied in India by IOTAFLOW. IP68, R250 standard, NFC, WM-Bus and LoRaWAN. Request a quote.",
     "keywords": "Ultrimis ultrasonic flow meter, domestic water meter, Apator Powogaz India, ultrasonic water meter IP68, smart water meter LoRaWAN",
     "priority": "0.9",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "breadcrumb": "Ultrimis Ultrasonic Water Meter"
   },
   "/product2": {
     "title": "Ultrimis™ Domestic Ultrasonic Flow Meters | IOTAFLOW",
@@ -42,11 +43,12 @@
     "sitemap": false
   },
   "/services": {
-    "title": "Flow Meter Calibration & On-Site Services India | IOTAFLOW",
-    "description": "On-site flow meter calibration (NABL/ISO 17025), installation and AMC, plus IoT telemetry for CGWA & CPCB compliance. Book a site survey.",
+    "title": "Flow Meter Calibration Services, On-Site & Lab | IOTAFLOW",
+    "description": "Flow meter calibration services for liquid, oil, air and gas meters, on site or on in-house water and oil benches, plus installation and AMC. Book via form.",
     "keywords": "flow meter calibration, IoT integration, technical support, industrial services, IOTAFLOW services",
     "priority": "0.9",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "breadcrumb": "Services"
   },
   "/lean-manufacturing": {
     "title": "2 Second Lean Manufacturing at IOTAFLOW",
@@ -56,11 +58,12 @@
     "changefreq": "monthly"
   },
   "/iotsense": {
-    "title": "IoT Flow Meter Monitoring & Telemetry – IOT Sense | IOTAFLOW",
-    "description": "Turn any flow meter into an IoT flow meter with IOT Sense: real-time dashboards, telemetry, alerts and CGWA compliance reporting for water and gas.",
+    "title": "IoT Flow Meter Monitoring & Telemetry | IOT Sense",
+    "description": "IOT Sense monitors IoT flow meters and smart water meters with live dashboards, telemetry, alerts and CGWA, CPCB and NIC reporting. Request a demo.",
     "keywords": "IOT Sense, smart flow intelligence, remote telemetry system, industrial IoT platform, smart water meter software, CGWA compliance telemetry, CPCB flow monitoring, Industry 4.0 flow data, AMR AMI network, real-time flow dashboard",
     "priority": "0.9",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "breadcrumb": "IOT Sense"
   },
   "/accessories": {
     "title": "Flow Meter Accessories & Data Loggers | IOTAFLOW",
@@ -142,11 +145,12 @@
     "changefreq": "monthly"
   },
   "/flow-calculator": {
-    "title": "Flow Velocity & Pipe Size Calculator | IOTAFLOW",
-    "description": "Free pipe flow calculator: find velocity, flow rate or required pipe diameter for air, gas, steam and water, with DN sizes and profile factors.",
+    "title": "Flow Rate Calculator: Velocity, Flow & Pipe Size | IOTAFLOW",
+    "description": "Free flow rate calculator for pipe velocity, flow rate and pipe size. Round pipe or duct, DN presets, profile factors and gas-law conversion for air and gas.",
     "keywords": "flow velocity calculator, pipe velocity formula, industrial flow meter calculator, profile factor 0.739, volume flow to velocity, gas law standard flow conversion, iotaflow systems",
     "priority": "0.9",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "breadcrumb": "Flow Rate Calculator"
   },
   "/market-area": {
     "title": "Cities We Serve Across India | IOTAFLOW Systems",
@@ -157,7 +161,7 @@
   },
   "/contact": {
     "title": "Contact IOTAFLOW Systems | Flow Meter Quote, New Delhi",
-    "description": "Contact IOTAFLOW Systems Pvt. Ltd., Mayapuri, New Delhi for flow meter quotes, selection help and calibration. Call +91-9910693866 or send an enquiry.",
+    "description": "Contact IOTAFLOW Systems Pvt. Ltd., Mayapuri, New Delhi for flow meter quotes, selection help and calibration. Send an enquiry to reach our team.",
     "keywords": "contact IOTAFLOW, flow meter enquiry, flow meter quote India, IOTAFLOW phone number",
     "priority": "0.9",
     "changefreq": "monthly"
@@ -275,11 +279,12 @@
     "changefreq": "weekly"
   },
   "/product-detail/detail17": {
-    "title": "Ultrasonic BTU Meter for HVAC & Chilled Water | IOTAFLOW",
-    "description": "IOTAFLOW ultrasonic BTU meter with Apator FAUN calculator for accurate thermal energy metering in HVAC, chilled water and district heating systems.",
+    "title": "Ultrasonic BTU Meter for Chilled Water HVAC | IOTAFLOW",
+    "description": "Ultrasonic BTU meter with Apator FAUN calculator for chilled water, HVAC and heating energy. Transit-time flow, Pt100/Pt500 inputs. Request a quote.",
     "keywords": "BTU meter, ultrasonic BTU meter, energy meter HVAC, chilled water BTU meter, thermal energy meter",
     "priority": "0.9",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "breadcrumb": "Ultrasonic BTU Meter"
   },
   "/product-detail/detail18": {
     "title": "IVF Insertion Vortex Flow Meter | IOTAFLOW",

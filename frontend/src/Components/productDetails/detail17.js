@@ -2,53 +2,27 @@ import React, { useState, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import "../ProductDetailCustom.css";
 
-// for pdf icon
-import { FaRegFilePdf } from "react-icons/fa6";
-
-
-
 import img1 from "../../images/d17a.webp";
 import img2 from "../../images/d17b.webp";
 import img3 from "../../images/d17c.webp";
 
 import related1 from "../../images/d1a.webp";
-import related2 from "../../images/d2a.webp";
+import related2 from "../../images/d3a.webp";
 import related3 from "../../images/d4a.webp";
 import related4 from "../../images/d5a.webp";
 
-
-
 //icons to be added
-import arrowIcon from "../../images/Arrow icon png.webp";
-import NFCsymbol from "../../images/NFC.webp";
-import Exproofimg from "../../images/Ex proof.webp";
-import IBRimg from "../../images/IBR.webp";
-import LoraWANimg from "../../images/Lora wan.webp";
 import mbusimg from "../../images/m bus.webp";
-import AMR from "../../images/AMR Ready.webp";
-import battery from "../../images/Battery operated symbol.webp";
-import datalogger from "../../images/built-in data logger..webp";
 import ce from "../../images/CE.webp";
-import CGWA from "../../images/CGWA Compliant symbol.webp";
-import EAC from "../../images/EAC TR TS Compliance.webp";
-import Ethernet from "../../images/Ethernet.webp";
-import GOST from "../../images/GOST-R Certified symbol.webp";
-import HART from "../../images/HART Enabled symbol.webp";
 import MID from "../../images/MID Certified.webp";
-import Wsonic from "../../images/W Sonic technology.webp";
-import iot from "../../images/IOT Ready.webp";
 import rohs from "../../images/Rohs compliant.webp";
 
-
-
-
-
-
-
-
 import "bootstrap/dist/css/bootstrap.min.css";
-import Breadcrumbs from "../Breadcrumbs";
 import EnquiryButton from "../common/EnquiryButton";
+import { Blocks, CopyJsonLd, CopySections, parseCopy } from "../common/PageCopy";
+import text from "../../data/pageCopy/btuMeter";
+
+const copy = parseCopy(text);
 
 function ProductDetail() {
   const images = [img1, img2, img3];
@@ -57,83 +31,7 @@ function ProductDetail() {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [mainImage, setMainImage] = useState(images[0]);
   const [isPaused, setIsPaused] = useState(false);
-  const [activeTab, setActiveTab] = useState("Description");
-  const [downloadFiles, setDownloadFiles] = useState({
-    catalogue: [
-      {
-        title: 'Inline Ultrasonic V1 Robust Series- Catalogue',
-        path: '/documents/Inline Ultrasonic V1 Robust Series.pdf',
-        size: 'Loading...' // Initial state for size
-      }
-    ],
-    manual: [
-      {
-        title: 'ULTRASONIC BTU METER- Manual',
-        path: '/documents/ULTRASONIC BTU METER.pdf',
-        size: 'Loading...'
-      }
-      
-    ]
-  });
-
-  // Helper function to format bytes into KB/MB/GB
-  const formatBytes = (bytes, decimals = 2) => {
-    if (!+bytes) return '0 Bytes';
-    const k = 1024;
-    const dm = decimals < 0 ? 0 : decimals;
-    const sizes = ['Bytes', 'KB', 'MB', 'GB'];
-    const i = Math.floor(Math.log(bytes) / Math.log(k));
-    return `${parseFloat((bytes / Math.pow(k, i)).toFixed(dm))} ${sizes[i]}`;
-  };
-
-  useEffect(() => {
-    const fetchAllFileSizes = async () => {
-      // Create a new state object to avoid direct mutation
-      const newDownloadFiles = JSON.parse(JSON.stringify(downloadFiles));
-      
-      // A function to fetch and update the size for a single file
-      const fetchSize = async (file) => {
-        try {
-          const response = await fetch(file.path, { method: "HEAD" });
-          if (response.ok) {
-            const size = response.headers.get('content-length');
-            file.size = size ? formatBytes(size) : 'N/A';
-          } else {
-            file.size = 'N/A';
-          }
-        } catch (error) {
-          console.error(`Failed to fetch size for ${file.path}:`, error);
-          file.size = 'N/A';
-        }
-      };
-
-      // Create an array of all fetch promises
-      const promises = [
-        ...newDownloadFiles.catalogue.map(fetchSize),
-        ...newDownloadFiles.manual.map(fetchSize)
-      ];
-
-      // Wait for all fetches to complete
-      await Promise.all(promises);
-
-      // Update the state once with all the new sizes
-      setDownloadFiles(newDownloadFiles);
-    };
-
-    fetchAllFileSizes();
-  }, []); // Empty dependency array to run only once
-
-
-  const tabContentRef = useRef(null);
   const imgWrapperRef = useRef(null);
-
-  useEffect(() => {
-    if (tabContentRef.current) {
-      tabContentRef.current.classList.remove("fade-in");
-      void tabContentRef.current.offsetWidth;
-      tabContentRef.current.classList.add("fade-in");
-    }
-  }, [activeTab]);
 
   useEffect(() => {
     if (imgWrapperRef.current) {
@@ -162,14 +60,13 @@ function ProductDetail() {
 
   const relatedProducts = [
     { img: related1, title: "Ultrimis™ Domestic Ultrasonic Water Meter ", link: "/product" },
-    { img: related2, title: "Intrusive Ultrasonic UF 1500 Series Flow Meter (1 - 4 channels)", link: "/product-detail/detail2" },
+    { img: related2, title: "Intrusive Ultrasonic UF 1500 Series Flow Meter (1 - 4 channels)", link: "/product-detail/detail3" },
     { img: related3, title: "Clamp-On Fixed Ultrasonic UF 1500 Series Flow Meter", link: "/product-detail/detail4" },
     { img: related4, title: "Clamp-On Portable Ultrasonic PF 222/333 Flow Meter", link: "/product-detail/detail5" },
   ];
 
   return (
     <div className="text-dark">
-      {/* <Breadcrumbs/> */}
       <div className="container py-5">
         <div className="row">
           {/* LEFT: images */}
@@ -220,50 +117,24 @@ function ProductDetail() {
           {/* RIGHT: copy */}
          <div className="col-lg-6 product-detail-right">
             <p className="text-muted">Ultrasonic Flow Meter</p>
-            <h1 className="tw-text-3xl tw-font-semibold"> Ultrasonic BTU Energy Meter</h1>
-            
-            {/* Reverted to original Bootstrap-style list with your Icon class */}
-            <ul className="list-unstyled mt-3">
-              <li className="mb-2 list-item-with-icon"> {/* Added a helper class for consistent styling */}
-                <span> 
-                  <img 
-                    src={arrowIcon} 
-                    alt="" 
-                    className="Icon" // Your original class name
-                  /> 
-                </span>
-Accurate heat & energy metering with zero pressure drop.</li>
-              <li className="mb-2 list-item-with-icon"> {/* Added a helper class for consistent styling */}
-                <span> 
-                  <img 
-                    src={arrowIcon} 
-                    alt="" 
-                    className="Icon" // Your original class name
-                  /> 
-                </span>
-Smart, maintenance-free BTU measurement for every system.</li>
-<li className="mb-2 list-item-with-icon"> {/* Added a helper class for consistent styling */}
-                <span> 
-                  <img 
-                    src={arrowIcon} 
-                    alt="" 
-                    className="Icon" // Your original class name
-                  /> 
-                </span>
-Seamless billing-grade metering for heating & cooling networks.</li>
+            <h1 className="tw-text-3xl tw-font-semibold">{copy.h1}</h1>
 
+            <div className="tw-mt-4 tw-leading-relaxed">
+              <Blocks blocks={copy.intro} />
+            </div>
+            <ul className="list-unstyled mt-3">
               <li className="tw-flex tw-flex-wrap tw-items-center tw-gap-2 tw-mt-2"> 
                 <span>
                   <img
                     src={mbusimg}
-                    alt="mbusing"
+                    alt="M-Bus"
                     className="Icon" // Your original class name
                   /> 
                 </span> 
                  <span>
                   <img
                     src={ce}
-                    alt="ce"
+                    alt="CE"
                     className="Icon" // Your original class name
                   /> 
                 </span> 
@@ -277,12 +148,10 @@ Seamless billing-grade metering for heating & cooling networks.</li>
                 <span>
                   <img
                     src={rohs}
-                    alt="rohs"
+                    alt="RoHS"
                     className="Icon" // Your original class name
                   /> 
                 </span>                  
-
-
 
               </li>
             </ul>
@@ -290,165 +159,11 @@ Seamless billing-grade metering for heating & cooling networks.</li>
             <EnquiryButton/>
           </div>
         </div>
-        	{/* Sticky tabs */}
-        <div className="container sticky-top bg-white shadow-sm" style={{ top: "0px", zIndex: 1020 }}>
-        <ul className="nav nav-tabs border-0 justify-content-center flex-wrap">
-          {["Description", "Features", "Technical data", "Downloads"].map((tab) => (
-            <li className="nav-item" key={tab}>
-              <button
-                className={`nav-link ${activeTab === tab ? "active-tab" : ""}`}
-                onClick={() => setActiveTab(tab)}
-              >
-                {tab}
-              </button>
-            </li>
-          ))}
-        </ul>
-      </div>
       </div>
 
-    
-      
-
-      {/* Tab content */}
-      <div className="container">
-        <div ref={tabContentRef} className="p-4 border shadow-sm bg-white fade-in">
-          <div hidden={activeTab !== "Description"}><div className="row">
-              <div className="col-md-6">
-        <p><b>Ultrasonic BTU Meter</b></p>  
-<p>The <b>IOTAFLOW Ultrasonic BTU Meter</b>, intelligently integrated with the <b>Apator FAUN electronic BTU calculator</b>, offers a seamless solution for high-accuracy thermal energy metering in <b>HVAC systems, district heating, chilled water networks, and industrial energy monitoring.</b> Leveraging <b>transit-time ultrasonic flow technology</b>, it guarantees <b>zero pressure drop</b>, long-term stability, and maintenance-free operation—even in harsh conditions.</p>
-<p> <b>The FAUN calculator</b> enhances functionality with its large, clear display, two-button operation, and full configuration capabilities via PC or local input. It computes energy usage (BTU, kWh, GJ, MWh) by processing flow data from the ultrasonic sensor and paired Pt100/Pt500 temperature inputs. The calculator features robust data logging, two independent tariff registers, configurable communication modules, and up to 12 years of battery life—all in line with <b>MID and EN-1434 C/E1/M1 compliance</b></p>
-
-          {/* Responsive Decorative Separator Line */}
-          <div style={{
-            height: '4px',
-            width: '100%',
-            maxWidth: '700px',
-            background: 'linear-gradient(to right, #eaff00, #ffcc00)',
-            margin: '2rem auto'
-          }} />
-          <p><b>Applications </b></p>
-         <ul>
-<li><b>District heating and cooling systems</b>, with billing-grade energy metering for municipal utilities.</li>
-<li><b>Commercial HVAC</b> in offices, malls, hotels & hospitals, facilitating <b>smart energy monitoring.</b></li>
-<li><b>Industrial process heating & chilled water networks</b> in factories and data centers.</li>
-<li><b>Residential multi-unit buildings</b>, for apartment-wise BTU sub-metering.</li>
-<li><b>Energy management in green buildings</b>, supporting compliance with sustainability and energy regulations.</li>
-<li><b>Retrofit projects and upgrades</b>, where clamp-on design preserves operational continuity.</li>
-</ul>
-
-
-
-
-                      </div>
-                    </div></div>
-
-                  <div hidden={activeTab !== "Features"}><div className="row">
-                      {/* Left Column */}
-                      <div className="col-md-6 column-separator">
-                        <ul className="list-unstyled feature-list-spaced">
-                      
-
-
-<li>Transit-time ultrasonic measurement—no moving parts; ensures reliability and minimal maintenance.</li>
-<li>FAUN electronic calculator integration—provides BTU, kWh, GJ, MWh calculations with dual tariff and extensive logging capability.</li>
-<li>Clamp-on option available—non-invasive installation ideal for retrofit upgrades.</li>
-<li>Wide dynamic range with high accuracy and stability for variable-flow systems.</li>
-<li>Communication-ready with multiple protocol support: M-Bus, Modbus RTU, RS232, RS485, Wireless M-Bus, LON, and pulse/analog outputs.</li>
-</ul>
-
-
-
-
-                      </div>
-                      {/* Right Column */}
-                      <div className="col-md-6">
-                        <ul className="list-unstyled feature-list-spaced">
-<li>Long battery lifespan (up to 12 years) or optional 230 VAC power supply.</li>
-<li>High ingress protection—configurable to IP54, IP65, or IP68 for durability.</li>
-<li>Advanced diagnostics—error detection (air locks, weak signal, flow reversal) and failure logs.</li>
-<li>Configurable via PC software or front buttons for tailored operation.</li>
-</ul>
-                      </div>
-                    </div></div>
-
-          <div hidden={activeTab !== "Technical data"}><table className="tech-specs-table">
-<thead>
-    <tr>
-      <th><b>Parameter</b></th>
-      <th>Value</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>Measurement Principle</b></td>
-      <td>Transit-time ultrasonic</td>
-    </tr>
-    <tr>
-      <td><b>Flow Range</b></td>
-      <td>Wide range per meter size DN</td>
-    </tr>
-    <tr>
-      <td><b>Pipe Sizes</b></td>
-      <td>Multiple DN options for commercial & industrial use</td>
-    </tr>
-    <tr>
-      <td><b>Accuracy Class</b></td>
-      <td>±1% (flow) and ±0.1°C (temperature)</td>
-    </tr>
-    <tr>
-      <td><b>Temperature Range</b></td>
-      <td>Compatible with hot and chilled water</td>
-    </tr>
-    <tr>
-      <td><b>Communication</b></td>
-      <td>Modbus, RS485, M-Bus, GSM/GPRS, NFC</td>
-    </tr>
-    <tr>
-      <td><b>Power Supply</b></td>
-      <td>Battery (long life) or external 24V DC</td>
-    </tr>
-    <tr>
-      <td><b>Ingress Protection</b></td>
-      <td>IP65 or higher</td>
-    </tr>
-    <tr>
-      <td><b>Special Features</b></td>
-      <td>Low pressure drop, no moving parts, Apator BTU calculator integration</td>
-    </tr>
-  </tbody>
-</table></div>      
-
-          <div hidden={activeTab !== "Downloads"}><div className="row">
-              {/* Catalogue Column */}
-              <div className="col-md-6">
-                <h2 className="download-heading h4">Catalogue</h2>
-                {downloadFiles.catalogue.map((file, index) => (
-                  <a key={`catalogue-${index}`} href={file.path} download className="download-item">
-                    <FaRegFilePdf className="pdf-icon-fa" />
-                    <div className="download-info">
-                      <span className="download-title">{file.title}</span>
-                      <span className="download-size">(PDF) {file.size}</span>
-                    </div>
-                  </a>
-                ))}
-              </div>
-
-              {/* Manual Column */}
-              <div className="col-md-6">
-                <h2 className="download-heading h4">Manual</h2>
-                {downloadFiles.manual.map((file, index) => (
-                  <a key={`manual-${index}`} href={file.path} download className="download-item">
-                    <FaRegFilePdf className="pdf-icon-fa" />
-                    <div className="download-info">
-                      <span className="download-title">{file.title}</span>
-                      <span className="download-size">(PDF) {file.size}</span>
-                    </div>
-                  </a>
-                ))}
-    </div>
-  </div></div>
-        </div>
+      <div className="container tw-pb-12">
+        <CopySections copy={copy} />
+        <CopyJsonLd copy={copy} />
       </div>
 
       {/* Related Products */}
@@ -491,16 +206,7 @@ Seamless billing-grade metering for heating & cooling networks.</li>
       </div>
 
       {/* Styles */}
-      <style >{`
-        .fade-in {
-          animation: fadeIn 0.2s ease-in-out;
-        }
-
-        @keyframes fadeIn {
-          from { opacity: 0; transform: translateY(10px); }
-          to { opacity: 1; transform: translateY(0); }
-        }
-
+      <style>{`
         .main-image-wrapper {
           width: 100%;
           max-width: 400px;
@@ -511,8 +217,6 @@ Seamless billing-grade metering for heating & cooling networks.</li>
           background: #fff;
         }
 
-
-
         .main-image {
           width: 100%;
           height: 100%;
@@ -522,22 +226,6 @@ Seamless billing-grade metering for heating & cooling networks.</li>
         .img-canvas { width: 100%; height: 100%; }
         .img-fade-in { opacity: 0; transition: opacity 0.4s ease; }
         .img-fade-in { opacity: 1; }
-
-        .nav-tabs .nav-link {
-          color: black;
-          border: none;
-          border-bottom: 3px solid transparent;
-          transition: all 0.3s ease;
-          background-color: white;
-          white-space: nowrap;      /* Add this line */
-          padding: 1rem 1.2rem;     /* Add this line */
-        }
-          .sticky-top .nav-tabs .nav-item {
-          flex-grow: 0;
-        }
-
-        .nav-tabs .nav-link:hover { background-color: #ffcc00; color: black; }
-        .nav-tabs .nav-link.active-tab { border-bottom: 3px solid #ffcc00; color: black; background-color: white; }
 
         .hover-scale { transition: transform 0.3s ease; }
         .hover-scale:hover { transform: scale(1.05); }
@@ -577,11 +265,6 @@ Seamless billing-grade metering for heating & cooling networks.</li>
         .btn-enquiry:hover span { color: white; }
         
         /* CSS for the image (Icon class) */
-        .list-item-with-icon { /* Helper class to manage flex display for the list item */
-          display: flex;
-          align-items: center; /* Vertically aligns icon and text */
-        }
-
         /* Specific styles for your .Icon class */
         .Icon {
           width: 2rem !important;
@@ -595,93 +278,8 @@ Seamless billing-grade metering for heating & cooling networks.</li>
           color: #ffcc00; 
         }
 
-        .feature-list-spaced li {
-          margin-bottom: 1rem; /* Adjust this value to increase or decrease spacing */
-        }
-
-        .column-separator {
-          border-right: 2.5px solid #ffcc00; /* Yellow theme color */
-          padding-right: 1rem; /* Adds some space between the text and the line */
-        }
-
-        .tech-specs-table {
-          width: 100%;
-          border-collapse: collapse; /* Removes double borders */
-          margin-top: 1rem;
-        }
-
-        .tech-specs-table td {
-          padding: 1rem 0.75rem; /* Adds vertical and horizontal spacing inside cells */
-          border-bottom: 1px solid #eee; /* Light gray line between rows */
-        }
-
-        /* Style for the left column (the bolded titles) */
-        .tech-specs-table td:first-child {
-          border-right: 2px solid #ffcc00; /* Yellow vertical line */
-          padding-right: 1rem; /* Extra space next to the yellow line */
-          width: 35%; /* Gives the first column a consistent width */
-        }
-
-        .download-heading {
-          font-size: 1.5rem;
-          font-weight: 600;
-          border-bottom: 1px solid #eee;
-          padding-bottom: 0.5rem;
-          margin-bottom: 1rem;
-        }
-
-        .download-item {
-          display: flex;
-          align-items: center;
-          text-decoration: none;
-          color: inherit;
-          margin-bottom: 1rem;
-          padding: 0.5rem;
-          border-radius: 4px;
-          transition: background-color 0.2s ease-in-out;
-        }
-
-        .download-item:hover {
-          background-color: #f8f9fa; /* A light background color on hover */
-        }
-
-        .pdf-icon {
-          background-color: #ffcc00; /* Yellow theme color */
-          color: #fff;
-          font-weight: bold;
-          font-size: 0.8rem;
-          padding: 0.8rem 0.6rem;
-          border-radius: 4px;
-          margin-right: 1rem;
-          text-align: center;
-        }
-
-        .download-info {
-          display: flex;
-          flex-direction: column;
-        }
-
-        .download-title {
-          font-weight: 600;
-        }
-
-        .download-size {
-          font-size: 0.9rem;
-          color: #6c757d; /* Muted text color */
-        }
-
-        .pdf-icon-fa {
-          color: #ffcc00; /* Yellow theme color */
-          font-size: 2.5rem; /* Adjust size as needed */
-          margin-right: 1rem;
-        }
-
         @media (max-width: 991px) {
           .main-image-wrapper { height: auto; max-width: 100%; }
-          .nav-tabs .nav-link { font-size: 14px; padding: 0.5rem 0.75rem; }
-        }
-        @media (max-width: 767px) {
-          .nav-tabs { flex-wrap: wrap; justify-content: flex-start;}
         }
       `}</style>
     </div>

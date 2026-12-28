@@ -27,6 +27,7 @@ import bt10010Img from '../../images/BT-10-010-564x686.webp';
 import model23400Img from '../../images/SS_23.400.webp';
 import model30300Img from '../../images/SS_30.300.webp';
 import LiteYouTube from "../LiteYouTube";
+import PhoneLink from "../common/PhoneLink";
 import ThankYou from "../common/ThankYou";
 import { cleanPhone, isValidPhone, PHONE_ERROR } from "../../utils/phone";
 import { formErrorText } from "../../utils/formError";
@@ -518,7 +519,7 @@ const Detail15 = () => {
 
       <div className="tw-bg-white tw-p-4 tw-rounded-xl tw-shadow-sm tw-border-t-4 tw-border-[#ffd700]">
         {sentName !== null ? (
-          <ThankYou name={sentName} buttonText="Send another enquiry" onClose={() => setSentName(null)} />
+          <ThankYou formName="product_page_detail15" name={sentName} buttonText="Send another enquiry" onClose={() => setSentName(null)} />
         ) : (
         <form className="tw-space-y-3" onSubmit={handleSubmit}>
   <div className="tw-grid tw-grid-cols-1 sm:tw-grid-cols-2 tw-gap-3">
@@ -604,7 +605,7 @@ const Detail15 = () => {
           </p>
           {contactDetailsRevealed ? (
             <div className="tw-space-y-0.5 tw-text-gray-700 tw-text-xs">
-              <p>📞 +91-9910693866</p>
+              <p>📞 <PhoneLink place="product_page_detail15" /></p>
               <p>📧 contact@iotaflow.com</p>
             </div>
           ) : (

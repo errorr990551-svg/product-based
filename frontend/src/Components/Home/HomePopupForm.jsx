@@ -103,6 +103,7 @@ const HomePopupForm = ({ isOpen, onClose, purpose }) => {
 
         {sentName !== null ? (
           <ThankYou
+            formName="popup"
             name={sentName}
             text={
               isReveal

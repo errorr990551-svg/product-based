@@ -5,6 +5,7 @@ import Logo from "../../images/Iotaf logo full.webp";
 import icon from "../../images/greater.webp";
 import GaugeIcon from "../../images/clockIconn.webp";
 import { usePopup } from "../../context/PopupContext";
+import PhoneLink from "../common/PhoneLink";
 import useScrollLock from "../../utils/useScrollLock";
 
 function CustomNavbar() {
@@ -132,12 +133,7 @@ function CustomNavbar() {
             </span>
 
             <span>
-              <a
-                href="tel:+919910693866"
-                className="top-bar-link"
-              >
-                📞 +91-9910693866
-              </a>
+              <PhoneLink place="top_bar" label="📞 " className="top-bar-link" />
             </span>
           </>
         ) : (

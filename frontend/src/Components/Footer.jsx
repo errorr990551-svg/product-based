@@ -6,6 +6,7 @@ import "./Footer.css";
 import { Link } from "react-router-dom";
 import { useNavigate, useLocation } from "react-router-dom";
 import { usePopup } from "../context/PopupContext";
+import PhoneLink from "./common/PhoneLink";
 import LazyIframe from "./LazyIframe";
 
 
@@ -202,16 +203,12 @@ function Footer() {
                 <>
                   <p className="mb-1">
                     <i className="bi bi-telephone me-2"></i>
-                    <a href="tel:+919910693866" className="text-decoration-none text-reset">
-                      +91-9910693866
-                    </a>
+                    <PhoneLink place="footer" />
                   </p>
 
                   <p className="mb-1">
                     <i className="bi bi-telephone me-2"></i>
-                    <a href="tel:+919779085987" className="text-decoration-none text-reset">
-                      +91-9779085987
-                    </a>
+                    <PhoneLink phone="service" place="footer" />
                   </p>
 
                   <p className="mb-1">

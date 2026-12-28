@@ -36,6 +36,7 @@ export default function ComplaintForm() {
         setError(data?.message || "Failed to submit complaint. Please try again.");
         return;
       }
+      trackEvent("generate_lead", { form_name: "complaint" });
       trackEvent("complaint_submit", { form_name: "complaint" });
       markSubmitted();
       setSentName(fields.contactPerson);
@@ -59,6 +60,7 @@ export default function ComplaintForm() {
     return (
       <div className="tw-max-w-6xl tw-mx-auto tw-p-4 md:tw-p-8 tw-bg-gradient-to-br tw-from-black tw-to-yellow-600 tw-rounded-lg tw-shadow-lg">
         <ThankYou
+          formName="complaint"
           dark
           name={sentName}
           text="We have received your complaint. Our service support team will review it and contact you."

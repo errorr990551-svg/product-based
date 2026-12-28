@@ -11,15 +11,16 @@ import {
   ArrowRight, 
   Sliders, 
   FileText,
-  Thermometer,
-  Zap,
-  HelpCircle,
   TrendingUp,
   CircleDot,
   Link2,
-  Droplets,
-  ChevronDown
+  Droplets
 } from "lucide-react";
+import { Blocks, CopyJsonLd, CopySections, parseCopy } from "../Components/common/PageCopy";
+import text from "../data/pageCopy/flowCalculator";
+
+const copy = parseCopy(text);
+const [introText, introButton, introNotes] = copy.intro;
 
 // Standard DN Inner Diameters in mm (approx standard steel/schedule 40)
 const STANDARD_DN = [
@@ -70,29 +71,6 @@ const FLUID_GUIDES = [
   { id: "gas", label: "Natural Gas / Biogas", low: 10, high: 25, max: 30 },
   { id: "steam", label: "Saturated Steam", low: 25, high: 40, max: 50 },
   { id: "water", label: "Water / Glycol", low: 1.5, high: 3.0, max: 4.5 },
-];
-
-const FAQS = [
-  {
-    q: "How do I calculate flow velocity in a pipe?",
-    a: "Divide the volumetric flow rate by the pipe's cross-sectional area: v = Q / A. For a round pipe A = π × d² / 4. Convert Q to m³/s (divide m³/h by 3600) and d to metres so the result is in m/s. Thermal and insertion sensors also apply a profile factor (PF), giving v = Q / (A × PF).",
-  },
-  {
-    q: "What is the profile factor (PF)?",
-    a: "In turbulent pipe flow the velocity is highest at the centre and lowest near the wall. An insertion sensor measures the centre-line velocity, so a profile factor converts it to the mean velocity. SCHMIDT SS 20.2xx / 20.4xx / 20.5xx and HVAC 100 sensors use PF = 0.739; SS 20.6xx / 20.7xx use PF = 0.804. Use PF = 1.000 for the plain mean velocity.",
-  },
-  {
-    q: "What is the difference between standard and operating flow?",
-    a: "Standard flow (Nm³/h) is the gas volume referred to 20 °C and 1013.25 hPa. Operating flow is the actual volume at line pressure and temperature. The calculator converts operating to standard flow with the ideal gas law: Q_std = Q_op × [(1.01325 + p_over) / 1.01325] × [293.15 / (T + 273.15)].",
-  },
-  {
-    q: "What is a good flow velocity for compressed air, steam and water?",
-    a: "Typical design ranges are 6–20 m/s for compressed air (max 25 m/s), 10–25 m/s for natural gas and biogas, 25–40 m/s for saturated steam and 1.5–3 m/s for water or glycol. Too low a velocity gives a weak signal on some flow meters; too high causes pressure drop, noise and erosion.",
-  },
-  {
-    q: "How do I size a pipe for a given flow rate?",
-    a: "Choose the \"Calculate Pipe Size\" mode, enter the flow rate and the target velocity for your fluid, and the calculator returns the required inner diameter: d = √(4 × Q / (3600 × π × v × PF)). Round up to the next standard DN size.",
-  },
 ];
 
 // Keys used to store the calculator state in the URL so a result can be shared
@@ -161,7 +139,6 @@ export default function FlowCalculator() {
   // Copy feedback state
   const [copied, setCopied] = useState(false);
   const [linkCopied, setLinkCopied] = useState(false);
-  const [openFaq, setOpenFaq] = useState(0);
 
   // Pipe-size mode always solves for a round pipe
   const effectiveShape = calcMode === "diameter" ? "round" : pipeShape;
@@ -310,23 +287,6 @@ export default function FlowCalculator() {
     navigate({ search: `?${params.toString()}` }, { replace: true });
   }, [calcMode, pipeShape, flowType, diameterMm, diameterUnit, rectWidthMm, rectHeightMm, rectUnit, qStdInput, flowUnit, qOpInput, pOver, tempC, targetVelocity, selectedPfId, customPf, fluidType, navigate]);
 
-  // FAQ structured data for search engines
-  useEffect(() => {
-    const script = document.createElement("script");
-    script.type = "application/ld+json";
-    script.text = JSON.stringify({
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: FAQS.map((f) => ({
-        "@type": "Question",
-        name: f.q,
-        acceptedAnswer: { "@type": "Answer", text: f.a },
-      })),
-    });
-    document.head.appendChild(script);
-    return () => script.remove();
-  }, []);
-
   // Headline result for the active mode (used by the mobile bar and copy summary)
   const primaryResult = useMemo(() => {
     if (calcMode === "flow") return { label: "Flow Rate (Q)", value: calculatedFlowFromV.toFixed(1), unit: "m³/h" };
@@ -392,7 +352,7 @@ Link: ${window.location.href}
             <span>/</span>
             <Link to="/lean-manufacturing" className="hover:tw-text-[#ffd700] tw-transition-colors">Lean Resources</Link>
             <span>/</span>
-            <span className="tw-text-[#ffd700] tw-font-medium">Flow Velocity Calculator</span>
+            <span className="tw-text-[#ffd700] tw-font-medium">Flow Rate Calculator</span>
           </div>
 
           <div className="tw-flex tw-flex-col lg:tw-flex-row tw-items-start lg:tw-items-center tw-justify-between tw-gap-8">
@@ -402,11 +362,11 @@ Link: ${window.location.href}
                 Engineering Utility • Tool & Pipe Sizing
               </div>
               <h1 className="tw-text-3xl md:tw-text-4xl lg:tw-text-5xl tw-font-extrabold tw-tracking-tight tw-text-white">
-                Flow Velocity <span className="tw-text-[#ffd700]">Calculator</span>
+                <span className="tw-text-[#ffd700]">Flow Rate Calculator</span>{copy.h1.replace("Flow Rate Calculator", "")}
               </h1>
-              <p className="tw-mt-3 tw-text-gray-300 tw-text-base md:tw-text-lg tw-leading-relaxed">
-                Free online tool to calculate pipe flow velocity <span className="tw-text-[#ffd700] tw-font-semibold">v = Q / (A × PF)</span>, the flow rate for a target velocity, or the pipe diameter you need. Supports round and rectangular ducts, sensor profile factors, DN presets and ideal-gas conversion of operating to standard flow.
-              </p>
+              <div className="tw-mt-3 tw-text-gray-300 tw-text-base md:tw-text-lg tw-leading-relaxed">
+                <Blocks blocks={[introText, introButton]} />
+              </div>
             </div>
 
             {/* Test Check Quick Button */}
@@ -1169,108 +1129,12 @@ Link: ${window.location.href}
             </div>
           </div>
 
-          {/* --- REFERENCE DOCUMENTATION & SENSOR APPLICATION GUIDE --- */}
-          <div className="tw-mt-16 tw-grid tw-grid-cols-1 md:tw-grid-cols-3 tw-gap-6">
-            
-            <div className="tw-bg-white tw-p-6 tw-rounded-2xl tw-shadow-sm tw-border tw-border-gray-200">
-              <div className="tw-w-10 tw-h-10 tw-rounded-xl tw-bg-[#ffd700]/20 tw-text-amber-800 tw-flex tw-items-center tw-justify-center tw-mb-4">
-                <Gauge className="tw-w-5 tw-h-5" />
-              </div>
-              <h3 className="tw-text-base tw-font-bold tw-text-black tw-mb-2">Profile Factor (PF) Guide</h3>
-              <p className="tw-text-xs tw-text-gray-600 tw-leading-relaxed tw-mb-3">
-                Profile factors account for the non-uniform velocity profile in turbulent pipe flow:
-              </p>
-              <ul className="tw-text-xs tw-space-y-1.5 tw-text-gray-700">
-                <li>• <strong>PF = 0.739:</strong> For models SS 20.2xx, 20.4xx, 20.5xx, and HVAC 100 immersion probes.</li>
-                <li>• <strong>PF = 0.804:</strong> For models SS 20.6xx and 20.7xx precision sensors.</li>
-                <li>• <strong>PF = 1.000:</strong> Direct spatial mean average velocity without boundary correction.</li>
-              </ul>
-            </div>
-
-            <div className="tw-bg-white tw-p-6 tw-rounded-2xl tw-shadow-sm tw-border tw-border-gray-200">
-              <div className="tw-w-10 tw-h-10 tw-rounded-xl tw-bg-[#ffd700]/20 tw-text-amber-800 tw-flex tw-items-center tw-justify-center tw-mb-4">
-                <Thermometer className="tw-w-5 tw-h-5" />
-              </div>
-              <h3 className="tw-text-base tw-font-bold tw-text-black tw-mb-2">Ideal Gas Law Conversion</h3>
-              <p className="tw-text-xs tw-text-gray-600 tw-leading-relaxed tw-mb-3">
-                When converting operating flow (Q_op) to standard conditions (20 °C, 1013.25 hPa):
-              </p>
-              <div className="tw-bg-gray-50 tw-p-2.5 tw-rounded-lg tw-font-mono tw-text-[11px] tw-text-gray-800">
-                Q_std = Q_op × [(1.01325 + p_over) / 1.01325] × [293.15 / (T + 273.15)]
-              </div>
-              <p className="tw-text-[11px] tw-text-gray-500 tw-mt-2">
-                Allows seamless normalization between compressed line conditions and standard reference m³/h.
-              </p>
-            </div>
-
-            <div className="tw-bg-white tw-p-6 tw-rounded-2xl tw-shadow-sm tw-border tw-border-gray-200">
-              <div className="tw-w-10 tw-h-10 tw-rounded-xl tw-bg-[#ffd700]/20 tw-text-amber-800 tw-flex tw-items-center tw-justify-center tw-mb-4">
-                <Zap className="tw-w-5 tw-h-5" />
-              </div>
-              <h3 className="tw-text-base tw-font-bold tw-text-black tw-mb-2">Velocity Guidelines</h3>
-              <p className="tw-text-xs tw-text-gray-600 tw-leading-relaxed tw-mb-3">
-                Recommended industrial velocity standards for industrial fluids:
-              </p>
-              <ul className="tw-text-xs tw-space-y-1.5 tw-text-gray-700">
-                <li>• <strong>Compressed Air:</strong> 6 – 20 m/s (max 25 m/s)</li>
-                <li>• <strong>Saturated Steam:</strong> 25 – 40 m/s</li>
-                <li>• <strong>Industrial Water / Glycol:</strong> 1.5 – 3.0 m/s</li>
-                <li>• <strong>Natural Gas / Biogas:</strong> 10 – 25 m/s</li>
-              </ul>
-            </div>
-
+          {/* --- GUIDE, TABLES & FAQ --- */}
+          <div className="tw-mt-12 tw-rounded-2xl tw-border tw-border-gray-200 tw-bg-white tw-p-4 tw-shadow-sm md:tw-p-8">
+            <Blocks blocks={[introNotes]} />
+            <CopySections copy={copy} />
+            <CopyJsonLd copy={copy} />
           </div>
-
-          {/* --- HOW TO USE --- */}
-          <section className="tw-mt-12 tw-bg-white tw-rounded-2xl tw-p-6 md:tw-p-8 tw-shadow-sm tw-border tw-border-gray-200">
-            <h2 className="tw-text-xl md:tw-text-2xl tw-font-bold tw-text-black tw-mb-2">How to use the flow velocity calculator</h2>
-            <p className="tw-text-sm tw-text-gray-600 tw-mb-5 tw-max-w-3xl">
-              The tool solves the same equation three ways. Pick the mode that matches what you know, fill in the inputs, and the result updates as you type. Every result comes with the formula substitution so you can check it or paste it into a sizing report.
-            </p>
-            <div className="tw-grid tw-grid-cols-1 md:tw-grid-cols-3 tw-gap-4 tw-text-sm">
-              <div className="tw-p-4 tw-rounded-xl tw-bg-gray-50 tw-border tw-border-gray-200">
-                <div className="tw-font-bold tw-text-black tw-mb-1">1. Calculate velocity</div>
-                <p className="tw-text-gray-600 tw-text-xs tw-leading-relaxed">Know the flow rate and the pipe? Enter both to get the line velocity in m/s, ft/s and km/h, rated against the recommended range for air, gas, steam or water. Use this to check an existing line or to confirm a thermal-mass or insertion sensor will see enough velocity.</p>
-              </div>
-              <div className="tw-p-4 tw-rounded-xl tw-bg-gray-50 tw-border tw-border-gray-200">
-                <div className="tw-font-bold tw-text-black tw-mb-1">2. Calculate flow rate</div>
-                <p className="tw-text-gray-600 tw-text-xs tw-leading-relaxed">Know the pipe and the velocity a sensor reads? Get the volumetric flow in m³/h, m³/s and L/s. Handy for converting a velocity reading from a probe into a flow figure.</p>
-              </div>
-              <div className="tw-p-4 tw-rounded-xl tw-bg-gray-50 tw-border tw-border-gray-200">
-                <div className="tw-font-bold tw-text-black tw-mb-1">3. Calculate pipe size</div>
-                <p className="tw-text-gray-600 tw-text-xs tw-leading-relaxed">Know the flow you must carry and the velocity you want to stay at? Get the required inner diameter, plus the next standard DN size up and the velocity you'd actually get in it.</p>
-              </div>
-            </div>
-            <p className="tw-text-xs tw-text-gray-500 tw-mt-4">
-              Tip: for compressed air measured at line pressure, switch to <strong>Operating Data (Gas Law)</strong> and enter the gauge pressure and temperature; the calculator converts to standard flow (Nm³/h) before computing velocity.
-            </p>
-          </section>
-
-          {/* --- FAQ --- */}
-          <section className="tw-mt-8 tw-bg-white tw-rounded-2xl tw-p-6 md:tw-p-8 tw-shadow-sm tw-border tw-border-gray-200">
-            <div className="tw-flex tw-items-center tw-gap-2 tw-mb-4">
-              <HelpCircle className="tw-w-5 tw-h-5 tw-text-amber-600" />
-              <h2 className="tw-text-xl md:tw-text-2xl tw-font-bold tw-text-black">Frequently asked questions</h2>
-            </div>
-            <div className="tw-divide-y tw-divide-gray-200">
-              {FAQS.map((f, i) => (
-                <div key={f.q}>
-                  <button
-                    type="button"
-                    onClick={() => setOpenFaq(openFaq === i ? -1 : i)}
-                    aria-expanded={openFaq === i}
-                    className="tw-w-full tw-flex tw-items-center tw-justify-between tw-gap-4 tw-py-3.5 tw-text-left tw-text-sm md:tw-text-base tw-font-semibold tw-text-black hover:tw-text-amber-700"
-                  >
-                    {f.q}
-                    <ChevronDown className={`tw-w-4 tw-h-4 tw-flex-shrink-0 tw-transition-transform ${openFaq === i ? "tw-rotate-180" : ""}`} />
-                  </button>
-                  {openFaq === i && (
-                    <p className="tw-pb-4 tw-text-sm tw-text-gray-600 tw-leading-relaxed">{f.a}</p>
-                  )}
-                </div>
-              ))}
-            </div>
-          </section>
 
           {/* --- RELATED FLOW METERS BANNER --- */}
           <div className="tw-mt-12 tw-bg-gradient-to-r tw-from-[#1a1a1a] tw-to-neutral-900 tw-rounded-2xl tw-p-8 tw-text-white tw-flex tw-flex-col lg:tw-flex-row tw-items-center tw-justify-between tw-gap-6 tw-shadow-xl">

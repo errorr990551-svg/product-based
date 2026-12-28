@@ -1,5 +1,6 @@
 import React from 'react';
-import { Link } from 'react-router-dom'; // Added Link for the Contact button
+import { Link } from 'react-router-dom';
+import { Inline } from '../common/PageCopy';
 
 // --- Placeholder Icons ---
 // You can replace these with your actual icon components when they are ready.
@@ -19,7 +20,7 @@ const IconStep3 = ({ className }) => ( // Build
     <path strokeLinecap="round" strokeLinejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
   </svg>
 );
-const IconStep4 = ({ className }) => ( // ROI
+const IconStep4 = ({ className }) => ( // Review
   <svg className={className} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
     <path strokeLinecap="round" strokeLinejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
   </svg>
@@ -31,45 +32,13 @@ const IconStep5 = ({ className }) => ( // Expand
 );
 // --- End Placeholder Icons ---
 
-// The data for the 5 steps
+// The text of each step comes from the page copy
 const steps = [
-  {
-    icon: <IconStep1 className="tw-w-7 tw-h-7 tw-text-black" />,
-    title: "Deploy & Connect",
-    text: "Deploy your flow meters, smart water meters, IoT sensors and connect them to the IOT Sense gateway."
-  },
-  {
-    icon: <IconStep2 className="tw-w-7 tw-h-7 tw-text-black" />,
-    title: "Stream & Explore",
-    text: (
-    <>
-      The data will stream into our portal — login via{" "}
-      <Link
-      to="/"
-      onClick={() => window.scrollTo(0, 0)}
-      className="tw-no-underline"
-    >
-      iotaflow.in
-    </Link>
-      , explore dashboards, set alerts, build workflows.
-    </>
-  )
-  },
-  {
-    icon: <IconStep3 className="tw-w-7 tw-h-7 tw-text-black" />,
-    title: "Build & Customize",
-    text: "Use the no-code builder to craft your own dashboards, reports, compliance logs and automation rules."
-  },
-  {
-    icon: <IconStep4 className="tw-w-7 tw-h-7 tw-text-black" />,
-    title: "Realise ROI",
-    text: "Start realising ROI in months: improved flow-efficiency, leak detection, utility cost savings, streamlined compliance."
-  },
-  {
-    icon: <IconStep5 className="tw-w-7 tw-h-7 tw-text-black" />,
-    title: "Expand & Scale",
-    text: "Expand as you go: add more sites, integrate pump/valve data, tie in energy, link to CMMS/ERP and move to Industry 4.0 maturity."
-  }
+  { icon: <IconStep1 className="tw-w-7 tw-h-7 tw-text-black" />, title: "Deploy & Connect" },
+  { icon: <IconStep2 className="tw-w-7 tw-h-7 tw-text-black" />, title: "Stream & Explore" },
+  { icon: <IconStep3 className="tw-w-7 tw-h-7 tw-text-black" />, title: "Build & Customize" },
+  { icon: <IconStep4 className="tw-w-7 tw-h-7 tw-text-black" />, title: "Review & Report" },
+  { icon: <IconStep5 className="tw-w-7 tw-h-7 tw-text-black" />, title: "Expand & Scale" },
 ];
 
 // Single Step Card Component
@@ -93,7 +62,7 @@ const StepCard = ({ icon, title, text, stepNumber }) => (
         {title}
       </h3>
       <p className="tw-mt-2 tw-text-sm tw-text-gray-600">
-        {text}
+        <Inline text={text} />
       </p>
     </div>
 
@@ -104,7 +73,10 @@ const StepCard = ({ icon, title, text, stepNumber }) => (
 );
 
 // Main Component
-function Getstarted() {
+const TITLE = "Getting started";
+
+function Getstarted({ copy }) {
+  const texts = copy.sections[TITLE][0].items;
   return (
     <div className="tw-bg-black tw-py-16 sm:tw-py-24">
       <div className="tw-container tw-mx-auto tw-px-4">
@@ -115,7 +87,7 @@ function Getstarted() {
           {/* Left Side: Heading with Arrow */}
           <div className="tw-relative tw-text-left tw-w-fit">
             <h2 className="tw-text-3xl lg:tw-text-5xl tw-font-bold tw-text-white tw-relative tw-z-10">
-              How to Get Started
+              {TITLE}
             </h2>
             
             {/* Custom Bold Arrow Underline */}
@@ -151,7 +123,7 @@ function Getstarted() {
               key={index}
               icon={step.icon}
               title={step.title}
-              text={step.text}
+              text={texts[index]}
               stepNumber={index + 1}
             />
           ))}

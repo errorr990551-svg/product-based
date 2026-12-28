@@ -55,6 +55,7 @@ const ApplicationForm = () => {
         setError(data?.message || "Failed to submit application. Please try again.");
         return;
       }
+      trackEvent("generate_lead", { form_name: "careers" });
       trackEvent("job_application", { form_name: "careers" });
       markSubmitted();
       setSentName(formData.fullName);
@@ -88,6 +89,7 @@ const ApplicationForm = () => {
 
         {sentName !== null ? (
           <ThankYou
+            formName="careers"
             dark
             name={sentName}
             text="We have received your application. Our HR team will review it and contact shortlisted candidates."

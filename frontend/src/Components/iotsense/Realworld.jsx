@@ -1,8 +1,12 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
+import { Blocks } from '../common/PageCopy';
 
 import realWorldImg from '../../images/Ultrasonic_Flow_meter_Air_ATZTA TRXTRZ_PPT_(3).webp';
 
-function Realworld() {
+const TITLE = "Compressed-air example";
+
+function Realworld({ copy }) {
   return (
     // Reduced vertical padding (py-10 instead of py-16/24)
     <div className="tw-bg-white tw-py-10 sm:tw-py-12">
@@ -20,33 +24,21 @@ function Realworld() {
             {/* Text Content */}
             <div className="tw-py-1">
               {/* Reduced heading size and margin */}
-              <h3 className="tw-text-xl sm:tw-text-2xl tw-font-bold tw-text-gray-900 tw-mb-4">
-                Real-World Application: Enhancing Compressor Efficiency with TRX Ultrasonic Air Flow Meter
-              </h3>
+              <h2 className="tw-text-xl sm:tw-text-2xl tw-font-bold tw-text-gray-900 tw-mb-4">{TITLE}</h2>
 
               {/* Reduced text size and spacing */}
-              <div className="tw-space-y-3 tw-text-sm sm:tw-text-base tw-text-gray-700 tw-leading-relaxed">
-                <p>
-                  Compressed air systems are among the most energy-intensive operations in manufacturing — accounting for <span className="tw-font-bold tw-text-black">up to 23% of a plant’s total energy consumption.</span>
-                </p>
-                
-                <p>
-                  By integrating our TRX Ultrasonic Air Flow Meter (UFM) with the IoT Sense platform and an energy meter, you can achieve real-time monitoring of air generation versus energy consumption. The system tracks kilowatt-hours (kWh) consumed per cubic meter (m³) of compressed air produced, providing an instant snapshot of compressor performance.
-                </p>
-                
-                <p className="tw-italic tw-text-gray-600 tw-font-medium">
-                  An interactive live dashboard instantly detects efficiency drops, leakages, or overloading, enabling proactive, predictive maintenance that drives energy savings, enhances operational transparency, and reduces compressor energy costs for sustainable performance.
-                </p>
+              <div className="tw-text-sm sm:tw-text-base tw-text-gray-700 tw-leading-relaxed">
+                <Blocks blocks={copy.sections[TITLE]} />
               </div>
 
               {/* Learn More Button - slightly smaller padding/margin */}
               <div className="tw-mt-6">
-                <a 
-                  href="/product-detail/detail14" 
+                <Link
+                  to="/product-detail/detail14" 
                   className="tw-inline-flex tw-items-center tw-justify-center tw-px-6 tw-py-2 tw-text-sm sm:tw-text-base tw-font-bold tw-text-black tw-bg-[#ffd700] tw-rounded-lg tw-shadow-md tw-transition-all tw-duration-300 hover:tw-bg-yellow-400 hover:tw-shadow-lg hover:-tw-translate-y-1 tw-no-underline"
                 >
                   Explore the TRX Air Flow Meter
-                </a>
+                </Link>
               </div>
 
             </div>

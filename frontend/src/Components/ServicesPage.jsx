@@ -1,5 +1,7 @@
 import "../styles/bootstrap-icons-subset.css";
 import React, { useEffect } from 'react';
+import { Blocks, CopyJsonLd, CopySections, parseCopy } from './common/PageCopy';
+import text from '../data/pageCopy/services';
 
 // --- Actual Images for "On-site service support" section ---
 import serviceImg1 from '../images/Service_1.webp';
@@ -23,36 +25,9 @@ import logoMangalore from '../images/Mangalore_SEZ _Limited.webp';
 import logoUltraTech from '../images/UltraTech_Cement – Dalla.webp';
 import logoAdani from '../images/Adani_Natural _Resources.webp';
 
-const servicesList = [
-  {
-    title: "Installation & Commissioning",
-    description: "Professional installation and commissioning of flow meters and telemetry systems ensuring accurate measurement, process compliance, and seamless integration with existing infrastructure. Expert engineers validate alignment, flow profile, and data connectivity for CGWA - compliant operations."
-  },
-  {
-    title: "AMC / CAMC",
-    description: "Comprehensive Annual and Comprehensive Maintenance Contracts designed for continuous system uptime, reduced operational risk, and extended instrument life. Includes preventive maintenance, calibration checks, and full system health audits."
-  },
-  {
-    title: "On-site NABL calibration (water, wastewater, fluids, slurries & liquids – ISO 17025)",
-    description: "NABL-accredited on-site calibration of liquid flow using portable ultrasonic flow meters in compliance with ISO/IEC 17025 standards."
-  },
-  {
-    title: "On-site calibration for air & gases (portable thermal mass)",
-    description: "Precise on-site calibration of air and gas flow meters using portable thermal mass flow meters."
-  },
-  {
-    title: "Factory Calibration – Oil & Air Meters",
-    description: "In-house calibration of oil and air flow meters on dedicated test benches under controlled conditions."
-  },
-  {
-    title: "Site survey & assessment",
-    description: "Comprehensive site surveys and hydraulic assessments to identify ideal flow meter sizing, positioning, and integration methods.Optimizes system performance while minimizing pressure loss and maintenance downtime."
-  },
-  {
-    title: "IoT / telemetry integration",
-    description: "Seamless integration of flow metering systems with IOT and telemetry gateways for real-time monitoring, analytics, and remote data visualization. Compatible with IOTAFLOW Cloud (iotaflow.in) and NIC / CGWA / CPCB data compliance frameworks."
-  }
-];
+const copy = parseCopy(text);
+const optionRows = copy.sections["Calibration options"][0].rows;
+const benchScope = (name) => optionRows.find(([bench]) => bench === name)[1];
 
 const testimonials = [
   {
@@ -106,35 +81,22 @@ const ServicesPage = () => {
           <div className="tw-grid lg:tw-grid-cols-12 tw-gap-6 md:tw-gap-12 lg:tw-gap-16 tw-items-stretch">
             
             {/* --- Left Column: Text Content (Span 7) --- */}
-            <div className="lg:tw-col-span-7 tw-flex tw-flex-col">
+            <div className="lg:tw-col-span-7 tw-min-w-0">
               {/* Section Heading */}
               <div className="tw-mb-10">
                 <p className="tw-text-[#ffd700] tw-font-bold tw-uppercase tw-tracking-widest tw-mb-2 tw-text-xl tw-leading-[1.2]">
                   Our Expertise
                 </p>
                 <h1 className="tw-text-2xl md:tw-text-4xl lg:tw-text-5xl tw-font-bold tw-text-black">
-                  Industrial Flow Meter Calibration & On-Site Engineering Services
+                  {copy.h1}
                 </h1>
                 <div className="tw-h-1.5 tw-w-24 tw-bg-[#ffd700] tw-mt-4 tw-rounded-full"></div>
               </div>
 
-              {/* Service List (Text Only, No Cards) */}
-              <div className="tw-space-y-8 tw-flex-1">
-                {servicesList.map((service, index) => (
-                  <div key={index} className="tw-group">
-                    <h2 className="tw-text-xl md:tw-text-2xl tw-font-bold tw-text-black tw-mb-2 group-hover:tw-text-[#e6c200] tw-transition-colors">
-                      {service.title}
-                    </h2>
-                    <p className="tw-text-gray-600 tw-text-base md:tw-text-lg tw-leading-relaxed">
-                      {service.description}
-                    </p>
-                    {/* Subtle Separator (except for last item) */}
-                    {index !== servicesList.length - 1 && (
-                      <div className="tw-h-px tw-bg-gray-200 tw-mt-6 tw-w-full"></div>
-                    )}
-                  </div>
-                ))}
+              <div className="tw-mb-10 tw-text-base md:tw-text-lg tw-leading-relaxed tw-text-gray-700">
+                <Blocks blocks={copy.intro} />
               </div>
+              <CopySections copy={copy} titles={["Calibration options"]} />
             </div>
 
             {/* --- Right Column: Vertical Image Stack (Span 5 - Smaller) --- */}
@@ -164,7 +126,7 @@ const ServicesPage = () => {
                 <div className="tw-flex-1 tw-rounded-2xl tw-overflow-hidden tw-shadow-xl">
                   <img 
                     src={serviceImg3} 
-                    alt="On-site NABL accredited water flow calibration using portable ultrasonic flow meter" 
+                    alt="On-site water flow calibration using a portable ultrasonic flow meter" 
                     className="tw-w-full tw-h-full tw-object-cover tw-transition-transform tw-duration-700 hover:tw-scale-105"
                   />
                 </div>
@@ -181,25 +143,25 @@ const ServicesPage = () => {
         <div className="tw-container tw-mx-auto tw-px-4">
           <div className="tw-text-center tw-mb-8 md:tw-mb-12">
             <h2 className="tw-text-2xl md:tw-text-3xl lg:tw-text-4xl xl:tw-text-5xl tw-font-bold tw-text-black tw-mb-4 tw-max-w-5xl tw-mx-auto tw-leading-tight">
-              NABL Traceable Calibration Lab for Water & Oil (ISO 17025)
+              Calibration Certificates and Traceability
             </h2>
             <div className="tw-h-1.5 tw-w-24 tw-bg-[#ffd700] tw-mx-auto tw-rounded-full"></div>
-            <p className="tw-text-gray-600 tw-text-sm md:tw-text-base lg:tw-text-lg tw-leading-relaxed tw-mt-3 md:tw-mt-4 tw-max-w-3xl tw-mx-auto">
-              Our in-house calibration lab is ISO 17025 accredited, ensuring precise and reliable calibration services.
-            </p>
+            <div className="tw-text-gray-600 tw-text-sm md:tw-text-base lg:tw-text-lg tw-leading-relaxed tw-mt-3 md:tw-mt-4 tw-max-w-3xl tw-mx-auto">
+              <Blocks blocks={copy.sections["Calibration Certificates and Traceability"]} />
+            </div>
           </div>
 
           <div className="tw-grid md:tw-grid-cols-2 tw-gap-4 md:tw-gap-6 lg:tw-gap-12">
             {/* Item 1 - Water */}
             <div className="tw-group tw-flex tw-flex-col">
               <div className="tw-rounded-2xl tw-overflow-hidden tw-shadow-xl tw-bg-white tw-aspect-video tw-mb-6">
-                <img src={calibImg1} alt="ISO 17025 compliant NABL traceable water calibration bench for electromagnetic meters" className="tw-w-full tw-h-full tw-object-cover tw-transition-transform tw-duration-500 group-hover:tw-scale-105" />
+                <img src={calibImg1} alt="Water calibration bench for flow meters" className="tw-w-full tw-h-full tw-object-cover tw-transition-transform tw-duration-500 group-hover:tw-scale-105" />
               </div>
               <h3 className="tw-text-xl md:tw-text-2xl tw-font-bold tw-text-black tw-text-center tw-mb-3">
                   Water Calibration Bench
               </h3>
               <p className="tw-text-gray-600 tw-text-center tw-leading-relaxed tw-px-4 tw-flex-grow">
-                Our NABL-traceable water calibration bench provides high-precision testing for Woltmann, electromagnetic, and ultrasonic flow meters. Each calibration follows ISO 17025 standards, ensuring reliable, repeatable accuracy for CGWA and CPCB-compliant applications.
+                {benchScope("Water calibration bench")}
               </p>
             </div>
 
@@ -212,12 +174,19 @@ const ServicesPage = () => {
                   Oil Calibration Bench
               </h3>
               <p className="tw-text-gray-600 tw-text-center tw-leading-relaxed tw-px-4 tw-flex-grow">
-                Our dedicated oil flow calibration setup handles RPD, turbine and positive displacement meters under controlled flow and viscosity conditions. Calibrations are traceable to NABL standards, guaranteeing dependable performance for industrial and process applications.
+                {benchScope("Oil calibration bench")}
               </p>
             </div>
           </div>
         </div>
       </section>
+
+      <div className="tw-container tw-mx-auto tw-px-4 tw-py-12 md:tw-py-16">
+        <CopySections
+          copy={copy}
+          titles={["CGWA calibration context", "Related meters", "Installation, maintenance and telemetry"]}
+        />
+      </div>
 
       {/* ==================== SECTION 3: Service Cases Graph ==================== */}
       <section className="tw-py-12 md:tw-py-16 lg:tw-py-24 tw-bg-gray-50">
@@ -316,11 +285,12 @@ const ServicesPage = () => {
             {/* Left: Text Content */}
             <div>
                <h2 className="tw-text-2xl md:tw-text-4xl tw-font-bold tw-text-black tw-mb-6 tw-leading-tight">
-                  Beyond flow measurement we provide automation services like fuel ratio control, combustion system optimization, dosing control
+                  Automation services
                   <span className="tw-block tw-h-1.5 tw-w-24 tw-bg-[#ffd700] tw-mt-4 tw-rounded-full"></span>
                </h2>
                
                <div className="tw-text-gray-600 tw-text-base md:tw-text-lg tw-leading-relaxed tw-space-y-6">
+                  <Blocks blocks={copy.sections["Automation services"]} />
                   <p>
                     We develop intelligent control solutions that manage critical process parameters such as fuel–air balance, thermal efficiency, and accurate chemical injection. These systems are engineered to deliver stable operations, minimize energy losses, and maintain consistent output quality across varying operating conditions.
                   </p>
@@ -345,8 +315,10 @@ const ServicesPage = () => {
         </div>
       </section>
 
-      
-
+      <div className="tw-container tw-mx-auto tw-px-4 tw-py-12 md:tw-py-16">
+        <CopySections copy={copy} titles={["Frequently asked questions", "Book a calibration or site survey"]} />
+      </div>
+      <CopyJsonLd copy={copy} />
     </div>
   )
 }

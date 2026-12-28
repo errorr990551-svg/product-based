@@ -6,6 +6,7 @@ import api from "../../services/api";
 import trackEvent from "../../utils/trackEvent";
 import { usePopup } from "../../context/PopupContext";
 import LazyIframe from "../LazyIframe";
+import PhoneLink from "../common/PhoneLink";
 import ThankYou from "../common/ThankYou";
 import { cleanPhone, isValidPhone, PHONE_ERROR } from "../../utils/phone";
 import { formErrorText } from "../../utils/formError";
@@ -80,8 +81,8 @@ const Contact = () => {
             <h2 className="h5 mt-4">Talk to sales</h2>
             {contactDetailsRevealed ? (
               <p>
-                📞 +91-9910693866 <br />
-                ☎️ 011-46254603 <br />
+                📞 <PhoneLink place="contact_page" /> <br />
+                ☎️ <PhoneLink phone="landline" place="contact_page" /> <br />
                 📧 contact@iotaflow.com
               </p>
             ) : (
@@ -97,7 +98,7 @@ const Contact = () => {
             <h2 className="h5 mt-4">Contact Service Support</h2>
             {contactDetailsRevealed ? (
               <p>
-                📞 +91-9779085987 <br />
+                📞 <PhoneLink phone="service" place="contact_page" /> <br />
                 📧 account@iotaflow.com
               </p>
             ) : (
@@ -120,7 +121,7 @@ const Contact = () => {
           {/* Right Form Section */}
           <Col md={6}>
             {sentName !== null ? (
-              <ThankYou name={sentName} buttonText="Send another enquiry" onClose={() => setSentName(null)} />
+              <ThankYou formName="contact_page" name={sentName} buttonText="Send another enquiry" onClose={() => setSentName(null)} />
             ) : (
               <>
                 <h2 className="mb-3">Drop in your details below</h2>
@@ -248,7 +249,7 @@ const Contact = () => {
             <Col md={4} className="text-center mb-3">
               <h3 className="h6 text-uppercase">Call Us Anytime</h3>
               {contactDetailsRevealed ? (
-                <p>+91-9910693866 <br /> 011-46254603</p>
+                <p><PhoneLink place="contact_page" /> <br /> <PhoneLink phone="landline" place="contact_page" /></p>
               ) : (
                 <button
                   onClick={() => openPopup("reveal_contact")}

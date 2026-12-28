@@ -164,6 +164,7 @@ const renderBodies = async (routes) => {
 const SECTIONS = [
   [/^\/case-studies\//, 'Case Studies', '/casestudies'],
   [/^\/about-us\//, 'About Us', '/about-us'],
+  [/^\/flow-calculator$/, 'Lean Resources', '/lean-manufacturing'],
 ];
 const breadcrumbJsonLd = (route) => {
   if (route.path === '/' || route.noindex || route.canonical) return '';
@@ -171,7 +172,7 @@ const breadcrumbJsonLd = (route) => {
   const section = SECTIONS.find(([re]) => re.test(route.path));
   if (section) crumbs.push([section[1], section[2]]);
   else if (route.name) crumbs.push(['Market Area', '/market-area']);
-  crumbs.push([route.name || route.title.split(' | ')[0].trim(), route.path]);
+  crumbs.push([route.name || route.breadcrumb || route.title.split(' | ')[0].trim(), route.path]);
   const data = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
