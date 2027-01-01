@@ -29,7 +29,7 @@ If the meter is for a CGWA submission, state that requirement in the enquiry so 
 
 ## Related meters
 
-| Meter type named for calibration or service | Page |
+| Meter type | Page |
 |---|---|
 | Woltmann water meter | [Woltmann turbine water meter](/product-detail/detail10) |
 | Electromagnetic flow meter | [MF-PRO electromagnetic flow meter](/product-detail/detail7) |
@@ -50,17 +50,17 @@ See [IOT Sense](/iotsense) for the monitoring platform and [accessories](/access
 
 ## Automation services
 
-Beyond flow measurement, the page lists automation services for fuel ratio control, combustion system optimization and dosing control.
+Beyond flow measurement, we provide automation services for fuel ratio control, combustion system optimization and dosing control.
 
 ## Frequently asked questions
 
 ### Do you calibrate flow meters on site?
 
-Yes. The page describes on-site liquid calibration using portable ultrasonic flow meters, and on-site air and gas calibration using portable thermal mass flow meters.
+Yes. We offer on-site liquid calibration using portable ultrasonic flow meters, and on-site air and gas calibration using portable thermal mass flow meters.
 
 ### Which meters are calibrated on the in-house benches?
 
-The water bench is described for Woltmann, electromagnetic and ultrasonic flow meters. The oil bench is described for RPD, turbine and positive displacement meters. Oil and air meters are also described under factory calibration.
+The water bench is for Woltmann, electromagnetic and ultrasonic flow meters. The oil bench is for RPD, turbine and positive displacement meters. Factory calibration also covers oil and air meters.
 
 ### What will the calibration certificate show?
 

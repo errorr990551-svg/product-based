@@ -36,7 +36,7 @@ Velocity from flow, with the sensor profile factor:
 
 v = Q / (A × PF)
 
-Combined form shown on the page, with Q in m³/h and d in metres:
+Combined form, with Q in m³/h and d in metres:
 
 v = (4 × Q) / (3600 × π × d² × PF)
 
@@ -69,7 +69,7 @@ Inputs: operating flow Q_op = 8 m³/h, gauge pressure 6 bar, temperature 30 °C,
 - Velocity calculated from the standard flow = (53.55 / 3600) / 0.001963 = 7.58 m/s
 - Velocity calculated from the operating flow, without conversion = (8 / 3600) / 0.001963 = 1.13 m/s
 
-The two velocities differ because one uses standard volume and the other uses volume at line conditions. The tool tip says Operating Data mode converts to standard flow before computing velocity. State which basis you used when you compare the result with a meter range.
+The two velocities differ because one uses standard volume and the other uses volume at line conditions. Operating Data mode converts to standard flow before computing velocity. State which basis you used when you compare the result with a meter range.
 
 ### Steam: velocity check on an 80 mm bore
 
@@ -91,7 +91,7 @@ Inputs: Q = 600 m³/h, d = 80 mm = 0.080 m, PF = 1.000.
 
 ## Velocity bands shown by the calculator
 
-These bands are the ranges printed on this calculator. They are not presented here as a piping-design code. A piping design velocity and a flow meter's measuring range are different limits. Confirm the basis before using a band to accept or reject a line.
+These bands are the ranges printed on this calculator. They are not a piping-design code. A piping design velocity and a flow meter's measuring range are different limits. Confirm the basis before using a band to accept or reject a line.
 
 | Fluid | Band shown on this calculator |
 |---|---|
@@ -123,7 +123,7 @@ The table below assumes the DN number equals the inner diameter and PF = 1.000, 
 | DN250 | 353.43 |
 | DN300 | 508.94 |
 
-DN125 is included for reference. The calculator presets listed on the page run from DN15 to DN300 and do not include a DN125 preset.
+DN125 is included for reference. The calculator presets run from DN15 to DN300 and do not include a DN125 preset.
 
 ## From a velocity result to a meter type
 

@@ -18,7 +18,7 @@ Technical values below are taken from the Apator Ultrimis ultrasonic water meter
 | UL16 | 40 | 16 | 20 | 102.4 | 64 | 4.8 |
 | UL25 | 50 | 25 | 31.25 | 160 | 100 | 12 |
 
-The product page summarises the range as Q1 from 0.75 l/h to Q4 up to 31.25 m³/h, model dependent. In the catalogue, 0.75 l/h is the DN15 starting flow. The DN15 minimum flow Q1 is 10 l/h.
+In the catalogue, 0.75 l/h is the DN15 starting flow. The DN15 minimum flow Q1 is 10 l/h.
 
 ## R ratio: standard and optional
 
@@ -33,7 +33,7 @@ The catalogue states "R250 in standard". Specify the R ratio required for the si
 
 ## Accuracy
 
-The error limits on the product page match accuracy class 2 of OIML R 49.
+The error limits below match accuracy class 2 of OIML R 49.
 
 | Flow zone | Maximum permissible error |
 |---|---|
@@ -58,7 +58,7 @@ Q2/Q1 = 1.6 and Q4/Q3 = 1.25, as defined for water meters under OIML R 49 and sh
 | Communications | NFC, Wireless M-Bus (OMS), LoRaWAN |
 | Installation | Any orientation; no upstream or downstream straight pipe sections required |
 
-Tamper and status logging listed on the page covers backflow, zero flow, battery status and unauthorized access.
+Tamper and status logging covers backflow, zero flow, battery status and unauthorized access.
 
 ## Installation
 
@@ -66,7 +66,7 @@ The catalogue allows installation in any orientation and states that upstream an
 
 ## Remote reading
 
-| Interface | Role stated for Ultrimis |
+| Interface | Role |
 |---|---|
 | NFC | Mobile diagnostics and local reading |
 | Wireless M-Bus (OMS) | Walk-by, drive-by and stationary AMR reading |
@@ -76,9 +76,9 @@ For meter data brought into a monitoring platform, see [IOT Sense](/iotsense). T
 
 ## Manufacturer Certifications and Approvals
 
-These are manufacturer certifications shown on the IOTAFLOW product page and supported by the linked catalogue. They are not a statement of an Indian approval.
+These are manufacturer certifications, supported by the linked catalogue. They are not a statement of an Indian approval.
 
-| Listed item |
+| Certification or standard |
 |---|
 | CE |
 | WRAS |

@@ -11,16 +11,16 @@ IOT Sense is IOTAFLOW's IoT platform for flow measurement, smart water metering 
 |---|---|
 | IoT flow meters and smart water meters | Flow, totaliser, velocity and cumulative usage |
 | Telemetry gateways | Remote transfer of meter data |
-| SCADA/PLC and ERP/CMMS | Plant and maintenance systems named as integration sources |
-| Mobile or remote sensors | Additional field inputs named on the page |
+| SCADA/PLC and ERP/CMMS | Plant and maintenance systems that can be integrated |
+| Mobile or remote sensors | Additional field inputs |
 
-Protocols named on the page: Modbus, HART, wireless IoT, LoRa and NB-IoT.
+Supported protocols: Modbus, HART, wireless IoT, LoRa and NB-IoT.
 
-Deployment options named on the page: on-premises, hybrid cloud or cloud, from one smart water meter to a large multi-site meter network.
+Deployment options: on-premises, hybrid cloud or cloud, from one smart water meter to a large multi-site meter network.
 
 ## Dashboards, alerts and reports
 
-| Function | What the page states |
+| Function | What it does |
 |---|---|
 | Live dashboards | Volumetric or mass flow, totaliser, velocity, cumulative usage |
 | Remote telemetry | Water, steam, air and chemical flows; smart water meter networks |
@@ -29,11 +29,11 @@ Deployment options named on the page: on-premises, hybrid cloud or cloud, from o
 | Compliance reports | CGWA extraction limits, CPCB discharge monitoring, NIC data-interface export |
 | Loss tracking | Leak and reverse-flow detection, non-revenue water tracking |
 
-The page also describes a no-code workbench, anomaly detection, natural-language queries and edge analytics. Ask for a demonstration of the functions required for your project before they are written into a specification.
+IOT Sense also has a no-code workbench, anomaly detection, natural-language queries and edge analytics. Ask for a demonstration of the functions required for your project before they are written into a specification.
 
 ## Telemetry hardware
 
-[Telemetry gateways and accessories](/accessories) include 4G RTU IoT gateways and RTU-IOT4G units described as NIC-compliant. Those gateways take Modbus inputs from 1, 2 or 4 flow meters and send data to the IOTAFLOW Cloud (iotaflow.in) or to NIC servers. A solar power system for flow meters is listed for remote installations.
+[Telemetry gateways and accessories](/accessories) include 4G RTU IoT gateways and NIC-compliant RTU-IOT4G units. Those gateways take Modbus inputs from 1, 2 or 4 flow meters and send data to the IOTAFLOW Cloud (iotaflow.in) or to NIC servers. A solar power system for flow meters is available for remote installations.
 
 Related meters that can feed a telemetry network:
 
@@ -54,7 +54,7 @@ IOT Sense supports compliance reporting for CGWA extraction limits and NIC data-
 
 ## Industrial and Utility Use Cases
 
-| Use case | Focus stated |
+| Use case | Focus |
 |---|---|
 | Water utilities and smart cities | Smart water meters, telemetry, AMR/AMI, leak detection, NRW reduction |
 | Industrial plants | Cooling water, chemicals and compressed air, correlated with energy use |
@@ -64,7 +64,7 @@ IOT Sense supports compliance reporting for CGWA extraction limits and NIC data-
 
 ## Compressed-air example
 
-The page describes the [TRX ultrasonic air flow meter](/product-detail/detail14) connected to IOT Sense with an energy meter, so air generation can be compared with energy consumption as kWh per m³ of compressed air. The dashboard is described as showing efficiency drops, leakage or overloading. The page states that compressed air can account for up to 23% of a plant's total energy consumption.
+The [TRX ultrasonic air flow meter](/product-detail/detail14) connects to IOT Sense with an energy meter, so air generation can be compared with energy consumption as kWh per m³ of compressed air. The dashboard shows efficiency drops, leakage or overloading. Compressed air can account for up to 23% of a plant's total energy consumption.
 
 ## Getting started
 
@@ -82,13 +82,13 @@ Service support for telemetry integration is described on [services](/services).
 
 Flow and utility-meter data: volumetric or mass flow, totaliser, velocity and cumulative usage from IoT flow meters and smart water meters, plus telemetry gateways.
 
-### Which protocols are named?
+### Which protocols are supported?
 
 Modbus, HART, wireless IoT, LoRa and NB-IoT.
 
 ### Can it support CGWA reporting?
 
-The page states that compliance reports can be generated for CGWA extraction limits and for NIC data-interface export. Confirm the required data format and hosting arrangement for the site.
+Compliance reports can be generated for CGWA extraction limits and for NIC data-interface export. Confirm the required data format and hosting arrangement for the site.
 
 ### Where is the data viewed?
 
