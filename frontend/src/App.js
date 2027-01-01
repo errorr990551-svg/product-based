@@ -20,6 +20,7 @@ import Footer from "./Components/Footer";
 
 // ABOVE-THE-FOLD COMPONENTS (Static)
 import BannerSlider from "./Components/Home/BannerSlider";
+import HomeIntro from "./Components/Home/HomeIntro";
 import HeroSection from "./Components/Home/HeroSection";
 
 // LAZY-LOADED COMPONENTS
@@ -104,6 +105,7 @@ function HomePage() {
   return (
     <>
       <BannerSlider />
+      <HomeIntro />
       {/* No inner Suspense here on purpose: on a click from another page React then keeps
           the old page on screen until the home sections have downloaded, instead of showing a
           short "Loading section..." block that made the footer jump (CLS). On a first visit

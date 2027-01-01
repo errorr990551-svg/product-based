@@ -1,5 +1,6 @@
 import React from 'react';
 import { Container, Row } from 'react-bootstrap';
+import { Link } from 'react-router-dom';
 import ProductCard from './ProductCardd';
 
 import waterIcon from '../../images/icon1.webp';
@@ -9,8 +10,12 @@ import oilIcon from '../../images/icon3.webp';
 import gasIcon from '../../images/icon4.webp';
 import steamIcon from '../../images/icon5 (2).webp';
 import chemicalIcon from '../../images/icon6.webp';
-//import { div } from 'framer-motion/client';
 
+
+// Name of a meter type in the cards, linked to its page
+const Meter = ({ to, children }) => (
+  <Link to={to} className="tw-font-bold tw-text-black tw-underline">{children}</Link>
+);
 
 function ProductsSection() {
   return (
@@ -35,9 +40,9 @@ function ProductsSection() {
               </p>
               <p><strong>Types of Water Flow Meters:</strong></p>
               <ol>
-                <li><strong>Electromagnetic Flow Meters:</strong> Use electrodes to measure conductive fluids with high accuracy. They are low maintenance and don’t impede water flow.</li>
-                <li><strong>Ultrasonic Flow Meters:</strong> These inline meters have no moving parts, providing accurate, economical monitoring for hot water and demineralized water applications.</li>
-                <li><strong>Mechanical Flow Meters:</strong> Utilize a Turbine to track flow rates. They require regular maintenance due to mechanical wear.</li>
+                <li><Meter to="/product-detail/detail7">Electromagnetic Flow Meters:</Meter> Use electrodes to measure conductive fluids with high accuracy. They are low maintenance and don’t impede water flow.</li>
+                <li><Meter to="/product-detail/detail2">Ultrasonic Flow Meters:</Meter> These inline meters have no moving parts, providing accurate, economical monitoring for hot water and demineralized water applications.</li>
+                <li><Meter to="/product-detail/detail10">Mechanical Flow Meters:</Meter> Utilize a Turbine to track flow rates. They require regular maintenance due to mechanical wear.</li>
               </ol>
             </div>
           }
@@ -55,7 +60,7 @@ function ProductsSection() {
               </p>
               <ol>
                 <li><strong>Differential Pressure Flow Meters:</strong> Include orifice, Vortex & V-cone. They require additional pressure and temperature measurements.</li>
-                <li><strong>Thermal Mass Flow Meters:</strong> Measure mass flow directly, without needing extra devices. They handle large compressed air pipes, offer high rangeability, and are easy to install. They detect low flow rates, do not create pressure drops, and are cost-efficient for mass flow measurement.</li>
+                <li><Meter to="/product-detail/detail15">Thermal Mass Flow Meters:</Meter> Measure mass flow directly, without needing extra devices. They handle large compressed air pipes, offer high rangeability, and are easy to install. They detect low flow rates, do not create pressure drops, and are cost-efficient for mass flow measurement.</li>
               </ol>
             </div>
           }
@@ -69,7 +74,7 @@ function ProductsSection() {
           details={
             <div>
               <p>
-                Positive Displacement (PD) meters are highly reliable and accurate for measuring oil flow, suitable for fluids like hydrocarbons, oils, diesel, fuels, and solvents. They work by counting the rotations of a rotor within a chamber of fixed volume, translating to precise volumetric flow rates.
+                <Meter to="/product-detail/detail11">Positive Displacement (PD) meters</Meter> are highly reliable and accurate for measuring oil flow, suitable for fluids like hydrocarbons, oils, diesel, fuels, and solvents. They work by counting the rotations of a rotor within a chamber of fixed volume, translating to precise volumetric flow rates.
               </p>
               <p>
                 The benefits of PD meters include their high accuracy, achieved through precision manufacturing with minimal clearance between internal parts. They also offer consistent accuracy over many cycles, require low maintenance, and have a lifespan of 10–20 years. Additionally, PD meters are effective even with uneven flow distribution and have wide turndown ratios.
@@ -92,9 +97,9 @@ function ProductsSection() {
                 Gas Measurement is crucial in chemical process industries for ensuring safety, process control, and efficiency. Among the types of flow meters:
               </p>
               <ol>
-                <li><strong>Rotary Positive Displacement meters</strong> are highly accurate, measuring volumetric flow by mechanically displacing fluid components.</li>
-                <li><strong>Turbine flow meters</strong> measure flow based on a spinning rotor/turbine, offering high accuracy for clean, dry Natural gases (CNG, PNG & LPG).</li>
-                <li><strong>Conical shaped flow meters</strong> for measurement of Coke-Oven gas, Coal Bed Methane (CBM), and high-temperature/pressure gas mixtures.</li>
+                <li><Meter to="/product-detail/detail21">Rotary Positive Displacement meters</Meter> are highly accurate, measuring volumetric flow by mechanically displacing fluid components.</li>
+                <li><Meter to="/product-detail/detail19">Turbine flow meters</Meter> measure flow based on a spinning rotor/turbine, offering high accuracy for clean, dry Natural gases (CNG, PNG & LPG).</li>
+                <li><Meter to="/product-detail/detail23">Conical shaped flow meters</Meter> for measurement of Coke-Oven gas, Coal Bed Methane (CBM), and high-temperature/pressure gas mixtures.</li>
               </ol>
               <p>Each type requires pressure and temperature compensation.</p>
             </div>
@@ -112,7 +117,7 @@ function ProductsSection() {
                 Accurate steam flow measurement is essential for optimal performance and energy savings in industries such as power plants, chemical plants, refineries, and manufacturing units.
               </p>
               <p>
-                <strong>Vortex flow meters</strong>, for instance, operate on the vortex shedding principle, where a bluff body in the flow stream creates alternating vortices.
+                <Meter to="/product-detail/detail16">Vortex flow meters</Meter>, for instance, operate on the vortex shedding principle, where a bluff body in the flow stream creates alternating vortices.
               </p>
               <p>
                 Orifice flow meter is another option for optimal measurement of steam.
@@ -135,13 +140,13 @@ function ProductsSection() {
                 Chemical flow meters are essential for measuring both corrosive and non-corrosive fluids, widely used in petrochemical plants and refineries. They handle substances like acids, alkalis, detergents, and slurry.
               </p>
               <p>
-                <strong>Electromagnetic flow meters</strong>, with appropriate electrodes and liners, are ideal for corrosive chemicals such as Sulphuric acid, hydrochloric acid, and caustic soda & Brine.
+                <Meter to="/product-detail/detail7">Electromagnetic flow meters</Meter>, with appropriate electrodes and liners, are ideal for corrosive chemicals such as Sulphuric acid, hydrochloric acid, and caustic soda & Brine.
               </p>
               <p>
-                <strong>Metal Tube Rotameters</strong> with PTFE linings also measure aggressive fluids effectively.
+                <Meter to="/product-detail/detail24">Metal Tube Rotameters</Meter> with PTFE linings also measure aggressive fluids effectively.
               </p>
               <p>
-                For high-viscosity fluids like Molasses, resin, and glue, <strong>Oval gear flow meters</strong> are preferred due to their dual oval gears that ensure accurate measurement.
+                For high-viscosity fluids like Molasses, resin, and glue, <Meter to="/product-detail/detail12">Oval gear flow meters</Meter> are preferred due to their dual oval gears that ensure accurate measurement.
               </p>
             </div>
           }

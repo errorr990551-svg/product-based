@@ -1,8 +1,8 @@
 {
   "/": {
-    "title": "Flow Meter Manufacturer in India | IOTAFLOW Systems",
-    "description": "Leading flow meter manufacturer & supplier in India: electromagnetic, ultrasonic, vortex & gas meters. ZED Gold, NABL calibration, 7-day delivery.",
-    "keywords": "industrial flow meter manufacturer, electromagnetic flow meter india, vortex steam flow meter, ultrasonic water meter, digital flow meter price, IOTAFLOW systems, IoT flow monitoring, AMR data logger India, thermal mass flow meter, oil and gas flow measurement",
+    "title": "Flow Meter Manufacturer & Supplier in India | IOTAFLOW",
+    "description": "Flow meter manufacturer in India for water, air, gas, steam and oil: electromagnetic, ultrasonic, vortex and RPD meters. 7-day delivery. Get a quote.",
+    "keywords": "flow meter manufacturer in india, flow meter supplier, industrial flow meter, electromagnetic flow meter, ultrasonic flow meter, vortex flow meter, gas flow meter, steam flow meter, IOTAFLOW",
     "priority": "1.0",
     "changefreq": "weekly"
   },
@@ -66,11 +66,12 @@
     "breadcrumb": "IOT Sense"
   },
   "/accessories": {
-    "title": "Flow Meter Accessories & Data Loggers | IOTAFLOW",
-    "description": "IOTAFLOW flow meter accessories: data loggers, telemetry modules, remote displays, flow straighteners, flanges and installation fittings.",
-    "keywords": "flow meter accessories, flow meter data logger, telemetry module, flow meter display, flow straightener, flow meter installation fittings, IOTAFLOW accessories",
+    "title": "Flow Meter Accessories, Fittings & Data Loggers | IOTAFLOW",
+    "description": "Flow meter accessories for 8 mm to 1200 mm lines: strainers, flange kits, flow straighteners, remote displays, data loggers and 4G telemetry. Get a quote.",
+    "keywords": "flow meter accessories, flow meter accessories and fittings, flow meter data logger, flow meter strainer, flow straightener, flow meter remote display, 4G RTU telemetry gateway",
     "priority": "0.8",
-    "changefreq": "monthly"
+    "changefreq": "monthly",
+    "breadcrumb": "Flow Meter Accessories"
   },
   "/careers": {
     "title": "Careers in Flow Meters & Industrial IoT | IOTAFLOW",
@@ -294,11 +295,12 @@
     "changefreq": "weekly"
   },
   "/product-detail/detail19": {
-    "title": "EQZ Series Turbine Gas Meter (EQZ/EQZK) | IOTAFLOW",
-    "description": "EQZ series turbine gas meters for natural gas, PNG, LPG and industrial gases: high accuracy, wide rangeability, supplied across India. Get a quote.",
-    "keywords": "turbine gas flow meter, natural gas flow meter, EQZ gas meter, industrial gas flow meter",
+    "title": "Turbine Gas Meter for Natural Gas, DN40–DN100 | IOTAFLOW",
+    "description": "EQZ/EQZK turbine gas meters for natural gas, air and inert gases: DN40 to DN100, 3 to 650 m³/h, LF and HF pulse outputs for SCADA. Request a quote.",
+    "keywords": "turbine gas meter, natural gas flow meter, industrial gas flow meter, EQZ gas meter, turbine gas flow meter",
     "priority": "0.9",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "breadcrumb": "Turbine Gas Meter"
   },
   "/product-detail/detail20": {
     "title": "Ultra-NXT Ultrasonic Gas Flow Meter | IOTAFLOW",
@@ -329,18 +331,20 @@
     "changefreq": "weekly"
   },
   "/product-detail/detail24": {
-    "title": "Metal Tube Rotameter (Variable Area Flow Meter) | IOTAFLOW",
-    "description": "IOTAFLOW metal tube rotameters for reliable variable area measurement of liquids, gases and steam in high-pressure and high-temperature applications.",
-    "keywords": "metal tube rotameter, variable area flow meter, rotameter manufacturer India, armoured rotameter",
+    "title": "Metal Tube Rotameter Manufacturer, DN8–DN200 | IOTAFLOW",
+    "description": "Metal tube rotameter for liquids, gases and steam: DN8 to DN200, up to 100 bar and 300 °C, SS316 body, optional 4–20 mA output. Made in India. Get a quote.",
+    "keywords": "metal tube rotameter, metal tube flow meter, rotameter manufacturer, variable area flow meter, rotameter with 4-20 mA output",
     "priority": "0.9",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "breadcrumb": "Metal Tube Rotameter"
   },
   "/product-detail/detail25": {
-    "title": "Acrylic & Glass Tube Rotameter | IOTAFLOW",
-    "description": "IOTAFLOW acrylic and glass tube rotameters for precise, cost-effective variable area flow measurement of liquids and gases.",
-    "keywords": "glass tube rotameter, acrylic rotameter, variable area flow meter, rotameter price India",
+    "title": "Glass Tube Rotameter & Acrylic Rotameter | IOTAFLOW",
+    "description": "Glass tube rotameters for water, air, gases and chemicals: 15 to 80 mm sizes, ±2% accuracy, 10:1 range, SS316 or PTFE parts. Acrylic models available.",
+    "keywords": "glass tube rotameter, glass tube flow meter, acrylic rotameter, variable area flow meter, rotameter for water, rotameter for air",
     "priority": "0.9",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "breadcrumb": "Glass Tube Rotameter"
   },
   "/product-detail/detail26": {
     "title": "Fire Pump Test Meter | UL Complied, DN100–DN250 | IOTAFLOW",

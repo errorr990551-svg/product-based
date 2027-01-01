@@ -1,7 +1,8 @@
 import React, { useEffect } from 'react';
 import { useLocation, Link } from 'react-router-dom';
+import { CopyJsonLd, CopySections, parseCopy } from '../Components/common/PageCopy';
+import text from '../data/pageCopy/accessories';
 
-// --- Placeholder Images for Preview ---
 import strainerImage from '../../src/images/flow-meter-strainers.webp';
 import matchingFlagesImage from '../../src/images/flow-meter-flange-bolt-gasket-kit.webp';
 import AirReleaseImage from '../../src/images/flow-meter-air-release-units.webp';
@@ -10,6 +11,9 @@ import telementryImage from '../../src/images/flow-meter-4g-telemetry-gateways.w
 import CustomFlowImage from '../../src/images/flow-straighteners.webp';
 import SolarPowerSystemImage from '../../src/images/flow-meter-solar-panels.webp';
 
+const copy = parseCopy(text);
+
+// photo: what the picture shows; caption: the line below it; fits: pages of the meters it is made for
 const accessoriesData = [
   {
     id: 1,
@@ -31,8 +35,13 @@ const accessoriesData = [
         </p>
       </>
     ),
-    // Replace with 'strainerImage' in your local project
-    image: strainerImage
+    image: strainerImage,
+    photo: { title: "Flow meter strainers", alt: "Blue and red cast strainers with flanges: Y-type, TEE-type and a duplex unit with valve levers" },
+    caption: "Y-type, TEE-type and duplex strainers",
+    fits: [
+      ["Woltmann water meter", "/product-detail/detail10"],
+      ["RPD oil flow meter", "/product-detail/detail11"],
+    ],
   },
   {
     id: 2,
@@ -53,7 +62,16 @@ const accessoriesData = [
         </p>
       </>
     ),
-    image: matchingFlagesImage
+    image: matchingFlagesImage,
+    photo: { title: "Flow meter flange, bolt and gasket kit", alt: "Steel pipe flange, black rubber gasket and three bolts with nuts for installing a flow meter" },
+    caption: "Flange, gasket and three bolts with nuts",
+    fits: [
+      ["Electromagnetic", "/product-detail/detail7"],
+      ["Ultrasonic", "/product-detail/detail2"],
+      ["Woltmann", "/product-detail/detail10"],
+      ["Vortex", "/product-detail/detail16"],
+      ["RPD oil", "/product-detail/detail11"],
+    ],
   },
   {
     id: 3,
@@ -71,8 +89,13 @@ const accessoriesData = [
         </p>
       </>
     ),
-    // Replace with 'AirReleaseImage'
-    image: AirReleaseImage
+    image: AirReleaseImage,
+    photo: { title: "Air release units for oil flow meters", alt: "Four yellow air release units for oil flow meters, seen from different sides" },
+    caption: "Air release units with cast aluminium body",
+    fits: [
+      ["RPD oil flow meter", "/product-detail/detail11"],
+      ["Oval gear flow meter", "/product-detail/detail12"],
+    ],
   },
   {
     id: 4,
@@ -105,8 +128,14 @@ const accessoriesData = [
         </div>
       </>
     ),
-    // Replace with 'RemoteDisplayImage'
-    image: RemoteDisplayImage
+    image: RemoteDisplayImage,
+    photo: { title: "FI-108 flow data logger and display", alt: "FI-108 panel display and data logger with screen and six buttons, shown from the front and the back" },
+    caption: "FI-108 data logger, front and back",
+    fits: [
+      ["Electromagnetic", "/product-detail/detail7"],
+      ["Ultrasonic", "/product-detail/detail2"],
+      ["RPD oil", "/product-detail/detail11"],
+    ],
   },
   {
     id: 5,
@@ -121,8 +150,14 @@ const accessoriesData = [
         </p>
       </>
     ),
-    // Replace with 'telementryImage'
-    image:telementryImage
+    image: telementryImage,
+    photo: { title: "4G telemetry gateways for flow meters", alt: "Three GT-10 4G telemetry gateways with LED lights, terminal blocks and a cable antenna" },
+    caption: "GT-10 4G gateways with antenna",
+    fits: [
+      ["Electromagnetic", "/product-detail/detail7"],
+      ["Ultrasonic", "/product-detail/detail2"],
+      ["Woltmann", "/product-detail/detail10"],
+    ],
   },
   
   {
@@ -136,8 +171,13 @@ const accessoriesData = [
         </p>
       </>
     ),
-    // Replace with 'CustomFlowImage'
-    image: CustomFlowImage
+    image: CustomFlowImage,
+    photo: { title: "Flow straighteners", alt: "Four round flow straighteners with a honeycomb core and serial number labels" },
+    caption: "Honeycomb flow straighteners",
+    fits: [
+      ["Electromagnetic", "/product-detail/detail7"],
+      ["Ultrasonic", "/product-detail/detail2"],
+    ],
   },
   {
     id: 7,
@@ -154,8 +194,13 @@ const accessoriesData = [
         </p>
       </>
     ),
-    // Replace with 'CustomFlowImage'
-    image: SolarPowerSystemImage
+    image: SolarPowerSystemImage,
+    photo: { title: "Solar panels for flow meters", alt: "Three blue solar panels on metal frames for powering flow meters without grid supply" },
+    caption: "Solar panels on mounting frames",
+    fits: [
+      ["Electromagnetic", "/product-detail/detail7"],
+      ["IOT Sense monitoring", "/iotsense"],
+    ],
   }
 
 ];
@@ -180,14 +225,18 @@ const AccessoryItem = ({ item, isReversed }) => {
          {/* Mobile Background Shape */}
          <div className="md:tw-hidden tw-absolute tw-inset-0 tw-bg-gray-100 tw-rounded-3xl tw-transform tw-scale-90 tw-z-0"></div>
 
-        <img 
-          src={item.image} 
-          alt={item.title} 
-          // ADDED: Conditional translate class to shift image outside towards the ending (center)
-          className={`tw-relative tw-z-10 tw-w-full tw-max-w-xxl tw-h-auto tw-object-contain tw-drop-shadow-xl tw-transition-transform tw-duration-500 hover:tw-scale-105
-            ${isReversed ? 'md:-tw-translate-x-27' : 'md:tw-translate-x-27'}
-          `}
-        />
+        <figure className="tw-relative tw-z-10 tw-mb-0 tw-w-full">
+          <img
+            src={item.image}
+            alt={item.photo.alt}
+            title={item.photo.title}
+            // ADDED: Conditional translate class to shift image outside towards the ending (center)
+            className={`tw-w-full tw-max-w-xxl tw-h-auto tw-object-contain tw-drop-shadow-xl tw-transition-transform tw-duration-500 hover:tw-scale-105
+              ${isReversed ? 'md:-tw-translate-x-27' : 'md:tw-translate-x-27'}
+            `}
+          />
+          <figcaption className="tw-pb-3 tw-text-center tw-text-sm tw-text-gray-600">{item.caption}</figcaption>
+        </figure>
       </div>
 
       {/* Content Side */}
@@ -200,12 +249,22 @@ const AccessoryItem = ({ item, isReversed }) => {
           {item.description}
         </div>
 
-        <a 
-          href="#contact" 
+        <p className="tw-mb-6 tw-text-sm tw-text-gray-700 md:tw-text-base">
+          <strong>Works with:</strong>{' '}
+          {item.fits.map(([name, path], i) => (
+            <React.Fragment key={path}>
+              {i > 0 && ', '}
+              <Link to={path} className="tw-font-medium tw-text-black tw-underline">{name}</Link>
+            </React.Fragment>
+          ))}
+        </p>
+
+        <Link
+          to="/contact"
           className="tw-inline-flex tw-items-center tw-justify-center tw-px-6 md:tw-px-8 tw-py-2 md:tw-py-3 tw-text-sm md:tw-text-base tw-font-bold tw-text-black tw-bg-[#ffd700] tw-rounded-full tw-shadow-md tw-transition-all tw-duration-300 hover:tw-bg-yellow-400 hover:tw-shadow-lg hover:-tw-translate-y-1 tw-no-underline"
         >
           Contact Us <span className="tw-ml-2">→</span>
-        </a>
+        </Link>
       </div>
     </div>
   );
@@ -235,7 +294,7 @@ function Accessories() {
         {/* Optional Header - Updated Content */}
         <div className="tw-text-center tw-max-w-4xl tw-mx-auto tw-mb-12 md:tw-mb-16">
           <h1 className="tw-text-2xl md:tw-text-4xl lg:tw-text-5xl tw-font-bold tw-text-black tw-leading-tight">
-            Flow Meter Accessories – The Complete Ecosystem for Reliable Flow Measurement
+            {copy.h1}
           </h1>
           <div className="tw-mt-4 md:tw-mt-6 tw-space-y-4">
             <h2 className="tw-text-lg md:tw-text-xl tw-font-bold tw-text-[#ffd700] tw-tracking-wide">
@@ -246,6 +305,8 @@ function Accessories() {
             </p>
           </div>
         </div>
+
+        <CopySections copy={copy} titles={["Which flow meter accessory do you need?"]} />
 
         {/* Accessories List */}
         <div className="tw-space-y-6 md:tw-space-y-8">
@@ -258,8 +319,10 @@ function Accessories() {
           ))}
         </div>
 
-       
-
+        <div className="tw-pt-8">
+          <CopySections copy={copy} titles={["Frequently asked questions"]} />
+        </div>
+        <CopyJsonLd copy={copy} />
       </div>
 
        {/* --- Call to Action --- */}
