@@ -16,7 +16,7 @@ const FeatureCard = ({ icon, title, className }) => (
       {/* Image Tag for Icon - increased size since it includes background */}
       <img 
         src={icon} 
-        alt={`${title} icon`}
+        alt=""
         width="48"
         height="48"
         loading="lazy"

@@ -79,14 +79,11 @@ import wireless from "../../images/Wireless & Comm module.webp";
 import "bootstrap/dist/css/bootstrap.min.css";
 import Breadcrumbs from "../Breadcrumbs";
 import EnquiryButton from "../common/EnquiryButton";
+import ProductGallery from "../common/ProductGallery";
 
 function ProductDetail() {
   const images = [img1, img2, img3,img4];
-  const ROTATE_MS = 2000;
 
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const [mainImage, setMainImage] = useState(images[0]);
-  const [isPaused, setIsPaused] = useState(false);
   const [activeTab, setActiveTab] = useState("Description");
   const [downloadFiles, setDownloadFiles] = useState({
     catalogue: [
@@ -160,7 +157,6 @@ function ProductDetail() {
 
 
   const tabContentRef = useRef(null);
-  const imgWrapperRef = useRef(null);
 
   useEffect(() => {
     if (tabContentRef.current) {
@@ -169,31 +165,6 @@ function ProductDetail() {
       tabContentRef.current.classList.add("fade-in");
     }
   }, [activeTab]);
-
-  useEffect(() => {
-    if (imgWrapperRef.current) {
-      imgWrapperRef.current.classList.remove("img-fade-in");
-      void imgWrapperRef.current.offsetWidth;
-      imgWrapperRef.current.classList.add("img-fade-in");
-    }
-  }, [mainImage]);
-
-  useEffect(() => {
-    if (isPaused) return;
-    const id = setInterval(() => {
-      setCurrentIndex((prev) => {
-        const next = (prev + 1) % images.length;
-        setMainImage(images[next]);
-        return next;
-      });
-    }, ROTATE_MS);
-    return () => clearInterval(id);
-  }, [isPaused, images, ROTATE_MS]);
-
-  const handleThumbClick = (img, idx) => {
-    setMainImage(img);
-    setCurrentIndex(idx);
-  };
 
   const relatedProducts = [
     { img: related1, title: "Oval Gear Oil Flow Meter", link: "/product-detail/detail12" },
@@ -207,50 +178,7 @@ function ProductDetail() {
       {/* <Breadcrumbs/> */}
       <div className="container py-5">
         <div className="row">
-          {/* LEFT: images */}
-          <div className="col-lg-6 d-flex flex-column align-items-center m">
-            <div
-              className="border mb-2 p-2 rounded shadow-sm position-relative overflow-hidden main-image-wrapper"
-              onMouseEnter={() => setIsPaused(true)}
-              onMouseLeave={() => setIsPaused(false)}
-            >
-              <div ref={imgWrapperRef} className="img-canvas img-fade-in">
-                <img src={mainImage} alt="Contoil / RPD Flow Meter" className="main-image mt-2" fetchPriority="high" />
-              </div>
-            </div>
-
-            <div className="d-flex gap-2 gap-md-3 flex-wrap justify-content-center mt-3">
-              {images.map((img, i) => (
-                <div key={i} className="d-flex flex-column align-items-center mb-2">
-                  <img
-                    src={img}
-                    alt={`Contoil / RPD Flow Meter – view ${i + 1}`}
-                    onClick={() => handleThumbClick(img, i)}
-                    className="img-thumbnail"
-                    style={{
-                      width: "50px",
-                      height: "50px",
-                      maxWidth: "60px",
-                      maxHeight: "60px",
-                      cursor: "pointer",
-                      objectFit: "cover",
-                      border: mainImage === img ? "2px solid #000" : "1px solid #ddd",
-                      borderRadius: "0px",
-                    }}
-                  />
-                  <div
-                    style={{
-                      height: "3px",
-                      width: "60%",
-                      backgroundColor: mainImage === img ? "#ffcc00" : "transparent",
-                      marginTop: "3px",
-                      borderRadius: "2px",
-                    }}
-                  ></div>
-                </div>
-              ))}
-            </div>
-          </div>
+          <ProductGallery id="detail11" images={images} />
 
           {/* RIGHT: copy */}
          <div className="col-lg-6 product-detail-right">
@@ -290,77 +218,77 @@ High Accuracy Volumetric Flow Meters.</li>
                 <span>
                   <img
                     src={tempsens}
-                    alt="tempsens"
+                    alt="Temperature sensor"
                     className="Icon" // Your original class name
                   /> 
                 </span> 
                  <span>
                   <img
                     src={realtime}
-                    alt="realtime"
+                    alt="Real-time display"
                     className="Icon" // Your original class name
                   /> 
                 </span> 
                 <span>
                   <img
                     src={pulse}
-                    alt="pulse"
+                    alt="Pulse and analog output"
                     className="Icon" // Your original class name
                   /> 
                 </span>  
                 <span>
                   <img
                     src={ip66}
-                    alt="ip66"
+                    alt="IP66 protection"
                     className="Icon" // Your original class name
                   /> 
                 </span>  
                 <span>
                   <img
                     src={highpt}
-                    alt="highpt"
+                    alt="High pressure and temperature"
                     className="Icon" // Your original class name
                   /> 
                 </span>  
                 <span>
                   <img
                     src={legalcom}
-                    alt="legalcom"
+                    alt="For legal and commercial use"
                     className="Icon" // Your original class name
                   /> 
                 </span>  
                 <span>
                   <img
                     src={marine}
-                    alt="marine"
+                    alt="Marine class approved"
                     className="Icon" // Your original class name
                   /> 
                 </span>  
                 <span>
                   <img
                     src={dnvgl}
-                    alt="dnvgl"
+                    alt="DNV GL certification mark"
                     className="Icon" // Your original class name
                   /> 
                 </span>  
                 <span>
                   <img
                     src={ccs}
-                    alt="ccs"
+                    alt="China Classification Society (CCS) type approval"
                     className="Icon" // Your original class name
                   /> 
                 </span>  
                 <span>
                   <img
                     src={iso}
-                    alt="iso"
+                    alt="ISO 17025 accredited laboratory mark"
                     className="Icon" // Your original class name
                   /> 
                 </span>  
                 <span>
                   <img
                     src={iacs}
-                    alt="iacs"
+                    alt="International Association of Classification Societies (IACS) mark"
                     className="Icon" // Your original class name
                   /> 
                 </span>  

@@ -2,13 +2,13 @@ import React, { useEffect } from 'react';
 import { useLocation, Link } from 'react-router-dom';
 
 // --- Placeholder Images for Preview ---
-import strainerImage from '../../src/images/Strainers___Filters__2_-removebg-preview.webp';
-import matchingFlagesImage from '../../src/images/Matching_Flange_Nut_BoltandGasket.webp';
-import AirReleaseImage from '../../src/images/Air_Release_Systems-removebg-preview.webp';
-import RemoteDisplayImage from '../../src/images/remoteDisplayUnit.webp';
-import telementryImage from '../../src/images/Telemetry_Systems_-_4G_RTU_IOT_Gateways-removebg-preview.webp';
-import CustomFlowImage from '../../src/images/Custom_Flow_Straighteners-removebg-preview.webp';
-import SolarPowerSystemImage from '../../src/images/solarPowerSystem.webp';
+import strainerImage from '../../src/images/flow-meter-strainers.webp';
+import matchingFlagesImage from '../../src/images/flow-meter-flange-bolt-gasket-kit.webp';
+import AirReleaseImage from '../../src/images/flow-meter-air-release-units.webp';
+import RemoteDisplayImage from '../../src/images/flow-meter-data-logger-display.webp';
+import telementryImage from '../../src/images/flow-meter-4g-telemetry-gateways.webp';
+import CustomFlowImage from '../../src/images/flow-straighteners.webp';
+import SolarPowerSystemImage from '../../src/images/flow-meter-solar-panels.webp';
 
 const accessoriesData = [
   {

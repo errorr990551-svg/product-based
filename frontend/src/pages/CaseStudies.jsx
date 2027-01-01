@@ -34,42 +34,48 @@ const caseStudiesData = [
     category: "Steel & Metallurgy",
     title: "Preventing Blast Furnace Stave Failures with Smart Flow Measurement",
     description: "A leading steel manufacturer faced critical safety and efficiency challenges caused by undetected leaks in blast furnace cooling staves. IOTAFLOW’s intelligent electromagnetic flow metering and telemetry system provided real-time visibility, enabling early leak detection and proactive maintenance. This smart monitoring approach prevented costly unplanned shutdowns and ensured safer, more reliable furnace operations. As part of this project, a total of 143 electromagnetic flow meters were designed, supplied, and commissioned creating one of the most comprehensive flow monitoring networks in the region’s steel industry.",
-    image: SteelImg
+    image: SteelImg,
+    alt: "Industrial plant with tall towers, pipe racks and storage tanks"
   },
   {
     id: 2,
     category: "Infrastructure & Urban Utilities",
     title: "Smart Water Management in a Major Metro Rail Network",
     description: "A major metro rail corporation implemented IOTAFLOW’s intelligent flow measurement technology to optimize water conservation and operational efficiency across its extensive transit network. From cooling systems and rainwater harvesting to wastewater treatment and groundwater recharge, IOTAFLOW’s electromagnetic flow meters enabled real-time monitoring, leak detection, and precise reporting. The result improved resource utilization, regulatory compliance, and sustainability for one of the nation’s largest urban transport systems.",
-    image: MetroImg
+    image: MetroImg,
+    alt: "Metro train on a curved elevated track"
   },
   {
     id: 3,
     category: "Water & Wastewater",
     title: "Precision Flow Monitoring for Urban Water Supply Networks",
     description: "A major municipal water authority in Delhi implemented IOTAFLOW’s 4-Track Insertion Ultrasonic Flow Meter System with an integrated Level measurement to improve flow measurement accuracy and water distribution management. The intelligent multi-probe configuration ensured reliable readings even when pipelines weren’t running full. Combined with real-time data and software integration, the system enhanced operational reliability, reduced measurement errors, and improved water resource efficiency.",
-    image: WaterImg
+    image: WaterImg,
+    alt: "Round settling tanks at a water treatment plant seen from above"
   },
   {
     id: 4,
     category: "Mining & Fertilizer Industry",
     title: "Custom Area Velocity Flow Meter Systems for a Major Phosphate Production Facility",
     description: "IOTAFLOW successfully delivered a complete suite of custom-engineered Area Velocity Flow Meter (AVFM) systems for a leading mining and fertilizer producer in Saudi Arabia. Designed for partially filled process pipelines, these ultrasonic systems ensured high-accuracy flow monitoring and operational reliability across critical phosphate processing units. With meter sizes from DN1000 and DN1400, each unit was built, hydro-tested, and quality-certified to international standards helping optimize process visibility and improve system efficiency.",
-    image: MiningImg
+    image: MiningImg,
+    alt: "Yellow dump truck being loaded by an excavator in an open-pit mine"
   },
   {
     id: 5,
     category: "HVAC & Building Automation",
     title: "Integrated Flow Metering Network Enhances Efficiency in a Luxury Hospitality Project",
     description: "For a prestigious hospitality infrastructure project in Sri Lanka, executed by a leading EPC contractor, IOTAFLOW supplied an integrated flow measurement network combining Electromagnetic, Ultrasonic, and BTU meters. The solution covered multiple utilities chilled water, treated water, wastewater, and domestic water systems providing real-time visibility and efficiency through seamless BMS integration. By delivering precision data across HVAC and water management networks, the system enabled significant energy optimization and long-term operational reliability.",
-    image: HVACImg
+    image: HVACImg,
+    alt: "Row of cooling units outside a building"
   },
   {
     id: 6,
     category: "Steel & Metallurgy", 
     title: "Automated Air–Fuel Control System Boosts Efficiency in an Aluminum Manufacturing Plant",
     description: "PLC-based closed-loop burner automation enhances combustion stability, reduces fuel costs, and minimizes emissions. A leading aluminum producer in India partnered with IOTAFLOW to modernize its industrial burner systems through a PLC-based combustion automation solution. By integrating flow sensors, modulating control valves, and PID-based logic, the system automatically maintains the optimal air–fuel ratio, eliminating manual tuning errors. This advanced automation achieved 5–12% reduction in fuel consumption, improved combustion stability, and lowered CO and NOx emissions.",
-    image: SteelImg2 
+    image: SteelImg2,
+    alt: "Large rolls of aluminium sheet inside a factory"
   }
 ];
 
@@ -85,7 +91,7 @@ const CaseStudyCard = ({ data }) => (
       <div className="tw-h-56 tw-overflow-hidden tw-relative">
         <img 
           src={data.image} 
-          alt={data.title} 
+          alt={data.alt} 
           className="tw-w-full tw-h-full tw-object-cover tw-transition-transform tw-duration-700 group-hover:tw-scale-110"
         />
         {/* Category Badge */}

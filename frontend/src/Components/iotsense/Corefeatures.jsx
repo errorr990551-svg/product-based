@@ -22,7 +22,7 @@ const features = [
       "Supports all major industrial protocols (Modbus, HART, wireless IoT, LoRa, NB-IoT) and offers plug-and-play integration for flow measurement networks.",
     ],
     imagePlaceholder: deployAndScaleimg,
-    alt: "Diagram of IOT Sense Data Fabric connecting IoT flow meters, SCADA, and ERP systems",
+    alt: "Laptop showing a data dashboard with charts and a map, joined to circuit lines",
     // Merged content from the original 4th feature
     subFeature: {
       title: "Deployment & Scalability",
@@ -41,7 +41,7 @@ const features = [
       "Leak-/reverse-flow detection, non-revenue water tracking, utility-loss reduction."
     ],
     imagePlaceholder: flowFocusedAppsimg,
-    alt: "Real-time flow monitoring application showing volumetric and mass flow totalizer data"
+    alt: "Diagram of site flow meters sending data over LoRaWAN or 4G to the IOT gateway, IOT Sense cloud, mobile and client apps"
   },
   {
     title: "Intelligence, Analytics & Automation",
@@ -52,7 +52,7 @@ const features = [
       "Edge-analytics: on-device or gateway inference for real-time flow events or critical telemetry use-cases."
     ],
     imagePlaceholder: intelligenceAnalyticsimg,
-    alt: "Al-driven flow analytics dashboard for leak detection and predictive maintenance"
+    alt: "Drawing of a robot with charts, gears and a server"
   },
   {
     title: "Utility & Sustainability Benefits",
@@ -63,7 +63,7 @@ const features = [
       "Deliver ESG / sustainability reporting: smart water meters and IoT flow data feed into sustainability metrics, help meet regulatory and corporate goals."
     ],
     imagePlaceholder: utilityBenefitsimg,
-    alt: "ESG and sustainability reporting interface using smart water meter data on IOT Sense"
+    alt: "Flow meters and data loggers around a laptop and phone showing the same dashboard"
   }
 ];
 

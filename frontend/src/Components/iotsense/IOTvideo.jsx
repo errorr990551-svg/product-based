@@ -24,7 +24,7 @@ function IOTvideo({ copy }) {
         {/* Hidden SEO Image for alt text */}
         <img 
           src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" 
-          alt="IOT Sense Smart Flow Intelligence Platform dashboard for Industry 4.0 telemetry" 
+          alt="" 
           className="tw-hidden" 
         />
         

@@ -7,10 +7,10 @@ import { FaRegFilePdf } from "react-icons/fa6";
 
 
 
-import img1 from "../../images/d19a.webp";
-import img2 from "../../images/d19b.webp";
-import img3 from "../../images/d19c.webp";
-import img5 from "../../images/d19e.webp";
+import img1 from "../../images/turbine-gas-meter-eqz-counter.webp";
+import img2 from "../../images/turbine-gas-meter-with-elcor-converter.webp";
+import img3 from "../../images/turbine-gas-meter-eqz-threaded-dn50.webp";
+import img5 from "../../images/elcor-gas-volume-converter.webp";
 
 
 import related1 from "../../images/d20a.webp";

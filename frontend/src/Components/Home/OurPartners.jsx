@@ -20,7 +20,8 @@ export function OurPartners() {
   // ✅ Use JSX for text so <strong> works
   const logos = [
     { 
-      img: aquametro, 
+      img: aquametro,
+      name: "Aquametro Oil & Marine", 
       text: (
         <>
           Aquametro Oil & Marine is a global leader in fuel measurement, monitoring, 
@@ -33,7 +34,8 @@ export function OurPartners() {
       link: "https://www.aquametro-oil-marine.com/en/"
     },
     { 
-      img: elgas, 
+      img: elgas,
+      name: "Elgas", 
       text: (
         <>
           Elgas S.R.O, from the Czech Republic, is a recognized manufacturer of 
@@ -45,7 +47,8 @@ export function OurPartners() {
       link: "https://www.elgas.cz/en/gas-meters"
     },
     { 
-      img: apator, 
+      img: apator,
+      name: "Apator Powogaz", 
       text: (
         <>
           Apator is a European leader in metering, automation, and smart grid solutions 
@@ -57,7 +60,8 @@ export function OurPartners() {
       link: "https://www.apator.com/en"
     },
     { 
-      img: Schmidt, 
+      img: Schmidt,
+      name: "SCHMIDT Technology", 
       text: (
         <>
           SCHMIDT Technology is a renowned German manufacturer of precision thermal 
@@ -70,7 +74,8 @@ export function OurPartners() {
       link: "https://www.schmidttechnology.de/en/"
     },
     { 
-      img: micro, 
+      img: micro,
+      name: "Micronics", 
       text: (
         <>
           Micronics is a UK-based specialist in ultrasonic clamp-on and portable flow 
@@ -82,7 +87,8 @@ export function OurPartners() {
       link: "https://micronicsflowmeters.com/"
     },
     { 
-      img: aichi, 
+      img: aichi,
+      name: "Aichi Tokei Denki", 
       text: (
         <>
           Aichi Tokei Denki, based in Japan, is a pioneer in flow measurement and 
@@ -91,10 +97,11 @@ export function OurPartners() {
           high-accuracy flow meters and measurement devices to the Indian market.
         </>
       ),
-      link: "https://www.schmidttechnology.de/en/"
+      link: "https://www.aichitokei.net/"
     },
     { 
-      img: ultraflex, 
+      img: ultraflex,
+      name: "Ultraflux", 
       text: (
         <>
           Faure Herman and ULTRAFLUX are leading names in ultrasonic and turbine flow 
@@ -106,7 +113,8 @@ export function OurPartners() {
       link: "https://www.ultraflux.net/en/"
     },
     { 
-      img: vzl, 
+      img: vzl,
+      name: "Vzljot", 
       text: (
         <>
           Vzljot is a leading Russian manufacturer of flow meters and measuring 
@@ -142,7 +150,7 @@ export function OurPartners() {
           {logos.map((item, i) => (
             <SwiperSlide key={i}>
               <div className="client-logo-card">
-                <img src={item.img} alt={`Partner ${i}`} loading="lazy" />
+                <img src={item.img} alt={`${item.name} logo`} loading="lazy" />
 
                 {/* Hover / info area */}
                 <div className="client-hover">

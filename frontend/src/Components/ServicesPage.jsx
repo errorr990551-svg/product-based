@@ -108,7 +108,7 @@ const ServicesPage = () => {
                 <div className="tw-flex-1 tw-rounded-2xl tw-overflow-hidden tw-shadow-xl">
                   <img 
                     src={serviceImg1} 
-                    alt="Technician performing professional installation and commissioning of industrial flow meters" 
+                    alt="Engineer with a laptop setting up a flow meter control box on site" 
                     className="tw-w-full tw-h-full tw-object-cover tw-transition-transform tw-duration-700 hover:tw-scale-105"
                   />
                 </div>
@@ -117,7 +117,7 @@ const ServicesPage = () => {
                 <div className="tw-flex-1 tw-rounded-2xl tw-overflow-hidden tw-shadow-xl">
                   <img 
                     src={serviceImg2} 
-                    alt="Service technician on site" 
+                    alt="IOTAFLOW service team standing together inside an industrial plant" 
                     className="tw-w-full tw-h-full tw-object-cover tw-transition-transform tw-duration-700 hover:tw-scale-105"
                   />
                 </div>
@@ -126,7 +126,7 @@ const ServicesPage = () => {
                 <div className="tw-flex-1 tw-rounded-2xl tw-overflow-hidden tw-shadow-xl">
                   <img 
                     src={serviceImg3} 
-                    alt="On-site water flow calibration using a portable ultrasonic flow meter" 
+                    alt="Engineer in a hard hat measuring flow on a vertical pipe with a portable ultrasonic flow meter" 
                     className="tw-w-full tw-h-full tw-object-cover tw-transition-transform tw-duration-700 hover:tw-scale-105"
                   />
                 </div>
@@ -155,7 +155,7 @@ const ServicesPage = () => {
             {/* Item 1 - Water */}
             <div className="tw-group tw-flex tw-flex-col">
               <div className="tw-rounded-2xl tw-overflow-hidden tw-shadow-xl tw-bg-white tw-aspect-video tw-mb-6">
-                <img src={calibImg1} alt="Water calibration bench for flow meters" className="tw-w-full tw-h-full tw-object-cover tw-transition-transform tw-duration-500 group-hover:tw-scale-105" />
+                <img src={calibImg1} alt="Water calibration bench with green pipework, valves and flow meters" className="tw-w-full tw-h-full tw-object-cover tw-transition-transform tw-duration-500 group-hover:tw-scale-105" />
               </div>
               <h3 className="tw-text-xl md:tw-text-2xl tw-font-bold tw-text-black tw-text-center tw-mb-3">
                   Water Calibration Bench
@@ -168,7 +168,7 @@ const ServicesPage = () => {
             {/* Item 2 - Oil */}
             <div className="tw-group tw-flex tw-flex-col">
               <div className="tw-rounded-2xl tw-overflow-hidden tw-shadow-xl tw-bg-white tw-aspect-video tw-mb-6">
-                <img src={calibImg2} alt="Dedicated oil flow calibration setup for positive displacement and turbine meters" className="tw-w-full tw-h-full tw-object-cover tw-transition-transform tw-duration-500 group-hover:tw-scale-105" />
+                <img src={calibImg2} alt="Oil calibration bench with red and blue flow meters on a pipe line" className="tw-w-full tw-h-full tw-object-cover tw-transition-transform tw-duration-500 group-hover:tw-scale-105" />
               </div>
               <h3 className="tw-text-xl md:tw-text-2xl tw-font-bold tw-text-black tw-text-center tw-mb-3">
                   Oil Calibration Bench
@@ -194,7 +194,7 @@ const ServicesPage = () => {
             <div className="tw-grid md:tw-grid-cols-2 tw-gap-4 md:tw-gap-6 lg:tw-gap-12 tw-items-center">
                 {/* Left: Graph Image */}
                 <div className="tw-rounded-2xl tw-overflow-hidden tw-shadow-xl tw-bg-white tw-aspect-video">
-                    <img src={graphImg1} alt="Data chart showing reduction in service cases through IOTAFLOW Lean manufacturing practices" className="tw-w-full tw-h-full tw-object-cover tw-transition-transform tw-duration-500 hover:tw-scale-105" />
+                    <img src={graphImg1} alt="Chart of IOTAFLOW service cases per quarter, falling from about 110 in early 2023 to about 80 in late 2025" className="tw-w-full tw-h-full tw-object-cover tw-transition-transform tw-duration-500 hover:tw-scale-105" />
                 </div>
 
                 {/* Right: Heading */}
@@ -235,7 +235,7 @@ const ServicesPage = () => {
                     {/* Placeholder Logo Image */}
                     <img 
                       src={testimonial.logo} 
-                      alt={`${testimonial.company} Logo`} 
+                      alt={`${testimonial.company} logo`} 
                       className="tw-w-full tw-h-full tw-object-contain tw-p-1"
                     />
                   </div>
@@ -304,7 +304,7 @@ const ServicesPage = () => {
             <div className="tw-relative tw-h-[250px] md:tw-h-[350px] lg:tw-h-[450px] tw-w-full tw-rounded-2xl tw-overflow-hidden tw-shadow-2xl tw-bg-gray-50 tw-flex tw-items-center tw-justify-center">
                <img 
                  src={automationImg} 
-                 alt="Industrial automation services for fuel ratio control and dosing system optimization" 
+                 alt="Diagram of an automated H2O2 dosing system with pump, strainer, flow control valve, flow meter and PLC" 
                  className="tw-w-full tw-h-full tw-object-contain tw-transition-transform tw-duration-700 hover:tw-scale-105" 
                />
                {/* Decorative Element */}

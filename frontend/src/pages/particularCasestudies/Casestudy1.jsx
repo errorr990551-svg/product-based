@@ -82,13 +82,16 @@ function Casestudy1() {
             </section>
 
             {/* Image Column */}
-            <div className="tw-relative tw-h-80 lg:tw-h-[400px] tw-w-full tw-bg-gray-200 tw-rounded-2xl tw-overflow-hidden tw-shadow-xl">
-              <img 
-                src={caseStudyImg}
-                alt="Cooling System Overview" 
-                className="tw-w-full tw-h-full tw-object-cover"
-              />
-            </div>
+            <figure className="tw-m-0">
+              <div className="tw-relative tw-h-80 lg:tw-h-[400px] tw-w-full tw-bg-gray-200 tw-rounded-2xl tw-overflow-hidden tw-shadow-xl">
+                <img 
+                  src={caseStudyImg}
+                  alt="Engineer in a hard hat beside a blue electromagnetic flow meter on a green pipeline in a steel plant" 
+                  className="tw-w-full tw-h-full tw-object-cover"
+                />
+              </div>
+              <figcaption className="tw-mt-3 tw-text-center tw-text-sm tw-text-gray-600">Electromagnetic flow meter on a plant pipeline</figcaption>
+            </figure>
           </div>
 
           {/* --- Section 2: The Solution (Full Width / Centered) --- */}
@@ -136,13 +139,16 @@ function Casestudy1() {
           {/* --- Section 3: The Results (Image Left / Text Right) --- */}
           <div className="tw-grid lg:tw-grid-cols-2 tw-gap-12 lg:tw-gap-20 tw-items-center">
             {/* Image Column */}
-            <div className="tw-relative tw-h-80 lg:tw-h-[500px] tw-w-full tw-bg-gray-200 tw-rounded-2xl tw-overflow-hidden tw-shadow-xl lg:tw-order-1">
-              <img 
-                src={img2}
-                alt="Results and Impact Visual" 
-                className="tw-w-full tw-h-full tw-object-cover"
-              />
-            </div>
+            <figure className="tw-m-0 lg:tw-order-1">
+              <div className="tw-relative tw-h-80 lg:tw-h-[500px] tw-w-full tw-bg-gray-200 tw-rounded-2xl tw-overflow-hidden tw-shadow-xl">
+                <img 
+                  src={img2}
+                  alt="Blue flanged electromagnetic flow meter fitted between two green pipes" 
+                  className="tw-w-full tw-h-full tw-object-cover"
+                />
+              </div>
+              <figcaption className="tw-mt-3 tw-text-center tw-text-sm tw-text-gray-600">The flow meter fitted between two pipe flanges</figcaption>
+            </figure>
 
             {/* Text Column */}
             <section className="lg:tw-order-2 tw-w-full">

@@ -1,7 +1,7 @@
 // Shared building blocks for the in-depth city pages (images, icons, the CGWA checklist item).
 import { Award, Settings, Truck, ThumbsUp, Users, ShieldCheck } from "lucide-react";
-import slide1 from "../../images/banner 25.webp";
-import slide2 from "../../images/bg2.webp";
+import slide1 from "../../images/flow-meters-pipeline-banner.webp";
+import slide2 from "../../images/oil-milk-steam-water-banner.webp";
 import slide3 from "../../images/Flow web banner  (1600 x 833 px).webp";
 import productImg from "../../images/d1a.webp";
 

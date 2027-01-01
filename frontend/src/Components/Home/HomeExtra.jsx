@@ -4,75 +4,9 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper/modules";
 import "swiper/css";
 import "./home-extra.css";
+import clientLogos from "../../data/clientLogos";
+import { FaqJsonLd } from "../common/PageCopy";
 
-/* === import every logo that lives under src/images (put correct cases!) === */
-import adani from "../../images/adani.webp";
-import cairn from "../../images/Cairn.webp"; // <-- make sure this EXACTLY matches the file name
-import client2 from "../../images/client2.webp";
-import client3 from "../../images/client3.webp";
-import client4_1 from "../../images/client4 (1).webp";
-import client4_180 from "../../images/client4-180x96.webp";
-import client5_180 from "../../images/client5-180x96.webp";
-import client5 from "../../images/client5.webp";
-import client6_180 from "../../images/client6-180x96.webp";
-import client6 from "../../images/client6.webp";
-import client7_180 from "../../images/client7-180x96.webp";
-import client8_180 from "../../images/client8-180x96.webp";
-import client8 from "../../images/client8.webp";
-import client9_180 from "../../images/client9-180x96.webp";
-import client10_180 from "../../images/client10-180x96.webp";
-import client11_180 from "../../images/client11-180x96.webp";
-import client12_180 from "../../images/client12-180x96.webp";
-import drReddys from "../../images/Dr.-Reddys.webp";
-import essarSteel from "../../images/essar-steel.webp";
-import gaar from "../../images/Gaar.webp";
-import hindustan from "../../images/hindustan.webp";
-import itcHotels from "../../images/itc-hotels.webp";
-import jindal from "../../images/jindal.webp";
-import ltLogo from "../../images/lt_logo.webp";
-import mahindraRise from "../../images/Mahindra-rise.webp";
-import motherDairy from "../../images/mother-dairy.webp";
-import ntpc from "../../images/NTPC.webp";
-import ocmLuxury from "../../images/ocm-lxury.webp";
-import oilLtd from "../../images/oilltd.webp";
-import roorkee from "../../images/roorkee.webp";
-import schneider from "../../images/Schneider.webp";
-import smec from "../../images/smec.webp";
-import sterlingWilson from "../../images/sterling-wilson.webp";
-import taj from "../../images/Taj.webp";
-import ultratech from "../../images/ultratech-cement.webp";
-import voltas from "../../images/voltas.webp";
-import cl2 from "../../images/Client logo icon_2.webp";
-import cl3 from "../../images/Client logo icon_3.webp";
-
-import cl6 from "../../images/Client logo icon_6.webp";
-import cl8 from "../../images/Client logo icon_8.webp";
-import cl9 from "../../images/Client logo icon_9.webp";
-import cl12 from "../../images/Client logo icon_12.webp";
-import cl13 from "../../images/Client logo icon_13.webp";
-import cl14 from "../../images/Client logo icon_14.webp";
-import cl15 from "../../images/Client logo icon_15.webp";
-import cl16 from "../../images/Client logo icon_16.webp";
-import cl17 from "../../images/Client logo icon_17.webp";
-import cl18 from "../../images/Client logo icon_18.webp";
-import cl19 from "../../images/Client logo icon_19.webp";
-import cl20 from "../../images/Client logo icon_20.webp";
-import cl21 from "../../images/Client logo icon_21.webp";
-import cl22 from "../../images/Client logo icon_22.webp";
-import n7 from "../../images/New_7.webp";
-import n11 from "../../images/New_11.webp";
-import n23 from "../../images/New_23.webp";
-import n24 from "../../images/New_24.webp";
-import n25 from "../../images/New_25 Hindalco.webp";
-import n26 from "../../images/New_26.webp";
-import n27 from "../../images/New_27.webp";
-import n28 from "../../images/New_28.webp";
-import n29 from "../../images/New_29.webp";
-import n30 from "../../images/New_30.webp";
-import n31 from "../../images/New_31.webp";
-import n32 from "../../images/New_32.webp";
-import n33 from "../../images/New_33.webp";
-import n34 from "../../images/34.webp";
 import LiteYouTube from "../LiteYouTube";
 
 
@@ -217,11 +151,6 @@ export function DifferenceBlock() {
 
 /* ---------------- OUR CLIENTS (SLIDER) ---------------- */
 export function ClientsSection() {
-  const logos = [
-    cl2,cl3,cl6,cl8,cl9,cl12,cl13,cl14,cl15,cl16,cl17,cl18,cl19,cl20,cl21,cl22,n7,n11,n23,n24,n25,n26,n27,n28,n29,n30,n31,n32,n33,n34,
-
-  ];
-
   return (
     <section className="clients-sectionn">
       <Container>
@@ -241,10 +170,10 @@ export function ClientsSection() {
                     992: { slidesPerView: 4 },
                   }}
                 >
-                  {logos.map((src, i) => (
-                    <SwiperSlide key={i}>
+                  {clientLogos.map(([src, name]) => (
+                    <SwiperSlide key={name}>
                       <div className="client-logo-cardd">
-                        <img src={src} alt={`client-${i}`} loading="lazy" />
+                        <img src={src} alt={`${name} logo`} loading="lazy" />
                       </div>
                     </SwiperSlide>
                   ))}
@@ -267,17 +196,17 @@ export function MoreAboutUs() {
         <Row className="g-4">
           <Col md={4}>
             <div className="ratio ratio-16x9 video-frame">
-              <LiteYouTube id="VZZiKbyaNww" title="IOTAFLOW Systems company video 1" style={{ borderRadius: 6 }} />
+              <LiteYouTube id="VZZiKbyaNww" title="Welcome to IOTAFLOW, flow meter manufacturer" style={{ borderRadius: 6 }} />
             </div>
           </Col>
           <Col md={4}>
             <div className="ratio ratio-16x9 video-frame">
-              <LiteYouTube id="2PgkpKsiGsY" title="IOTAFLOW Systems company video 2" style={{ borderRadius: 6 }} />
+              <LiteYouTube id="2PgkpKsiGsY" title="Flow measurement system for industry: how IOTAFLOW delivers precision and energy savings" style={{ borderRadius: 6 }} />
             </div>
           </Col>
           <Col md={4}>
             <div className="ratio ratio-16x9 video-frame">
-              <LiteYouTube id="3NVPU0yrmu0" title="IOTAFLOW Systems company video 3" style={{ borderRadius: 6 }} />
+              <LiteYouTube id="3NVPU0yrmu0" title="A lean force focused on flowing value at IOTAFLOW" style={{ borderRadius: 6 }} />
             </div>
 
           </Col>
@@ -289,6 +218,13 @@ export function MoreAboutUs() {
 }
 
 /* ---------------- FAQ ---------------- */
+// Text of an answer without its tags, for the FAQ data
+const textOf = (node) => {
+  if (typeof node === "string") return node;
+  if (Array.isArray(node)) return node.map(textOf).join("");
+  return node?.props ? textOf(node.props.children) : "";
+};
+
 export function FAQSection() {
   const [activeKey, setActiveKey] = useState("-1");
 
@@ -323,7 +259,7 @@ export function FAQSection() {
     },
 
     {
-      q: " Which flow meter should I choose for my application?",
+      q: "Which flow meter should I choose for my application?",
       a: <p> The best flow meter depends on:
         The type of fluid (liquid, gas, slurry, corrosive, etc.)
 
@@ -344,7 +280,7 @@ export function FAQSection() {
         </p>,
     },
     {
-      q: " What factors affect accuracy in flow measurement?",
+      q: "What factors affect accuracy in flow measurement?",
       a: <p>Several factors can reduce the accuracy of a flow meter if not managed properly:
         Poor installation – turbulence or short pipe runs can disturb the flow profile.
 
@@ -370,7 +306,7 @@ export function FAQSection() {
       a: <p>Proper installation and flow conditioning are critical for accurate measurement. Factors like turbulence, short pipe runs, or incorrect alignment can create distorted flow profiles that lead to errors. Using straight pipe runs, flow conditioners, and correct mounting ensures your flow meter delivers reliable and repeatable data. At IOTAFLOW, we guide customers through best practices in installation and setup to ensure long-term accuracy.</p>,
     },
     {
-      q: " How do I integrate flow meter data into my control systems?",
+      q: "How do I integrate flow meter data into my control systems?",
       a: <p>Most modern flow meters provide outputs such as:
         Analog (4–20mA)
 
@@ -472,6 +408,7 @@ export function FAQSection() {
 
   return (
     <section className="faq-section" id="faq">
+      <FaqJsonLd faqs={faqs.map(({ q, a }) => ({ q, a: textOf(a).replace(/\s+/g, " ").trim() }))} />
       <Container>
         <h3 className="section-heading">
           <span className="heading-bar" /> FAQ’S

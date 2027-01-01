@@ -51,14 +51,11 @@ import rohs from "../../images/Rohs compliant.webp";
 import "bootstrap/dist/css/bootstrap.min.css";
 import Breadcrumbs from "../Breadcrumbs";
 import EnquiryButton from "../common/EnquiryButton";
+import ProductGallery from "../common/ProductGallery";
 
 function ProductDetail() {
   const images = [img2,img3, img1];
-  const ROTATE_MS = 2000;
 
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const [mainImage, setMainImage] = useState(images[0]);
-  const [isPaused, setIsPaused] = useState(false);
   const [activeTab, setActiveTab] = useState("Description");
   const [downloadFiles, setDownloadFiles] = useState({
     catalogue: [
@@ -127,7 +124,6 @@ function ProductDetail() {
 
 
   const tabContentRef = useRef(null);
-  const imgWrapperRef = useRef(null);
 
   useEffect(() => {
     if (tabContentRef.current) {
@@ -136,31 +132,6 @@ function ProductDetail() {
       tabContentRef.current.classList.add("fade-in");
     }
   }, [activeTab]);
-
-  useEffect(() => {
-    if (imgWrapperRef.current) {
-      imgWrapperRef.current.classList.remove("img-fade-in");
-      void imgWrapperRef.current.offsetWidth;
-      imgWrapperRef.current.classList.add("img-fade-in");
-    }
-  }, [mainImage]);
-
-  useEffect(() => {
-    if (isPaused) return;
-    const id = setInterval(() => {
-      setCurrentIndex((prev) => {
-        const next = (prev + 1) % images.length;
-        setMainImage(images[next]);
-        return next;
-      });
-    }, ROTATE_MS);
-    return () => clearInterval(id);
-  }, [isPaused, images, ROTATE_MS]);
-
-  const handleThumbClick = (img, idx) => {
-    setMainImage(img);
-    setCurrentIndex(idx);
-  };
 
   const relatedProducts = [
     { img: related1, title: "Inline Ultrasonic ROBUST Series Flow Meter", link: "/product-detail/detail2" },
@@ -174,50 +145,7 @@ function ProductDetail() {
       {/* <Breadcrumbs/> */}
       <div className="container py-5">
         <div className="row">
-          {/* LEFT: images */}
-          <div className="col-lg-6 d-flex flex-column align-items-center m">
-            <div
-              className="border mb-2 p-2 rounded shadow-sm position-relative overflow-hidden main-image-wrapper"
-              onMouseEnter={() => setIsPaused(true)}
-              onMouseLeave={() => setIsPaused(false)}
-            >
-              <div ref={imgWrapperRef} className="img-canvas img-fade-in">
-                <img src={mainImage} alt="Doppler Area Velocity AV5500 Series Flow Meter" className="main-image mt-2" fetchPriority="high" />
-              </div>
-            </div>
-
-            <div className="d-flex gap-2 gap-md-3 flex-wrap justify-content-center mt-3">
-              {images.map((img, i) => (
-                <div key={i} className="d-flex flex-column align-items-center mb-2">
-                  <img
-                    src={img}
-                    alt={`Doppler Area Velocity AV5500 Series Flow Meter – view ${i + 1}`}
-                    onClick={() => handleThumbClick(img, i)}
-                    className="img-thumbnail"
-                    style={{
-                      width: "50px",
-                      height: "50px",
-                      maxWidth: "60px",
-                      maxHeight: "60px",
-                      cursor: "pointer",
-                      objectFit: "cover",
-                      border: mainImage === img ? "2px solid #000" : "1px solid #ddd",
-                      borderRadius: "0px",
-                    }}
-                  />
-                  <div
-                    style={{
-                      height: "3px",
-                      width: "60%",
-                      backgroundColor: mainImage === img ? "#ffcc00" : "transparent",
-                      marginTop: "3px",
-                      borderRadius: "2px",
-                    }}
-                  ></div>
-                </div>
-              ))}
-            </div>
-          </div>
+          <ProductGallery id="detail6" images={images} />
 
           {/* RIGHT: copy */}
          <div className="col-lg-6 product-detail-right">
@@ -258,28 +186,28 @@ Open channel & sewer flow meter for Indian drainage systems.</li>
                 <span>
                   <img
                     src={ce}
-                    alt="ce"
+                    alt="CE mark"
                     className="Icon" // Your original class name
                   /> 
                 </span> 
                  <span>
                   <img
                     src={MID}
-                    alt="MID"
+                    alt="MID certification mark"
                     className="Icon" // Your original class name
                   /> 
                 </span> 
                 <span>
                   <img
                     src={mbusimg}
-                    alt="mbusimg"
+                    alt="Wireless M-Bus"
                     className="Icon" // Your original class name
                   /> 
                 </span>  
                 <span>
                   <img
                     src={rohs}
-                    alt="rohs"
+                    alt="RoHS compliant"
                     className="Icon" // Your original class name
                   /> 
                 </span>                  

@@ -82,13 +82,16 @@ function Casestudy4() {
             </section>
 
             {/* Image Column */}
-            <div className="tw-relative tw-h-80 lg:tw-h-[400px] tw-w-full tw-bg-gray-200 tw-rounded-2xl tw-overflow-hidden tw-shadow-xl">
-              <img 
-                src={img1} 
-                alt="Complex Industrial Pipelines" 
-                className="tw-w-full tw-h-full tw-object-cover"
-              />
-            </div>
+            <figure className="tw-m-0">
+              <div className="tw-relative tw-h-80 lg:tw-h-[400px] tw-w-full tw-bg-gray-200 tw-rounded-2xl tw-overflow-hidden tw-shadow-xl">
+                <img 
+                  src={img1} 
+                  alt="Large stainless steel meter pipe with insets of its sensor and flow converter" 
+                  className="tw-w-full tw-h-full tw-object-cover"
+                />
+              </div>
+              <figcaption className="tw-mt-3 tw-text-center tw-text-sm tw-text-gray-600">Meter pipe with its sensor and flow converter</figcaption>
+            </figure>
           </div>
 
           {/* --- Section 2: The Solution (Full Width / Centered) --- */}
@@ -153,13 +156,16 @@ function Casestudy4() {
           {/* --- Section 3: The Results (Image Left / Text Right) --- */}
           <div className="tw-grid lg:tw-grid-cols-2 tw-gap-12 lg:tw-gap-20 tw-items-center">
             {/* Image Column */}
-            <div className="tw-relative tw-h-80 lg:tw-h-[500px] tw-w-full tw-bg-gray-200 tw-rounded-2xl tw-overflow-hidden tw-shadow-xl lg:tw-order-1">
-              <img 
-                src={img2}
-                alt="AVFM System Results" 
-                className="tw-w-full tw-h-full tw-object-cover"
-              />
-            </div>
+            <figure className="tw-m-0 lg:tw-order-1">
+              <div className="tw-relative tw-h-80 lg:tw-h-[500px] tw-w-full tw-bg-gray-200 tw-rounded-2xl tw-overflow-hidden tw-shadow-xl">
+                <img 
+                  src={img2}
+                  alt="Large stainless steel meter pipe with a flanged sensor port on top" 
+                  className="tw-w-full tw-h-full tw-object-cover"
+                />
+              </div>
+              <figcaption className="tw-mt-3 tw-text-center tw-text-sm tw-text-gray-600">Flanged sensor port on the meter pipe</figcaption>
+            </figure>
 
             {/* Text Column */}
             <section className="lg:tw-order-2 tw-w-full">

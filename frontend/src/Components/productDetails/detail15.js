@@ -58,8 +58,9 @@ const ModelRow = ({ title, description, imagePlaceholder, link }) => {
     // Aspect ratio container
     <div className="tw-aspect-[4/3] tw-w-full tw-bg-gray-100">
       <img
-        src={imagePlaceholder || "https://placehold.co/600x400/f3f4f6/1a202c?text=View+Product"}
-        alt={`View ${title}`}
+        src={imagePlaceholder}
+        alt={`SCHMIDT ${title}`}
+        title={`SCHMIDT ${title}`}
         loading="lazy"
         decoding="async"
         className="tw-w-full tw-h-full tw-object-contain tw-transition-transform tw-duration-700 group-hover:tw-scale-110"
@@ -304,14 +305,14 @@ const Detail15 = () => {
               link="https://www.schmidttechnology.de/en/produkt/schmidt-mass-flow-sensor-il-30-005-il-30-010-mpm-il-30-015-mpm-il-30-020-mpm/"
             />
             <ModelRow 
-              title="S 20.500"
+              title="SS 20.500"
               description="Dumb-bell head flow sensor for high-speed air and gas measurement up to 50 m/s, ATEX-certified for ventilation and industrial environments. "
-              imagePlaceholder={model30300Img}
+              imagePlaceholder={model20500Img}
             />
             <ModelRow 
-              title="SS 20.261"
+              title="SS 20.261"
               description="Chamber-head sensor for precise compressed air flow monitoring up to 90 m/s, ideal for energy audits and leakage detection."
-              imagePlaceholder={model30300Img}
+              imagePlaceholder={model20261Img}
             />
           </div>
 
@@ -353,9 +354,9 @@ const Detail15 = () => {
               link="https://www.schmidttechnology.de/en/produkt/schmidt-bluetooth-verification-probe-ss-20-450/"
             />
             <ModelRow 
-              title="SS 20.420"
+              title="SS 20.420"
               description=" Ultra‑compact stainless‑steel thermopile flow sensor for unidirectional or bidirectional clean‑air measurement (0–10 m/s)."
-              imagePlaceholder="https://placehold.co/600x400/f3f4f6/1a202c?text=SS+20.420"
+              imagePlaceholder={model20420Img}
             />
           </div>
 

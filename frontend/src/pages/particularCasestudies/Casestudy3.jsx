@@ -89,13 +89,16 @@ function Casestudy3() {
             </section>
 
             {/* Image Column */}
-            <div className="tw-relative tw-h-80 lg:tw-h-[400px] tw-w-full tw-bg-gray-200 tw-rounded-2xl tw-overflow-hidden tw-shadow-xl">
-              <img 
-                src={img1}
-                alt="Partially Filled Pipeline Challenge" 
-                className="tw-w-full tw-h-full tw-object-cover"
-              />
-            </div>
+            <figure className="tw-m-0">
+              <div className="tw-relative tw-h-80 lg:tw-h-[400px] tw-w-full tw-bg-gray-200 tw-rounded-2xl tw-overflow-hidden tw-shadow-xl">
+                <img 
+                  src={img1}
+                  alt="Site team watching an excavator dig at the Haiderpur water project, with an inset of the flow meter box" 
+                  className="tw-w-full tw-h-full tw-object-cover"
+                />
+              </div>
+              <figcaption className="tw-mt-3 tw-text-center tw-text-sm tw-text-gray-600">Site work at the Haiderpur project</figcaption>
+            </figure>
           </div>
 
           {/* --- Section 2: The Solution (Full Width / Centered) --- */}
@@ -151,13 +154,16 @@ function Casestudy3() {
           {/* --- Section 3: The Results (Image Left / Text Right) --- */}
           <div className="tw-grid lg:tw-grid-cols-2 tw-gap-12 lg:tw-gap-20 tw-items-center">
             {/* Image Column */}
-            <div className="tw-relative tw-h-80 lg:tw-h-[500px] tw-w-full tw-bg-gray-200 tw-rounded-2xl tw-overflow-hidden tw-shadow-xl lg:tw-order-1">
-              <img 
-                src={img2} 
-                alt="4-Track Flow Meter Results" 
-                className="tw-w-full tw-h-full tw-object-cover"
-              />
-            </div>
+            <figure className="tw-m-0 lg:tw-order-1">
+              <div className="tw-relative tw-h-80 lg:tw-h-[500px] tw-w-full tw-bg-gray-200 tw-rounded-2xl tw-overflow-hidden tw-shadow-xl">
+                <img 
+                  src={img2} 
+                  alt="Concrete pipeline behind steel bars, with an inset of the flow meter display showing flow rate and total" 
+                  className="tw-w-full tw-h-full tw-object-cover"
+                />
+              </div>
+              <figcaption className="tw-mt-3 tw-text-center tw-text-sm tw-text-gray-600">The pipeline on site and the flow meter reading</figcaption>
+            </figure>
 
             {/* Text Column */}
             <section className="lg:tw-order-2 tw-w-full">

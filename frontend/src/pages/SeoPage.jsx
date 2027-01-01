@@ -15,10 +15,10 @@ import { findRegion } from '../data/marketAreas';
 // ====================================================================
 // 🟢 IMAGE PLACEHOLDERS (Replace these with your real imports)
 // ====================================================================
-import slide1 from "../images/banner 25.webp";
-import slide1Small from "../images/banner 25-1024.webp";
-import slide1Medium from "../images/banner 25-1600.webp";
-import slide2 from "../images/bg2.webp";
+import slide1 from "../images/flow-meters-pipeline-banner.webp";
+import slide1Small from "../images/flow-meters-pipeline-banner-1024.webp";
+import slide1Medium from "../images/flow-meters-pipeline-banner-1600.webp";
+import slide2 from "../images/oil-milk-steam-water-banner.webp";
 import slide3 from "../images/Flow web banner  (1600 x 833 px).webp";
 
 /* === Import every logo that lives under src/images (put correct cases!) === */
@@ -76,6 +76,13 @@ import LiteYouTube from "../Components/LiteYouTube";
 const slide1SrcSet = `${encodeURI(slide1Small)} 1024w, ${encodeURI(slide1Medium)} 1600w, ${encodeURI(slide1)} 2816w`;
 
 
+// What the banner pictures show; the city names and products are in the slide texts
+const slideAlts = {
+  [slide1]: "IOTAFLOW engineers checking flow meters on pipes next to a steel tank",
+  [slide2]: "Splashes of oil, milk, steam and water",
+  [slide3]: "Yellow IOTAFLOW line around a group of industrial flow meters",
+};
+
 // ================= CITY DATA MAP =================
 
 
@@ -93,8 +100,8 @@ const productData = {
 
 const videoData = {
   videos: [
-    { videoId: "3NVPU0yrmu0" },
-    { videoId: "sORDnJrCrOc" }
+    { videoId: "3NVPU0yrmu0", title: "A lean force focused on flowing value at IOTAFLOW" },
+    { videoId: "sORDnJrCrOc", title: "IOTAFLOW Kaizen series: groove cutting from single point to multipoint tools" }
   ],
 };
 
@@ -172,7 +179,7 @@ function BannerSliderSeo({ slides }) {
             srcSet={slides[index].img === slide1 ? slide1SrcSet : undefined}
             sizes="(min-width: 768px) max(100vw, 1388px), (min-width: 640px) 879px, max(100vw, 579px)"
             fetchPriority={index === 0 ? "high" : "auto"}
-            alt={slides[index].heading}
+            alt={slideAlts[slides[index].img]}
             initial={{ scale: 1 }}
             animate={{ scale: 1.05 }}
             transition={{ duration: 4, ease: "easeInOut" }}
@@ -301,7 +308,7 @@ function MainContentSeo(  { seoContent, cityName }) {
               <Link to="/product" className="tw-block">
                 <img
                   src={contentBlock.image}
-                  alt={`Industrial Flowmeter Manufacturer in ${cityName}`}
+                  alt="Ultrimis ultrasonic water meter with LCD display and threaded ends"
                   loading="lazy"
                   className="tw-rounded-lg tw-shadow-lg tw-w-full hover:tw-scale-[1.02] tw-transition-transform tw-duration-300"
                 />
@@ -418,13 +425,43 @@ function ProductsSeo() {
 function OurClients() {
 
   const clientLogos = [
-      adani, cairn, client2, client3, client4_1, client4_180, client5_180, 
-      client5, client6_180, client6, client7_180, client8_180, client8, 
-      client9_180, client10_180, client11_180, client12_180, drReddys, 
-      essarSteel, gaar, hindustan, itcHotels, jindal, ltLogo, mahindraRise, 
-      motherDairy, ntpc, ocmLuxury, oilLtd, roorkee, schneider, smec, 
-      sterlingWilson, taj, ultratech, voltas,
-    ];
+    [adani, "Adani"],
+    [cairn, "Cairn"],
+    [client2, "Bajaj"],
+    [client3, "Bharat Electronics"],
+    [client4_1, "DLF"],
+    [client4_180, "Delhi Metro"],
+    [client5_180, "Dabur"],
+    [client5, "Hero Honda"],
+    [client6_180, "Britannia"],
+    [client6, "IndianOil"],
+    [client7_180, "Honda"],
+    [client8_180, "ITC Limited"],
+    [client8, "Nestlé"],
+    [client9_180, "Maruti Suzuki"],
+    [client10_180, "Patanjali"],
+    [client11_180, "PepsiCo"],
+    [client12_180, "Ranbaxy Laboratories"],
+    [drReddys, "Dr. Reddy's"],
+    [essarSteel, "Essar Steel"],
+    [gaar, "GAAR"],
+    [hindustan, "Hindustan Unilever"],
+    [itcHotels, "ITC Hotels"],
+    [jindal, "Jindal Stainless"],
+    [ltLogo, "Larsen & Toubro"],
+    [mahindraRise, "Mahindra Rise"],
+    [motherDairy, "Mother Dairy"],
+    [ntpc, "NTPC"],
+    [ocmLuxury, "OCM"],
+    [oilLtd, "Oil India Limited"],
+    [roorkee, "IIT Roorkee"],
+    [schneider, "Schneider Electric"],
+    [smec, "SMEC"],
+    [sterlingWilson, "Sterling & Wilson"],
+    [taj, "Taj"],
+    [ultratech, "UltraTech Cement"],
+    [voltas, "Voltas"],
+  ];
   return (
     <section className="tw-py-2 tw-mt-[30px]">
       <Container>
@@ -432,10 +469,10 @@ function OurClients() {
           <span className="tw-w-1 tw-h-6 tw-bg-yellow-400 tw-inline-block" /> OUR CLIENTS
         </h3>
         <Swiper slidesPerView={4} spaceBetween={24} loop={true} autoplay={{ delay: 2000, disableOnInteraction: false }} modules={[Autoplay]} breakpoints={{ 0: { slidesPerView: 2 }, 576: { slidesPerView: 3 }, 992: { slidesPerView: 4 } }}>
-          {clientLogos.map((src, i) => (
+          {clientLogos.map(([src, name], i) => (
             <SwiperSlide key={i}>
               <div className="tw-bg-white tw-rounded-xl tw-shadow-md tw-h-[300px] tw-flex tw-items-center tw-justify-center">
-                <img src={src} alt="Trusted Industrial Clients of IotaFlow" loading="lazy" className="tw-max-h-[200px] tw-max-w-[90%] tw-object-contain tw-grayscale-[20%] tw-transition-all tw-duration-300 hover:tw-grayscale-0 hover:tw-scale-105" />
+                <img src={src} alt={`${name} logo`} loading="lazy" className="tw-max-h-[200px] tw-max-w-[90%] tw-object-contain tw-grayscale-[20%] tw-transition-all tw-duration-300 hover:tw-grayscale-0 hover:tw-scale-105" />
               </div>
             </SwiperSlide>
           ))}
@@ -466,7 +503,7 @@ function YtSeo() {
                     <LiteYouTube
                       className="tw-absolute tw-top-0 tw-left-0 tw-w-full tw-h-full tw-rounded-xl"
                       id={video.videoId}
-                      title={video.title || "Industrial Flowmeter Video"}
+                      title={video.title}
                     />
                   </div>
                 </div>

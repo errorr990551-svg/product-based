@@ -84,13 +84,16 @@ function Casestudy6() {
             </section>
 
             {/* Image Column */}
-            <div className="tw-relative tw-h-80 lg:tw-h-[400px] tw-w-full tw-bg-gray-200 tw-rounded-2xl tw-overflow-hidden tw-shadow-xl">
-              <img 
-                src={img1} 
-                alt="Combustion Challenge Overview" 
-                className="tw-w-full tw-h-full tw-object-cover"
-              />
-            </div>
+            <figure className="tw-m-0">
+              <div className="tw-relative tw-h-80 lg:tw-h-[400px] tw-w-full tw-bg-gray-200 tw-rounded-2xl tw-overflow-hidden tw-shadow-xl">
+                <img 
+                  src={img1} 
+                  alt="Burner flame entering an industrial furnace" 
+                  className="tw-w-full tw-h-full tw-object-cover"
+                />
+              </div>
+              <figcaption className="tw-mt-3 tw-text-center tw-text-sm tw-text-gray-600">Burner flame inside an industrial furnace</figcaption>
+            </figure>
           </div>
 
           {/* --- Section 2: The Solution (Full Width / Centered) --- */}
@@ -146,13 +149,16 @@ function Casestudy6() {
           {/* --- Section 3: The Results (Image Left / Text Right) --- */}
           <div className="tw-grid lg:tw-grid-cols-2 tw-gap-12 lg:tw-gap-20 tw-items-center">
             {/* Image Column */}
-            <div className="tw-relative tw-h-80 lg:tw-h-[500px] tw-w-full tw-bg-gray-200 tw-rounded-2xl tw-overflow-hidden tw-shadow-xl lg:tw-order-1">
-              <img 
-                src={img2} 
-                alt="Efficiency and Results Visual" 
-                className="tw-w-full tw-h-full tw-object-cover"
-              />
-            </div>
+            <figure className="tw-m-0 lg:tw-order-1">
+              <div className="tw-relative tw-h-80 lg:tw-h-[500px] tw-w-full tw-bg-gray-200 tw-rounded-2xl tw-overflow-hidden tw-shadow-xl">
+                <img 
+                  src={img2} 
+                  alt="Before and after picture of a furnace: 5 to 12% fuel reduction, lower CO and NOx emissions, less maintenance downtime" 
+                  className="tw-w-full tw-h-full tw-object-cover"
+                />
+              </div>
+              <figcaption className="tw-mt-3 tw-text-center tw-text-sm tw-text-gray-600">Before and after the combustion control upgrade</figcaption>
+            </figure>
 
             {/* Text Column */}
             <section className="lg:tw-order-2 tw-w-full">

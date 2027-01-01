@@ -7,10 +7,10 @@ import { FaRegFilePdf } from "react-icons/fa6";
 
 
 
-import img1 from "../../images/Glass tube (1).webp";
-import img2 from "../../images/Glass tube (2).webp";
-import img3 from "../../images/Glass tube (3) .webp";
-import img4 from "../../images/Glass tube (4).webp";
+import img1 from "../../images/glass-tube-rotameter-splash.webp";
+import img2 from "../../images/glass-tube-rotameter-front.webp";
+import img3 from "../../images/acrylic-rotameter-front.webp";
+import img4 from "../../images/acrylic-rotameter-side.webp";
 
 
 

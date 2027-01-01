@@ -63,7 +63,7 @@ function LeanResourcesPage() {
 
       {/* 🔹 Hero Banner */}
       <section className="hero-wrapper">
-        <img src={img1} alt="IOTAFLOW Systems team practicing 2 Second Lean morning meeting and continuous improvement culture" className="hero-image" />
+        <img src={img1} alt="Pankaj Malik of IOTAFLOW Systems and his team, with his message about his journey with Lean" className="hero-image" />
       </section>
 
       <div className="lean-page">
@@ -110,7 +110,7 @@ function LeanResourcesPage() {
 
         {/* Empty section background */}
         <section>
-          <img src={img3} alt="Pankaj Malik, IOTAFLOW Systems, sharing his journey with 2 Second Lean and Six Sigma" className="journey" loading="lazy" />
+          <img src={img3} alt="Lean culture wall at IOTAFLOW with photos of morning meetings, training and Kanban cards" className="journey" loading="lazy" />
         </section>
 
         {/* Emoticon Section */}
@@ -149,7 +149,7 @@ function LeanResourcesPage() {
 
         {/* Lean Journey GIF */}
         <section className="hero-wrapperr">
-          <img src={img2} alt="The 8 Wastes in Lean Manufacturing: Defect, Waiting, Motion, Inventory, Processing, Transportation, Talent, Overproduction" className="lean-journey" loading="lazy" />
+          <img src={img2} alt="Timeline of the IOTAFLOW Lean journey with milestones, tools and team photos" className="lean-journey" loading="lazy" />
         </section>
 
         {/* Videos Section */}

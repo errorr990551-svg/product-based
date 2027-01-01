@@ -28,21 +28,11 @@ import directDialIcon from "../../images/icon-direct-dial.svg";
 
 import "bootstrap/dist/css/bootstrap.min.css";
 import EnquiryButton from "../common/EnquiryButton";
+import ProductGallery from "../common/ProductGallery";
 
 function ProductDetail() {
   const images = [newImg1, newImg2, img1, img2, img3];
-  const imageAlts = [
-    "IOTAFLOW Fire Pump Test Meter on red grooved-end body with dial gauge and impulse hoses",
-    "IOTAFLOW Fire Pump Test Meter side view with dial gauge, ball valves and high and low pressure tappings",
-    "IOTAFLOW Fire Pump Test Meter with differential pressure dial gauge on red carbon steel venturi body",
-    "Fire pump test meter dial gauge reading flow (m3/h) and differential pressure (mmWC)",
-    "Fire pump test meter technical drawing - front and side view",
-  ];
-  const ROTATE_MS = 2500;
 
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const [mainImage, setMainImage] = useState(images[0]);
-  const [isPaused, setIsPaused] = useState(false);
   const [activeTab, setActiveTab] = useState("Description");
   const [downloadFiles, setDownloadFiles] = useState({
     catalogue: [
@@ -104,7 +94,6 @@ function ProductDetail() {
   }, []);
 
   const tabContentRef = useRef(null);
-  const imgWrapperRef = useRef(null);
 
   useEffect(() => {
     if (tabContentRef.current) {
@@ -113,31 +102,6 @@ function ProductDetail() {
       tabContentRef.current.classList.add("fade-in");
     }
   }, [activeTab]);
-
-  useEffect(() => {
-    if (imgWrapperRef.current) {
-      imgWrapperRef.current.classList.remove("img-fade-in");
-      void imgWrapperRef.current.offsetWidth;
-      imgWrapperRef.current.classList.add("img-fade-in");
-    }
-  }, [mainImage]);
-
-  useEffect(() => {
-    if (isPaused) return;
-    const id = setInterval(() => {
-      setCurrentIndex((prev) => {
-        const next = (prev + 1) % images.length;
-        setMainImage(images[next]);
-        return next;
-      });
-    }, ROTATE_MS);
-    return () => clearInterval(id);
-  }, [isPaused, images, ROTATE_MS]);
-
-  const handleThumbClick = (img, idx) => {
-    setMainImage(img);
-    setCurrentIndex(idx);
-  };
 
   const relatedProducts = [
     { img: related1, title: "Inline Ultrasonic Flow Meter", link: "/product-detail/detail2" },
@@ -156,55 +120,7 @@ function ProductDetail() {
 
       <div className="container py-5">
         <div className="row">
-          {/* LEFT: images */}
-          <div className="col-lg-6 d-flex flex-column align-items-center">
-            <div
-              className="border mb-2 p-2 rounded shadow-sm position-relative overflow-hidden main-image-wrapper"
-              onMouseEnter={() => setIsPaused(true)}
-              onMouseLeave={() => setIsPaused(false)}
-            >
-              <div ref={imgWrapperRef} className="img-canvas img-fade-in">
-                <img
-                  src={mainImage}
-                  alt={imageAlts[currentIndex] || imageAlts[0]}
-                  className="main-image mt-2"
-                  fetchPriority="high"
-                />
-              </div>
-            </div>
-
-            <div className="d-flex gap-2 gap-md-3 flex-wrap justify-content-center mt-3">
-              {images.map((img, i) => (
-                <div key={i} className="d-flex flex-column align-items-center mb-2">
-                  <img
-                    src={img}
-                    alt={imageAlts[i]}
-                    onClick={() => handleThumbClick(img, i)}
-                    className="img-thumbnail"
-                    style={{
-                      width: "50px",
-                      height: "50px",
-                      maxWidth: "60px",
-                      maxHeight: "60px",
-                      cursor: "pointer",
-                      objectFit: "cover",
-                      border: mainImage === img ? "2px solid #000" : "1px solid #ddd",
-                      borderRadius: "0px",
-                    }}
-                  />
-                  <div
-                    style={{
-                      height: "3px",
-                      width: "60%",
-                      backgroundColor: mainImage === img ? "#ffcc00" : "transparent",
-                      marginTop: "3px",
-                      borderRadius: "2px",
-                    }}
-                  ></div>
-                </div>
-              ))}
-            </div>
-          </div>
+          <ProductGallery id="detail26" images={images} rotateMs={2500} />
 
           {/* RIGHT: copy */}
           <div className="col-lg-6 product-detail-right">

@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from "react";
+import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import "./ProductDetailCustom.css";
 
@@ -24,6 +24,7 @@ import Wsonic from "../images/W Sonic technology.webp";
 
 import "bootstrap/dist/css/bootstrap.min.css";
 import EnquiryButton from "./common/EnquiryButton";
+import ProductGallery from "./common/ProductGallery";
 import { Blocks, CopyHeading, CopyJsonLd, CopySections, parseCopy } from "./common/PageCopy";
 import text from "../data/pageCopy/ultrimis";
 
@@ -34,11 +35,7 @@ const afterDownloads = titles.slice(titles.indexOf("Downloads") + 1);
 
 function ProductDetail() {
   const images = [img1, img2, img3,img4];
-  const ROTATE_MS = 2000;
 
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const [mainImage, setMainImage] = useState(images[0]);
-  const [isPaused, setIsPaused] = useState(false);
   const [downloadFiles, setDownloadFiles] = useState(() => [
     { path: "/documents/Ultrimis Ultrasonic Water Meter.pdf", title: copy.sections.Downloads[1].items[0], size: "Loading..." },
     { path: "/documents/Ultrimis-manual.pdf", title: copy.sections.Downloads[1].items[1], size: "Loading..." },
@@ -86,32 +83,6 @@ function ProductDetail() {
   }, []); // Empty dependency array to run only once
 
 
-  const imgWrapperRef = useRef(null);
-
-  useEffect(() => {
-    if (imgWrapperRef.current) {
-      imgWrapperRef.current.classList.remove("img-fade-in");
-      void imgWrapperRef.current.offsetWidth;
-      imgWrapperRef.current.classList.add("img-fade-in");
-    }
-  }, [mainImage]);
-
-  useEffect(() => {
-    if (isPaused) return;
-    const id = setInterval(() => {
-      setCurrentIndex((prev) => {
-        const next = (prev + 1) % images.length;
-        setMainImage(images[next]);
-        return next;
-      });
-    }, ROTATE_MS);
-    return () => clearInterval(id);
-  }, [isPaused, images, ROTATE_MS]);
-
-  const handleThumbClick = (img, idx) => {
-    setMainImage(img);
-    setCurrentIndex(idx);
-  };
 
   const relatedProducts = [
     { img: related1, title: "Inline Ultrasonic ROBUST Series Flow Meter", link: "/product-detail/detail2" },
@@ -124,50 +95,7 @@ function ProductDetail() {
     <div className="text-dark">
       <div className="container py-5">
         <div className="row">
-          {/* LEFT: images */}
-          <div className="col-lg-6 d-flex flex-column align-items-center m">
-            <div
-              className="border mb-2 p-2 rounded shadow-sm position-relative overflow-hidden main-image-wrapper"
-              onMouseEnter={() => setIsPaused(true)}
-              onMouseLeave={() => setIsPaused(false)}
-            >
-              <div ref={imgWrapperRef} className="img-canvas img-fade-in">
-                <img src={mainImage} alt="Ultrimis™ Domestic Ultrasonic Water Meter" className="main-image mt-2" />
-              </div>
-            </div>
-
-            <div className="d-flex gap-2 gap-md-3 flex-wrap justify-content-center mt-3">
-              {images.map((img, i) => (
-                <div key={i} className="d-flex flex-column align-items-center mb-2">
-                  <img
-                    src={img}
-                    alt={`Ultrimis™ Domestic Ultrasonic Water Meter – view ${i + 1}`}
-                    onClick={() => handleThumbClick(img, i)}
-                    className="img-thumbnail"
-                    style={{
-                      width: "50px",
-                      height: "50px",
-                      maxWidth: "60px",
-                      maxHeight: "60px",
-                      cursor: "pointer",
-                      objectFit: "cover",
-                      border: mainImage === img ? "2px solid #000" : "1px solid #ddd",
-                      borderRadius: "0px",
-                    }}
-                  />
-                  <div
-                    style={{
-                      height: "3px",
-                      width: "60%",
-                      backgroundColor: mainImage === img ? "#ffcc00" : "transparent",
-                      marginTop: "3px",
-                      borderRadius: "2px",
-                    }}
-                  ></div>
-                </div>
-              ))}
-            </div>
-          </div>
+          <ProductGallery id="product" images={images} />
 
           {/* RIGHT: copy */}
          <div className="col-lg-6 product-detail-right">
@@ -196,14 +124,14 @@ function ProductDetail() {
                 <span>
                   <img
                     src={mbusimg}
-                    alt="M-Bus"
+                    alt="Wireless M-Bus"
                     className="Icon" // Your original class name
                   /> 
                 </span>                 
                 <span>
                   <img
                     src={ce}
-                    alt="CE"
+                    alt="CE mark"
                     className="Icon" // Your original class name
                   /> 
                 </span> 

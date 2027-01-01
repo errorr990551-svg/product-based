@@ -233,7 +233,7 @@ function CustomNavbar() {
                           onClick={closeMenu}
                         >
                           <div className="product-icon">
-                            <img src={GaugeIcon} alt="icon" />
+                            <img src={GaugeIcon} alt="" />
                           </div>
                           <div className="product-info">
                             <h5 className="product-name">{product.name}</h5>
@@ -288,7 +288,7 @@ function CustomNavbar() {
           <Link to="/contact" className="desktop-contact-link">
             <button className="contact-btn desktop-contact">
               <span className="tw-flex tw-items-center tw-gap-2">
-                Contact Us <img src={icon} alt="icon" className="icon-btn" />
+                Contact Us <img src={icon} alt="" className="icon-btn" />
               </span>
             </button>
           </Link>

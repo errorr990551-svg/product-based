@@ -50,7 +50,7 @@ function Realworld({ copy }) {
             <img 
               // Replace placeholder with 'realWorldImg' variable in your project
               src={realWorldImg} 
-              alt="Real-world application showing TRX Ultrasonic Air Flow Meter integration with IOT Sense" 
+              alt="Chart from TRX air flow meter and watt-hour meter data: air supply falls while electric energy stays level, so compressor efficiency has dropped" 
               className="tw-w-full tw-h-full tw-object-contain"
             />
           </div>

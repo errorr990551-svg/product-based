@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import imgWhyChoose from '../../images/whyChooseUs.webp';
+import imgWhyChoose from '../../images/iotaflow-team-member-core-values.webp';
 import './WhyChooseUs.css';
 import icon from "../../images/Arrow icon png.webp";
 
@@ -31,7 +31,7 @@ function WhyChooseUs() {
       
       <div className="why-container">
         <div className="why-left">
-          <img src={imgWhyChoose} alt="Why Choose IOTAFLOW infographic highlighting 7-day fast delivery, Lean Manufacturing, and flexible industrial flow solutions" loading="lazy" />
+          <img src={imgWhyChoose} alt="IOTAFLOW team member at a laptop in front of a screen showing the company's core values" loading="lazy" />
         </div>
 
         <div className="why-right">
@@ -50,19 +50,19 @@ function WhyChooseUs() {
 
           <div className="why-grid">
             <div className="why-item">
-              <h3><img src={icon} alt="icon" className='Icon' loading="lazy" /> Lean Manufacturing</h3>
+              <h3><img src={icon} alt="" className='Icon' loading="lazy" /> Lean Manufacturing</h3>
               <p> A Lean Team that is obsessed with flow of value to the customer by continuously working on the value stream.</p>
             </div>
             <div className="why-item">
-              <h3><img src={icon} alt="icon" className='Icon' loading="lazy" /> Fast Delivery</h3>
+              <h3><img src={icon} alt="" className='Icon' loading="lazy" /> Fast Delivery</h3>
               <p> Unlike the industry standard lead times of 4-6 weeks, we deliver our standard products in just 7 days.</p>
             </div>
             <div className="why-item">
-              <h3><img src={icon} alt="icon" className='Icon' /> Flexible Solutions</h3>
+              <h3><img src={icon} alt="" className='Icon' /> Flexible Solutions</h3>
               <p> Multiple options at various price points to fit your budget.</p>
             </div>
             <div className="why-item">
-              <h3><img src={icon} alt="icon" className='Icon' /> Customer-Centricity</h3>
+              <h3><img src={icon} alt="" className='Icon' /> Customer-Centricity</h3>
               <p>At IOTAFLOW, we adapt to you, not the other way around!</p>
              
            

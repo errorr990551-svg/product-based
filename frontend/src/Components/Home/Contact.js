@@ -59,7 +59,7 @@ const Contact = () => {
       <section className="contact-banner">
         <img
           src={require("../../images/Contact us page.webp")}
-          alt="Contact IOTAFLOW Systems, Mayapuri, New Delhi"
+          alt="Map with the IOTAFLOW Systems office in Mayapuri, New Delhi"
           className="contact-banner-img"
         />
       </section>

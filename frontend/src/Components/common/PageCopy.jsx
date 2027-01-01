@@ -36,7 +36,7 @@ export const parseCopy = (markdown) => {
     sections[heading.slice(3)] = toBlocks(body.join("\n"));
   });
   const faqs = [];
-  sections[FAQ_TITLE].forEach((block) => {
+  (sections[FAQ_TITLE] || []).forEach((block) => {
     if (block.type === "h3") faqs.push({ q: block.text, a: "" });
     else faqs[faqs.length - 1].a += `${faqs[faqs.length - 1].a && " "}${plainText(block.text)}`;
   });
@@ -145,10 +145,24 @@ export const CopySections = ({ copy, titles = Object.keys(copy.sections) }) =>
     </section>
   ));
 
-const JsonLd = ({ data }) => (
+export const JsonLd = ({ data }) => (
   <script
     type="application/ld+json"
     dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", ...data }).replace(/</g, "\\u003c") }}
+  />
+);
+
+// faqs: [{ q, a }], both plain text
+export const FaqJsonLd = ({ faqs }) => (
+  <JsonLd
+    data={{
+      "@type": "FAQPage",
+      mainEntity: faqs.map(({ q, a }) => ({
+        "@type": "Question",
+        name: q,
+        acceptedAnswer: { "@type": "Answer", text: a },
+      })),
+    }}
   />
 );
 
@@ -170,15 +184,6 @@ export const CopyJsonLd = ({ copy }) => (
         ],
       }}
     />
-    <JsonLd
-      data={{
-        "@type": "FAQPage",
-        mainEntity: copy.faqs.map(({ q, a }) => ({
-          "@type": "Question",
-          name: q,
-          acceptedAnswer: { "@type": "Answer", text: a },
-        })),
-      }}
-    />
+    <FaqJsonLd faqs={copy.faqs} />
   </>
 );

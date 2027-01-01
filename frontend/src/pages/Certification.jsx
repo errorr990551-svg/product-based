@@ -85,7 +85,7 @@ function Certification() {
                   <div className="tw-w-full tw-relative tw-aspect-[3/4] tw-bg-white tw-rounded-xl tw-overflow-hidden tw-shadow-lg tw-border tw-border-gray-200 hover:tw-shadow-2xl hover:tw-border-[#ffd700] tw-transition-all tw-duration-300">
                     <img 
                       src={cert.img} 
-                      alt={cert.title} 
+                      alt={`${cert.title} (scanned document)`} 
                       className="tw-w-full tw-h-full tw-object-contain tw-p-2 tw-transition-transform tw-duration-500 group-hover:tw-scale-105"
                     />
                   </div>
