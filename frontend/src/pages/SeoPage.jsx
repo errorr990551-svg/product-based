@@ -875,24 +875,26 @@ function CityJsonLd({ cityName, slug, state, faqs, description }) {
 
 // Links to the other cities we serve in the same state, so every city page is
 // reachable from its neighbours (not only from /market-area)
-function NearbyCities({ slug, cityName }) {
+// `nearby` (optional, from the city data) adds neighbours in other states, e.g. Delhi NCR
+function NearbyCities({ slug, cityName, nearby = [] }) {
   const region = findRegion(slug);
   if (!region || !region.cities.length) return null;
+  const isMetro = region.state === "Major Metro Cities";
   return (
     <section className="tw-py-12 tw-bg-gray-50">
       <Container>
         <h2 className="tw-text-2xl md:tw-text-3xl tw-font-bold tw-mb-3">
           <span className="tw-border-l-4 tw-border-yellow-400 tw-pl-3">
-            {region.state === "Major Metro Cities"
-              ? `Flow Meter Supply in Other Major Cities`
+            {isMetro
+              ? `Flow Meter Supply ${nearby.length ? `Near ${cityName} and ` : ""}in Other Major Cities`
               : `Flow Meter Supply Near ${cityName}: Other Cities in ${region.state}`}
           </span>
         </h2>
         <p className="tw-text-gray-600 tw-mb-6">
-          Besides {cityName}, IOTAFLOW supplies, installs and calibrates industrial flow meters {region.state === "Major Metro Cities" ? "in India's major industrial cities" : `across ${region.state}`}. See our local pages:
+          Besides {cityName}, IOTAFLOW supplies, installs and calibrates industrial flow meters {isMetro ? `${nearby.length ? "across the NCR and " : ""}in India's major industrial cities` : `across ${region.state}`}. See our local pages:
         </p>
         <div className="tw-grid tw-grid-cols-2 sm:tw-grid-cols-3 md:tw-grid-cols-4 lg:tw-grid-cols-5 tw-gap-3">
-          {region.cities.map((c) => (
+          {[...nearby, ...region.cities].map((c) => (
             <Link
               key={c.link}
               to={c.link}
@@ -972,7 +974,7 @@ const slidesWithImages = (seoData.slides || []).map((slide, index) => ({
       )}
       <YtSeo />
       <Faqs faqs={faqs} />
-      <NearbyCities slug={canonicalSlug} cityName={formattedCityName} />
+      <NearbyCities slug={canonicalSlug} cityName={formattedCityName} nearby={seoData.nearby} />
     </>
   );
 };

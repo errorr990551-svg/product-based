@@ -3,7 +3,7 @@
 // Generated from the old cityDataMap in pages/SeoPage.jsx.
 const loaders = {
   "mumbai": () => import("./citySeoData").then((m) => m.mumbaiSeoData),
-  "delhi": () => import("./citySeoData").then((m) => m.delhiSeoData),
+  "delhi": () => import("./cities/delhi").then((m) => m.delhiSeoData),
   "bengaluru": () => import("./cities/bengaluru").then((m) => m.bengaluruSeoData),
   "udupi": () => import("./cities/udupi").then((m) => m.udupiSeoData),
   "bidar": () => import("./cities/bidar").then((m) => m.bidarSeoData),

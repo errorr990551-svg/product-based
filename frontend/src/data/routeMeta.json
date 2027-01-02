@@ -182,11 +182,12 @@
     "changefreq": "weekly"
   },
   "/product-detail/detail4": {
-    "title": "Non-Intrusive Clamp-On Ultrasonic Flow Meter | IOTAFLOW",
-    "description": "UF-1500 non-intrusive clamp-on ultrasonic flow meter: fits outside the pipe, no cutting or shutdown. For water, chemicals and HVAC lines. Get a quote.",
-    "keywords": "clamp on ultrasonic flow meter, non intrusive flow meter, fixed ultrasonic flow meter, UF 1500 clamp on",
+    "title": "Clamp-On Ultrasonic Flow Meter, DN15–DN6000 | IOTAFLOW",
+    "description": "Clamp-on ultrasonic flow meter that fits outside the pipe, with no cutting or shutdown. DN15 to DN6000, up to 4 pipes per converter. Get a quote.",
+    "keywords": "clamp on ultrasonic flow meter, clamp on flow meter, non intrusive flow meter, non invasive flow meter, ultrasonic flow meter for water, UF-1500",
     "priority": "0.9",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "breadcrumb": "Clamp-On Ultrasonic Flow Meter"
   },
   "/product-detail/detail5": {
     "title": "Micronics PF222/PF333 Clamp-On Flow Meter | IOTAFLOW",
@@ -310,18 +311,20 @@
     "changefreq": "weekly"
   },
   "/product-detail/detail21": {
-    "title": "RPD Gas Meter (Rotary Positive Displacement) | IOTAFLOW",
-    "description": "RPD meter full form: Rotary Positive Displacement. GasPro RPD gas meters for PNG, natural gas, LPG & biogas, DN25–DN200, MID certified. Get a quote.",
-    "keywords": "rotary gas meter, RPD gas meter, GasPro, LPG gas meter, natural gas meter India",
+    "title": "RPD Gas Meter for Natural Gas & PNG, DN25–DN200 | IOTAFLOW",
+    "description": "RPD (Rotary Positive Displacement) gas meters for natural gas, PNG, LPG and biogas: 1 to 1,600 m³/h, pulse, 4–20 mA and RS485. Get a quote.",
+    "keywords": "rpd gas meter, rpd meter, rpd meter full form, rotary gas meter, rotary positive displacement meter, png gas meter, natural gas flow meter",
     "priority": "0.9",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "breadcrumb": "RPD Gas Meter"
   },
   "/product-detail/detail22": {
-    "title": "UF-BioSonic Ultrasonic Biogas Flow Meter | IOTAFLOW",
-    "description": "UF-BioSonic ultrasonic flow meter for biogas measurement at landfills, wastewater treatment plants, anaerobic digesters and bio-methane facilities.",
-    "keywords": "biogas flow meter, ultrasonic biogas meter, landfill gas flow meter, digester gas flow meter",
+    "title": "Biogas Flow Meter with Methane Reading | IOTAFLOW",
+    "description": "Ultrasonic biogas flow meter that also measures methane. DN32 to DN300, 1.3 to 3,200 m³/h, for wet biogas with H₂S. RS485 Modbus. Get a quote.",
+    "keywords": "biogas flow meter, bio gas flow meter, ultrasonic biogas flow meter, biogas meter with methane, landfill gas flow meter, digester gas flow meter",
     "priority": "0.9",
-    "changefreq": "weekly"
+    "changefreq": "weekly",
+    "breadcrumb": "Biogas Flow Meter"
   },
   "/product-detail/detail23": {
     "title": "CSF Conical Shaped Flow Meter | IOTAFLOW",
