@@ -17,6 +17,7 @@ const images = [img1, img2, img3, img4];
 
 const downloads = [
   { path: "/documents/117_GLASS TUBE  ROTAMETER.pdf", title: "Glass tube rotameter datasheet", size: "2.3 MB" },
+  { path: "/documents/118_ACRYLIC BODY ROTAMETER.pdf", title: "Acrylic rotameter datasheet", size: "1.5 MB" },
 ];
 
 const related = [

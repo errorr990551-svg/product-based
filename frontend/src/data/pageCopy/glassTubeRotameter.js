@@ -1,5 +1,5 @@
 // Text of /product-detail/detail25, shown by Components/common/PageCopy.jsx
-// Glass figures: "117_GLASS TUBE  ROTAMETER.pdf" in public/documents
+// Glass figures: "117_GLASS TUBE  ROTAMETER.pdf", acrylic figures: "118_ACRYLIC BODY ROTAMETER.pdf" in public/documents.
 export default `# Glass Tube Rotameter and Acrylic Rotameter
 
 IOTAFLOW glass tube rotameters show the flow of water, air, gases, oil and chemicals at a glance. The fluid lifts a float in a tapered borosilicate glass tube, and you read the flow on the scale next to it. No power supply is needed.
@@ -15,9 +15,9 @@ Glass models cover pipe sizes from 15 to 80 mm with ±2% accuracy and a 10:1 fl
 | Best for | Process lines with chemicals, solvents, oil, gas or warm liquids | Water treatment, compressed air, light chemicals and laboratories |
 | Body | Powder-coated MS; SS304 or SS316 as an option | Clear acrylic with engraved scale |
 | Highest temperature | Up to 200 °C, depending on gland packing | Up to 60 °C |
-| Pressure | 5 to 20 kg/cm², depending on size | Depends on size and model; confirmed with your order |
-| Accuracy | ±2% of full scale | ±2% to ±3% of full scale |
-| Float | SS316L, SS316, PTFE, Monel or PVC | PTFE or SS316 |
+| Pressure | 5 to 20 kg/cm², depending on size | 2 to 5 kg/cm² up to 6,000 LPH; larger sizes confirmed with your order |
+| Accuracy | ±2% of full scale | ±2% of full scale for pipe models; ±3% for panel models |
+| Float | SS316L, SS316, PTFE, Monel or PVC | SS316, PTFE or PVC |
 | Connections | Flanged or threaded | Screwed (BSP or NPT) or flanged |
 | Mounting | In the pipe, with end or rear connections | In the pipe or on a panel, with needle valve |
 
@@ -66,6 +66,41 @@ There are 17 standard ranges, from 0.1–1 LPH to 20–200 LPH for water and fro
 | Accessories | High and low flow switch, steam jacket |
 
 The glass tube can be replaced on site without removing the end connections from the pipe.
+
+## Acrylic rotameter flow ranges
+
+The body is clear acrylic with the scale engraved on it. All acrylic models are rated for up to 60 °C, with a 10:1 flow range and 0.5% repeatability. The tables show the highest flow and the highest pressure for each size.
+
+### Panel models with rear connections
+
+Accuracy is ±3% of full scale. Connections are BSP or NPT threads.
+
+| Size (inch) | Water (LPH) | Air (LPM) | Pressure (kg/cm²) |
+|---|---|---|---|
+| ¼ | 100 | 50 | 2 |
+| ¼ | 250 | 150 | 2 |
+| ¼ | 500 | 100 | 2 |
+| ½ | 1,000 | 500 | 3 |
+| ¾ | 2,500 | 1,400 | 3 |
+
+### Pipe models with top and bottom connections
+
+Accuracy is ±2% of full scale. Flanged ends are available for models from 1,200 LPH of water upwards. A dash means that there is no standard air range.
+
+| Size (inch) | Water (LPH) | Air (LPM) | Pressure (kg/cm²) |
+|---|---|---|---|
+| ¼ | 100 | 50 | 2 |
+| ¼ or ½ | 250 | 150 | 2 |
+| ¼ | 150 | 100 | 5 |
+| ½ | 1,200 | 600 | 5 |
+| ¾ | 2,500 | 1,500 | 5 |
+| 1 or 1½ | 6,000 | 2,500 | 5 |
+| 1 or 1½ | 8,000 | 3,000 | On request |
+| 1½ or 2 | 15,000 | 8,000 | On request |
+| 1½ or 2 | 20,000 | – | On request |
+| 2 or 2½ | 40,000 | – | On request |
+| 2½ or 3 | 50,000 | – | On request |
+| 4 | 80,000 | – | On request |
 
 ## Applications
 

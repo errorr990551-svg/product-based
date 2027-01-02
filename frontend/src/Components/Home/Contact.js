@@ -230,7 +230,7 @@ const Contact = () => {
           <Row>
             <Col md={4} className="text-center mb-3">
               <h3 className="h6 text-uppercase">Our Location</h3>
-              <p>A 2/13, Phase-II, Mayapuri Industrial Area, New Delhi – 110064 India</p>
+              <p>C-2/13, Phase-II, Mayapuri Industrial Area, New Delhi – 110064 India</p>
             </Col>
             <Col md={4} className="text-center mb-3">
               <h3 className="h6 text-uppercase">Mailing Address</h3>

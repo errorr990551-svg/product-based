@@ -71,7 +71,10 @@ export const Inline = ({ text }) =>
     return part;
   });
 
-// Wide tables scroll sideways inside their own box, never the whole page
+// Wide tables scroll sideways inside their own box, never the whole page.
+// Tables with only short values need no minimum width, so they fit on a phone.
+const isWide = (head, rows) => head.length > 2 && rows.flat().some((cell) => plainText(cell).length > 14);
+
 const Table = ({ head, rows, label }) => (
   <div
     role="region"
@@ -81,7 +84,7 @@ const Table = ({ head, rows, label }) => (
   >
     <table
       className="tw-w-full tw-bg-white tw-text-left tw-text-sm md:tw-text-base"
-      style={{ minWidth: head.length > 2 ? head.length * 140 : undefined }}
+      style={{ minWidth: isWide(head, rows) ? head.length * 140 : undefined }}
     >
       <thead className="tw-bg-black tw-text-white">
         <tr>
