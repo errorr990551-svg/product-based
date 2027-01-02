@@ -6,8 +6,6 @@ RPD stands for Rotary Positive Displacement. Two rotors turn inside the meter, a
 
 The IOTAFLOW GasPro RPD gas meter measures natural gas, PNG, LPG and biogas in factories, commercial buildings and city gas lines. There are 14 models from DN25 to DN200, for flows from 1 to 1,600 m³/h.
 
-**[Request a gas meter quote](/contact)** through the enquiry form. Direct contact details are shared after you submit the form.
-
 ## RPD gas meter sizes and flow ranges
 
 | Pipe size | Minimum flow (m³/h) | Maximum flow (m³/h) | Pressure loss (Pa) |

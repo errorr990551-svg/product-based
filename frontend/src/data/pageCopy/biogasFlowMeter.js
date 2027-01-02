@@ -6,8 +6,6 @@ The UF-BioSonic measures how much biogas your plant produces and how much methan
 
 It is built for wet and corrosive biogas with high H₂S. There are nine sizes from DN32 to DN300, for flows from 1.3 to 3,200 m³/h.
 
-**[Request a biogas meter quote](/contact)** through the enquiry form. Direct contact details are shared after you submit the form.
-
 ## Biogas flow meter sizes and flow ranges
 
 | Pipe size | Minimum flow (m³/h) | Maximum flow (m³/h) | Connection |

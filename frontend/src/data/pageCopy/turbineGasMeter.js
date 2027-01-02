@@ -6,8 +6,6 @@ The EQZ is a radial-blade turbine gas meter by ELGAS. It measures the volume of 
 
 There are 13 models for flows from 3 to 650 m³/h. Pulse outputs send the gas volume to SCADA, AMR or a data logger, and an ELCOR volume converter can be added.
 
-**[Request a gas meter quote](/contact)** through the enquiry form. Direct contact details are shared after you submit the form.
-
 ## Which model: EQZ, EQZK or TRZ?
 
 | Model | Use it for |

@@ -6,8 +6,6 @@ The IOTAFLOW metal tube rotameter measures the flow of liquids, gases and steam 
 
 It is made in India with an SS316 body for lines up to 100 bar and 300 °C. Choose a dial-only model, or add alarm relays or a 4–20 mA output for your control system.
 
-**[Request a rotameter quote](/contact)** through the enquiry form. Direct contact details are shared after you submit the form.
-
 ## Metal tube rotameter specifications
 
 | Item | Specification |

@@ -6,8 +6,6 @@ IOTAFLOW glass tube rotameters show the flow of water, air, gases, oil and chemi
 
 Glass models cover pipe sizes from 15 to 80 mm with ±2% accuracy and a 10:1 flow range. Acrylic models have a clear body with an engraved scale for water, air and light chemical duty.
 
-**[Request a rotameter quote](/contact)** through the enquiry form. Direct contact details are shared after you submit the form.
-
 ## Glass tube or acrylic rotameter?
 
 | Compare | Glass tube rotameter | Acrylic rotameter |

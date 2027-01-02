@@ -3,8 +3,6 @@ export default `# Ultrasonic BTU Meter for Chilled Water and HVAC
 
 The IOTAFLOW ultrasonic BTU meter measures thermal energy in heating and chilled-water circuits. It uses transit-time ultrasonic flow measurement and an Apator FAUN electronic BTU calculator. The calculator combines flow from the ultrasonic sensor with paired Pt100/Pt500 temperature inputs and reports energy in BTU, kWh, GJ or MWh.
 
-**[Request a BTU meter quote](/contact)** through the enquiry form. Direct contact details are shared after you submit the form.
-
 Include the pipe size, design flow, supply and return temperatures, and the BMS protocol in your enquiry so the DN size, flow range, temperature rating, and accuracy class are confirmed for your order.
 
 ## What the meter calculates

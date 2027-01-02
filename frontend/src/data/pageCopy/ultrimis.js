@@ -3,8 +3,6 @@ export default `# Ultrimis Ultrasonic Water Meter DN15–DN50
 
 The Ultrimis ultrasonic water meter from Apator Powogaz covers DN15 to DN50 for domestic and commercial water metering. It uses patented W-Sonic Technology and has no moving parts. IOTAFLOW Systems Pvt. Ltd. supplies it in India as an authorized channel partner of Apator Powogaz.
 
-**[Request an Ultrimis quote](/contact)** through the enquiry form. Direct contact details are shared after you submit the form.
-
 ## Model range from the Ultrimis catalogue
 
 Technical values below are taken from the Apator Ultrimis ultrasonic water meter catalogue.

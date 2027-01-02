@@ -6,8 +6,6 @@ The UF-1500 measures liquid flow from outside the pipe. Two sensors are clamped 
 
 It is a fixed meter for hot and cold water, waste water, acids, alkalis and liquid foods. It fits pipes from DN15 to DN6000 and measures flow in both directions. One converter can serve up to four pipes.
 
-**[Request a clamp-on meter quote](/contact)** through the enquiry form. Direct contact details are shared after you submit the form.
-
 ## Clamp-on sensors and pipe sizes
 
 | Sensor | Pipe size | Liquid temperature |
