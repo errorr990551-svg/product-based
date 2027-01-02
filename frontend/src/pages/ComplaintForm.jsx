@@ -36,7 +36,6 @@ export default function ComplaintForm() {
         setError(data?.message || "Failed to submit complaint. Please try again.");
         return;
       }
-      trackEvent("generate_lead", { form_name: "complaint" });
       trackEvent("complaint_submit", { form_name: "complaint" });
       markSubmitted();
       setSentName(fields.contactPerson);

@@ -55,7 +55,6 @@ const ApplicationForm = () => {
         setError(data?.message || "Failed to submit application. Please try again.");
         return;
       }
-      trackEvent("generate_lead", { form_name: "careers" });
       trackEvent("job_application", { form_name: "careers" });
       markSubmitted();
       setSentName(formData.fullName);
